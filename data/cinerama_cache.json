@@ -257,12 +257,12 @@
   "https://cinerama.es/peliculas/el-director/": {
     "director": "Dani de la Orden",
     "duration": 115,
-    "fetched_day": "2026-11-21"
+    "fetched_day": "2026-11-29"
   },
   "https://cinerama.es/peliculas/como-robar-un-banco/": {
     "director": "David Leitch",
     "duration": 121,
-    "fetched_day": "2026-11-21"
+    "fetched_day": "2026-11-29"
   },
   "https://cinerama.es/peliculas/rocky/": {
     "director": "John G. Avildsen",
@@ -347,12 +347,12 @@
   "https://cinerama.es/peliculas/focker-in-law-meet-the-parents-4/": {
     "director": "John Hamburg",
     "duration": 105,
-    "fetched_day": "2026-11-21"
+    "fetched_day": "2026-11-29"
   },
   "https://cinerama.es/peliculas/hexed-hechizo/": {
     "director": "Jason Hand, Josie Trinidad, Fawn Veerasunthorn",
     "duration": 110,
-    "fetched_day": "2026-11-21"
+    "fetched_day": "2026-11-29"
   },
   "https://cinerama.es/peliculas/sanguine/": {
     "director": "Marion Le Corroller",
@@ -398,5 +398,10 @@
     "director": "Sooraj Barjatya",
     "duration": 173,
     "fetched_day": "2026-11-26"
+  },
+  "https://cinerama.es/peliculas/puella-magi-madoka-magica-la-noche-de-walpurgis-el-ascenso/": {
+    "director": "Akiyuki Shinbo, Yukihiro Miyamoto",
+    "duration": 120,
+    "fetched_day": "2026-11-29"
   }
 }
