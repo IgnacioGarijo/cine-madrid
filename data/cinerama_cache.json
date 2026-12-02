@@ -357,22 +357,22 @@
   "https://cinerama.es/peliculas/sanguine/": {
     "director": "Marion Le Corroller",
     "duration": 101,
-    "fetched_day": "2026-11-24"
+    "fetched_day": "2026-12-02"
   },
   "https://cinerama.es/peliculas/la-maleta-de-alex/": {
     "director": "Alejandro Cortés Calahorra",
     "duration": 94,
-    "fetched_day": "2026-11-24"
+    "fetched_day": "2026-12-02"
   },
   "https://cinerama.es/peliculas/fatherland/": {
     "director": "Paweł Pawlikowski",
     "duration": 82,
-    "fetched_day": "2026-11-24"
+    "fetched_day": "2026-12-02"
   },
   "https://cinerama.es/peliculas/the-weight/": {
     "director": "Padraic McKinley",
     "duration": 112,
-    "fetched_day": "2026-11-24"
+    "fetched_day": "2026-12-02"
   },
   "https://cinerama.es/peliculas/hermanas/": {
     "director": "Ione Hernández Sáenz",
@@ -403,5 +403,45 @@
     "director": "Akiyuki Shinbo, Yukihiro Miyamoto",
     "duration": 120,
     "fetched_day": "2026-11-29"
+  },
+  "https://cinerama.es/peliculas/burundanga/": {
+    "director": "José Corbacho",
+    "duration": 88,
+    "fetched_day": "2026-12-02"
+  },
+  "https://cinerama.es/peliculas/desposados/": {
+    "director": "Vicente Villanueva",
+    "duration": null,
+    "fetched_day": "2026-12-02"
+  },
+  "https://cinerama.es/peliculas/noche-de-paz-2/": {
+    "director": "Tommy Wirkola",
+    "duration": 110,
+    "fetched_day": "2026-12-02"
+  },
+  "https://cinerama.es/peliculas/momonsters-pelicula-de-navidad/": {
+    "director": "Christian Garnez, Javier Martinez",
+    "duration": 70,
+    "fetched_day": "2026-12-02"
+  },
+  "https://cinerama.es/peliculas/trinidad/": {
+    "director": "José Ortuño, Laura Alvea",
+    "duration": 115,
+    "fetched_day": "2026-12-02"
+  },
+  "https://cinerama.es/peliculas/i-want-your-sex/": {
+    "director": "Gregg Araki",
+    "duration": 90,
+    "fetched_day": "2026-12-02"
+  },
+  "https://cinerama.es/peliculas/forque-el-oficio-de-hacer-cine/": {
+    "director": "Gaizka Urresti, Rafael Maluenda",
+    "duration": 102,
+    "fetched_day": "2026-12-02"
+  },
+  "https://cinerama.es/peliculas/ray-gunn/": {
+    "director": "Brad Bird",
+    "duration": 119,
+    "fetched_day": "2026-12-02"
   }
 }
