@@ -257,7 +257,7 @@
   "https://cinerama.es/peliculas/el-director/": {
     "director": "Dani de la Orden",
     "duration": 115,
-    "fetched_day": "2026-11-29"
+    "fetched_day": "2026-12-07"
   },
   "https://cinerama.es/peliculas/como-robar-un-banco/": {
     "director": "David Leitch",
@@ -347,12 +347,12 @@
   "https://cinerama.es/peliculas/focker-in-law-meet-the-parents-4/": {
     "director": "John Hamburg",
     "duration": 105,
-    "fetched_day": "2026-11-29"
+    "fetched_day": "2026-12-07"
   },
   "https://cinerama.es/peliculas/hexed-hechizo/": {
     "director": "Jason Hand, Josie Trinidad, Fawn Veerasunthorn",
     "duration": 110,
-    "fetched_day": "2026-11-29"
+    "fetched_day": "2026-12-07"
   },
   "https://cinerama.es/peliculas/sanguine/": {
     "director": "Marion Le Corroller",
@@ -402,7 +402,7 @@
   "https://cinerama.es/peliculas/puella-magi-madoka-magica-la-noche-de-walpurgis-el-ascenso/": {
     "director": "Akiyuki Shinbo, Yukihiro Miyamoto",
     "duration": 120,
-    "fetched_day": "2026-11-29"
+    "fetched_day": "2026-12-07"
   },
   "https://cinerama.es/peliculas/burundanga/": {
     "director": "José Corbacho",
@@ -473,5 +473,10 @@
     "director": "Richard Donner",
     "duration": 111,
     "fetched_day": "2026-12-03"
+  },
+  "https://cinerama.es/peliculas/los-juegos-del-hambre-amanecer-en-la-cosecha/": {
+    "director": "Francis Lawrence",
+    "duration": 150,
+    "fetched_day": "2026-12-07"
   }
 }
