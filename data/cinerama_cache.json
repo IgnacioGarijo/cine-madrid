@@ -277,7 +277,7 @@
   "https://cinerama.es/peliculas/dune-1984/": {
     "director": "David Lynch",
     "duration": 136,
-    "fetched_day": "2026-11-30"
+    "fetched_day": "2026-12-08"
   },
   "https://cinerama.es/peliculas/erase-una-vez-en-hollywood/": {
     "director": "Quentin Tarantino",
@@ -478,5 +478,30 @@
     "director": "Francis Lawrence",
     "duration": 150,
     "fetched_day": "2026-12-07"
+  },
+  "https://cinerama.es/peliculas/charlie-the-wonderdog-charlie-el-super-perro/": {
+    "director": "Shea Wageman",
+    "duration": 95,
+    "fetched_day": "2026-12-08"
+  },
+  "https://cinerama.es/peliculas/the-holiday/": {
+    "director": "Nancy Meyers",
+    "duration": 139,
+    "fetched_day": "2026-12-08"
+  },
+  "https://cinerama.es/peliculas/guru/": {
+    "director": "Yann Gozlan",
+    "duration": 124,
+    "fetched_day": "2026-12-08"
+  },
+  "https://cinerama.es/peliculas/we-are-aliens/": {
+    "director": "Kohei Kadowaki",
+    "duration": 117,
+    "fetched_day": "2026-12-08"
+  },
+  "https://cinerama.es/peliculas/cartas-de-estado-yellow-letters/": {
+    "director": "Ilker Çatak",
+    "duration": 128,
+    "fetched_day": "2026-12-08"
   }
 }

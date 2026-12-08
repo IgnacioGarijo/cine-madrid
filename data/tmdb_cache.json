@@ -12091,8 +12091,14 @@
       "fetched_at": "2026-11-23T19:32:17+01:00"
     },
     "cartasdeestado": {
-      "results": [],
-      "fetched_at": "2026-11-23T19:32:17+01:00"
+      "results": [
+        {
+          "id": 1315657,
+          "title": "Cartas de estado",
+          "original_title": "Sarı Zarflar"
+        }
+      ],
+      "fetched_at": "2026-12-08T19:48:44+01:00"
     },
     "sesiondecortometrajeseldiamascorto2026": {
       "results": [],
@@ -13030,11 +13036,11 @@
       "results": [
         {
           "id": 1315657,
-          "title": "Yellow Letters",
+          "title": "Cartas de estado",
           "original_title": "Sarı Zarflar"
         }
       ],
-      "fetched_at": "2026-11-23T19:34:59+01:00"
+      "fetched_at": "2026-12-08T19:48:46+01:00"
     },
     "mailin": {
       "results": [
@@ -13592,7 +13598,7 @@
           "original_title": "La La Land"
         }
       ],
-      "fetched_at": "2026-12-05T16:51:07+01:00"
+      "fetched_at": "2026-12-08T19:48:45+01:00"
     },
     "lalaland": {
       "results": [
@@ -17341,7 +17347,7 @@
     },
     "adolescenciasexoymuerteenelcampamentomiasma": {
       "results": [],
-      "fetched_at": "2026-12-06T16:53:55+01:00"
+      "fetched_at": "2026-12-08T19:48:40+01:00"
     },
     "iamnotawitch": {
       "results": [
@@ -18688,6 +18694,318 @@
         }
       ],
       "fetched_at": "2026-12-07T20:59:15+01:00"
+    },
+    "dosdos": {
+      "results": [
+        {
+          "id": 693134,
+          "title": "Dune: Parte dos",
+          "original_title": "Dune: Part Two"
+        },
+        {
+          "id": 1263532,
+          "title": "Carrera de bestias",
+          "original_title": "Corrida dos Bichos"
+        },
+        {
+          "id": 811072,
+          "title": "Dos",
+          "original_title": "Dos"
+        },
+        {
+          "id": 8467,
+          "title": "Dos tontos muy tontos",
+          "original_title": "Dumb and Dumber"
+        },
+        {
+          "id": 7343,
+          "title": "Cidade dos Homens",
+          "original_title": "Cidade dos Homens"
+        },
+        {
+          "id": 290250,
+          "title": "Dos buenos tipos",
+          "original_title": "The Nice Guys"
+        }
+      ],
+      "fetched_at": "2026-12-08T19:48:34+01:00"
+    },
+    "hechizobienvenidosahexeaparejadores": {
+      "results": [],
+      "fetched_at": "2026-12-08T19:48:35+01:00"
+    },
+    "bienvenidosahexeaparejadores": {
+      "results": [],
+      "fetched_at": "2026-12-08T19:48:36+01:00"
+    },
+    "aparejadores": {
+      "results": [],
+      "fetched_at": "2026-12-08T19:48:36+01:00"
+    },
+    "vengadoresdoomsdayaparejadores": {
+      "results": [],
+      "fetched_at": "2026-12-08T19:48:36+01:00"
+    },
+    "doomsdayaparejadores": {
+      "results": [],
+      "fetched_at": "2026-12-08T19:48:36+01:00"
+    },
+    "22": {
+      "results": [
+        {
+          "id": 1101412,
+          "title": "Fall 2: Deadpoint",
+          "original_title": "Fall 2: Deadpoint"
+        },
+        {
+          "id": 1301248,
+          "title": "2 Aile Arasında",
+          "original_title": "2 Aile Arasında"
+        },
+        {
+          "id": 1078446,
+          "title": "Noche de paz 2",
+          "original_title": "Violent Night 2"
+        },
+        {
+          "id": 1084242,
+          "title": "Zootrópolis 2",
+          "original_title": "Zootopia 2"
+        },
+        {
+          "id": 840464,
+          "title": "Greenland 2",
+          "original_title": "Greenland 2: Migration"
+        },
+        {
+          "id": 1241982,
+          "title": "Vaiana 2",
+          "original_title": "Moana 2"
+        }
+      ],
+      "fetched_at": "2026-12-08T19:48:36+01:00"
+    },
+    "guru": {
+      "results": [
+        {
+          "id": 12177,
+          "title": "El gurú del buen rollo",
+          "original_title": "The Love Guru"
+        },
+        {
+          "id": 9027,
+          "title": "El gurú del sexo",
+          "original_title": "The Guru"
+        },
+        {
+          "id": 1259983,
+          "title": "Gurú",
+          "original_title": "Gourou"
+        },
+        {
+          "id": 252838,
+          "title": "El gurú de las bodas",
+          "original_title": "The Wedding Ringer"
+        },
+        {
+          "id": 9713,
+          "title": "El gurú",
+          "original_title": "Holy Man"
+        },
+        {
+          "id": 621753,
+          "title": "Bikram: Yogui, gurú, depredador",
+          "original_title": "Bikram: Yogi, Guru, Predator"
+        }
+      ],
+      "fetched_at": "2026-12-08T19:48:37+01:00"
+    },
+    "cartasdeestadoyellowletters": {
+      "results": [
+        {
+          "id": 1315657,
+          "title": "Cartas de estado",
+          "original_title": "Sarı Zarflar"
+        }
+      ],
+      "fetched_at": "2026-12-08T19:48:39+01:00"
+    },
+    "palestinaenpantallatodossomosgaza": {
+      "results": [],
+      "fetched_at": "2026-12-08T19:48:39+01:00"
+    },
+    "charlieelsuperperro": {
+      "results": [
+        {
+          "id": 1276521,
+          "title": "Charlie el superperro",
+          "original_title": "Charlie the Wonderdog"
+        }
+      ],
+      "fetched_at": "2026-12-08T19:48:39+01:00"
+    },
+    "elartesencillo2026": {
+      "results": [],
+      "fetched_at": "2026-12-08T19:48:40+01:00"
+    },
+    "elartesencillo": {
+      "results": [
+        {
+          "id": 1580923,
+          "title": "El arte de lo sencillo",
+          "original_title": "El arte de lo sencillo"
+        },
+        {
+          "id": 1132224,
+          "title": "El arte de hacer lo sencillo, complicado.",
+          "original_title": "El arte de hacer lo sencillo, complicado."
+        }
+      ],
+      "fetched_at": "2026-12-08T19:48:40+01:00"
+    },
+    "censurada2026": {
+      "results": [],
+      "fetched_at": "2026-12-08T19:48:41+01:00"
+    },
+    "censurada": {
+      "results": [
+        {
+          "id": 1386309,
+          "title": "Censurada",
+          "original_title": "Censurada"
+        },
+        {
+          "id": 1614724,
+          "title": "La cançó censurada",
+          "original_title": "La cançó censurada"
+        },
+        {
+          "id": 1031687,
+          "title": "Making Of: Yo Sin Ella: versión censurada",
+          "original_title": "Making Of: Yo Sin Ella: versión censurada"
+        }
+      ],
+      "fetched_at": "2026-12-08T19:48:41+01:00"
+    },
+    "descifrandoahermida2026": {
+      "results": [],
+      "fetched_at": "2026-12-08T19:48:42+01:00"
+    },
+    "descifrandoahermida": {
+      "results": [
+        {
+          "id": 1739627,
+          "title": "Descifrando a Hermida",
+          "original_title": "Descifrando a Hermida"
+        }
+      ],
+      "fetched_at": "2026-12-08T19:48:42+01:00"
+    },
+    "98ms2lavelocidaddelsuicidio2026": {
+      "results": [],
+      "fetched_at": "2026-12-08T19:48:42+01:00"
+    },
+    "98ms2lavelocidaddelsuicidio": {
+      "results": [],
+      "fetched_at": "2026-12-08T19:48:42+01:00"
+    },
+    "abominable2026": {
+      "results": [],
+      "fetched_at": "2026-12-08T19:48:43+01:00"
+    },
+    "abominable": {
+      "results": [
+        {
+          "id": 431580,
+          "title": "Abominable",
+          "original_title": "Abominable"
+        },
+        {
+          "id": 379170,
+          "title": "Sherlock: la novia abominable",
+          "original_title": "Sherlock: The Abominable Bride"
+        },
+        {
+          "id": 10011,
+          "title": "Abominable",
+          "original_title": "Abominable"
+        },
+        {
+          "id": 38006,
+          "title": "El abominable hombre de las nieves",
+          "original_title": "The Abominable Snowman"
+        },
+        {
+          "id": 150776,
+          "title": "Abominable Christmas",
+          "original_title": "Abominable Christmas"
+        },
+        {
+          "id": 17965,
+          "title": "El abominable Dr. Phibes",
+          "original_title": "The Abominable Dr. Phibes"
+        }
+      ],
+      "fetched_at": "2026-12-08T19:48:43+01:00"
+    },
+    "cortometrajesdisonanciaespejismoscoloquiocineyderechoshumanos2026": {
+      "results": [],
+      "fetched_at": "2026-12-08T19:48:44+01:00"
+    },
+    "disonanciaespejismoscoloquiocineyderechoshumanos2026": {
+      "results": [],
+      "fetched_at": "2026-12-08T19:48:44+01:00"
+    },
+    "cortometrajesdisonanciaespejismoscoloquiocineyderechoshumanos": {
+      "results": [],
+      "fetched_at": "2026-12-08T19:48:44+01:00"
+    },
+    "disonanciaespejismoscoloquiocineyderechoshumanos": {
+      "results": [],
+      "fetched_at": "2026-12-08T19:48:45+01:00"
+    },
+    "positivo25concoloquiocineyderechoshumanos2026": {
+      "results": [],
+      "fetched_at": "2026-12-08T19:48:45+01:00"
+    },
+    "positivo25concoloquiocineyderechoshumanos": {
+      "results": [],
+      "fetched_at": "2026-12-08T19:48:45+01:00"
+    },
+    "simonboccanegra": {
+      "results": [
+        {
+          "id": 416435,
+          "title": "Simon Boccanegra",
+          "original_title": "Simon Boccanegra"
+        },
+        {
+          "id": 477326,
+          "title": "Simon Boccanegra",
+          "original_title": "Simon Boccanegra"
+        },
+        {
+          "id": 577818,
+          "title": "Simon Boccanegra",
+          "original_title": "Simon Boccanegra"
+        },
+        {
+          "id": 382040,
+          "title": "Verdi: Simon Boccanegra",
+          "original_title": "Verdi: Simon Boccanegra"
+        },
+        {
+          "id": 373208,
+          "title": "Simon Boccanegra",
+          "original_title": "Simon Boccanegra"
+        },
+        {
+          "id": 635184,
+          "title": "Verdi: Simon Boccanegra",
+          "original_title": "Verdi: Simon Boccanegra"
+        }
+      ],
+      "fetched_at": "2026-12-08T19:48:46+01:00"
     }
   },
   "movies": {
@@ -166450,7 +166768,7 @@
     "1315657": {
       "id": "tmdb:1315657",
       "tmdb_id": 1315657,
-      "title": "Yellow Letters",
+      "title": "Cartas de estado",
       "original_title": "Sarı Zarflar",
       "year": 2026,
       "director": "İlker Çatak",
@@ -166458,12 +166776,13 @@
         "İlker Çatak"
       ],
       "runtime": 128,
-      "poster_path": "/taBK5pXtvKnSHY4XnlaO3jDv9FE.jpg",
+      "poster_path": "/r7bPLdUvv1q8NPz4Ddl6gINi0wk.jpg",
       "aliases": [
         "Geltonieji laiškai",
         "Sarı Zarflar",
         "Sarı zərflər",
-        "Yellow Letters"
+        "Yellow Letters",
+        "옐로우 레터스"
       ],
       "releases": [
         {
@@ -166557,6 +166876,11 @@
           "date": "2026-10-26"
         },
         {
+          "country": "GE",
+          "type": 1,
+          "date": "2026-11-30"
+        },
+        {
           "country": "ID",
           "type": 2,
           "date": "2026-05-29"
@@ -166622,6 +166946,11 @@
           "date": "2026-06-14"
         },
         {
+          "country": "UA",
+          "type": 3,
+          "date": "2026-12-24"
+        },
+        {
           "country": "US",
           "type": 1,
           "date": "2026-10-16"
@@ -166633,10 +166962,10 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/1315657",
-      "fetched_at": "2026-11-20T16:44:02+01:00",
-      "vote_count": 53,
-      "vote_average": 7.047,
-      "statistics_checked_at": "2026-11-23T19:34:59+01:00"
+      "fetched_at": "2026-12-08T19:48:39+01:00",
+      "vote_count": 56,
+      "vote_average": 6.9,
+      "statistics_checked_at": "2026-12-08T19:48:39+01:00"
     },
     "1567783": {
       "id": "tmdb:1567783",
@@ -173675,9 +174004,9 @@
       ],
       "source_url": "https://www.themoviedb.org/movie/313369",
       "fetched_at": "2026-12-02T04:05:09+01:00",
-      "vote_count": 18834,
-      "vote_average": 7.89,
-      "statistics_checked_at": "2026-12-05T16:51:07+01:00"
+      "vote_count": 18845,
+      "vote_average": 7.9,
+      "statistics_checked_at": "2026-12-08T19:48:45+01:00"
     },
     "691191": {
       "id": "tmdb:691191",
@@ -225516,6 +225845,4885 @@
       "releases": [],
       "source_url": "https://www.themoviedb.org/movie/959468",
       "fetched_at": "2026-12-07T20:59:16+01:00"
+    },
+    "1263532": {
+      "id": "tmdb:1263532",
+      "tmdb_id": 1263532,
+      "title": "Carrera de bestias",
+      "original_title": "Corrida dos Bichos",
+      "year": 2026,
+      "director": "Fernando Meirelles, Rodrigo Pesavento, Ernesto Solis",
+      "directors": [
+        "Fernando Meirelles",
+        "Rodrigo Pesavento",
+        "Ernesto Solis"
+      ],
+      "runtime": 124,
+      "poster_path": "/6Qwd9xKb1TnO7juMlZqHNiiJLWm.jpg",
+      "aliases": [
+        "Animal Race",
+        "Beast Race",
+        "Carrera de Bestias",
+        "Carrera de bestias",
+        "Hayvan Yarışı",
+        "残酷兽竞",
+        "野兽赛跑"
+      ],
+      "releases": [
+        {
+          "country": "BR",
+          "type": 4,
+          "date": "2026-08-07"
+        },
+        {
+          "country": "DE",
+          "type": 4,
+          "date": "2026-08-07"
+        },
+        {
+          "country": "FR",
+          "type": 4,
+          "date": "2026-08-07"
+        },
+        {
+          "country": "ID",
+          "type": 4,
+          "date": "2026-08-07"
+        },
+        {
+          "country": "IT",
+          "type": 4,
+          "date": "2026-08-07"
+        },
+        {
+          "country": "PH",
+          "type": 4,
+          "date": "2026-08-07"
+        },
+        {
+          "country": "RO",
+          "type": 4,
+          "date": "2026-08-07"
+        },
+        {
+          "country": "SG",
+          "type": 4,
+          "date": "2026-08-07"
+        },
+        {
+          "country": "US",
+          "type": 1,
+          "date": "2026-03-17"
+        },
+        {
+          "country": "US",
+          "type": 4,
+          "date": "2026-08-07"
+        }
+      ],
+      "source_url": "https://www.themoviedb.org/movie/1263532",
+      "fetched_at": "2026-12-08T19:48:35+01:00"
+    },
+    "811072": {
+      "id": "tmdb:811072",
+      "tmdb_id": 811072,
+      "title": "Dos",
+      "original_title": "Dos",
+      "year": 2021,
+      "director": "Mar Targarona",
+      "directors": [
+        "Mar Targarona"
+      ],
+      "runtime": 70,
+      "poster_path": "/v23nJWsYGaI3ysikMBWJgIjcGwL.jpg",
+      "aliases": [
+        "2",
+        "Two",
+        "zwei",
+        "İki",
+        "Два"
+      ],
+      "releases": [
+        {
+          "country": "BR",
+          "type": 4,
+          "date": "2021-12-10"
+        },
+        {
+          "country": "CA",
+          "type": 4,
+          "date": "2021-12-10"
+        },
+        {
+          "country": "DE",
+          "type": 4,
+          "date": "2021-12-10"
+        },
+        {
+          "country": "ES",
+          "type": 1,
+          "date": "2021-06-05"
+        },
+        {
+          "country": "ES",
+          "type": 3,
+          "date": "2021-07-23"
+        },
+        {
+          "country": "FR",
+          "type": 4,
+          "date": "2021-12-10"
+        },
+        {
+          "country": "GB",
+          "type": 4,
+          "date": "2021-12-10"
+        },
+        {
+          "country": "GR",
+          "type": 4,
+          "date": "2021-12-10"
+        },
+        {
+          "country": "KR",
+          "type": 4,
+          "date": "2021-12-10"
+        },
+        {
+          "country": "PL",
+          "type": 4,
+          "date": "2021-12-10"
+        },
+        {
+          "country": "RO",
+          "type": 4,
+          "date": "2021-07-23"
+        },
+        {
+          "country": "SG",
+          "type": 4,
+          "date": "2021-12-10"
+        },
+        {
+          "country": "TR",
+          "type": 4,
+          "date": "2021-12-10"
+        },
+        {
+          "country": "UA",
+          "type": 4,
+          "date": "2021-12-10"
+        }
+      ],
+      "source_url": "https://www.themoviedb.org/movie/811072",
+      "fetched_at": "2026-12-08T19:48:35+01:00"
+    },
+    "8467": {
+      "id": "tmdb:8467",
+      "tmdb_id": 8467,
+      "title": "Dos tontos muy tontos",
+      "original_title": "Dumb and Dumber",
+      "year": 1994,
+      "director": "Peter Farrelly",
+      "directors": [
+        "Peter Farrelly"
+      ],
+      "runtime": 106,
+      "poster_path": "/oJSYzIRoJLqNcMMgy8ErCJjSJf9.jpg",
+      "aliases": [
+        "A Power Tool Is Not a Toy",
+        "Axmaq ilə Avam",
+        "Debi & Lóide: Dois Idiotas em Apuros",
+        "Dum dummere",
+        "Dumb & Dumber",
+        "Dumb Happens",
+        "La cloche et l'idiot",
+        "Misled and Uninformed",
+        "Mr. Dumber",
+        "Tipshim Bli Hafsaka",
+        "Tonto y retonto",
+        "Тупой и еще тупее"
+      ],
+      "releases": [
+        {
+          "country": "AR",
+          "type": 3,
+          "date": "1995-07-13"
+        },
+        {
+          "country": "AU",
+          "type": 3,
+          "date": "1995-03-16"
+        },
+        {
+          "country": "BR",
+          "type": 3,
+          "date": "1995-02-27"
+        },
+        {
+          "country": "CZ",
+          "type": 3,
+          "date": "1995-05-04"
+        },
+        {
+          "country": "DE",
+          "type": 3,
+          "date": "1995-04-06"
+        },
+        {
+          "country": "DK",
+          "type": 3,
+          "date": "1995-05-19"
+        },
+        {
+          "country": "ES",
+          "type": 3,
+          "date": "1995-03-30"
+        },
+        {
+          "country": "FI",
+          "type": 3,
+          "date": "1995-05-12"
+        },
+        {
+          "country": "FR",
+          "type": 3,
+          "date": "1995-06-14"
+        },
+        {
+          "country": "GB",
+          "type": 3,
+          "date": "1995-04-07"
+        },
+        {
+          "country": "GR",
+          "type": 3,
+          "date": "1995-11-24"
+        },
+        {
+          "country": "HU",
+          "type": 3,
+          "date": "1995-11-16"
+        },
+        {
+          "country": "IE",
+          "type": 3,
+          "date": "1995-06-02"
+        },
+        {
+          "country": "IT",
+          "type": 3,
+          "date": "1995-08-31"
+        },
+        {
+          "country": "JP",
+          "type": 3,
+          "date": "1995-09-16"
+        },
+        {
+          "country": "KP",
+          "type": 3,
+          "date": "1994-12-17"
+        },
+        {
+          "country": "KR",
+          "type": 3,
+          "date": "1994-12-17"
+        },
+        {
+          "country": "MX",
+          "type": 3,
+          "date": "1995-04-28"
+        },
+        {
+          "country": "NL",
+          "type": 3,
+          "date": "1995-02-23"
+        },
+        {
+          "country": "NL",
+          "type": 5,
+          "date": "2013-04-03"
+        },
+        {
+          "country": "NL",
+          "type": 6,
+          "date": "2002-10-01"
+        },
+        {
+          "country": "NO",
+          "type": 3,
+          "date": "1995-05-26"
+        },
+        {
+          "country": "NZ",
+          "type": 4,
+          "date": "2020-10-01"
+        },
+        {
+          "country": "PH",
+          "type": 3,
+          "date": "1995-03-15"
+        },
+        {
+          "country": "PL",
+          "type": 3,
+          "date": "1995-04-28"
+        },
+        {
+          "country": "PT",
+          "type": 3,
+          "date": "1995-07-28"
+        },
+        {
+          "country": "RU",
+          "type": 5,
+          "date": "2007-12-06"
+        },
+        {
+          "country": "SE",
+          "type": 3,
+          "date": "1995-06-09"
+        },
+        {
+          "country": "SE",
+          "type": 5,
+          "date": "1995-12-01"
+        },
+        {
+          "country": "SE",
+          "type": 5,
+          "date": "1999-11-24"
+        },
+        {
+          "country": "SE",
+          "type": 5,
+          "date": "2009-03-11"
+        },
+        {
+          "country": "SK",
+          "type": 6,
+          "date": "1998-05-02"
+        },
+        {
+          "country": "TR",
+          "type": 3,
+          "date": "1995-08-04"
+        },
+        {
+          "country": "TW",
+          "type": 3,
+          "date": "1995-01-28"
+        },
+        {
+          "country": "US",
+          "type": 1,
+          "date": "1994-12-06"
+        },
+        {
+          "country": "US",
+          "type": 3,
+          "date": "1994-12-16"
+        }
+      ],
+      "source_url": "https://www.themoviedb.org/movie/8467",
+      "fetched_at": "2026-12-08T19:48:35+01:00"
+    },
+    "7343": {
+      "id": "tmdb:7343",
+      "tmdb_id": 7343,
+      "title": "Cidade dos Homens",
+      "original_title": "Cidade dos Homens",
+      "year": 2007,
+      "director": "Paulo Morelli",
+      "directors": [
+        "Paulo Morelli"
+      ],
+      "runtime": 106,
+      "poster_path": "/8wq7tVRXXJcfSGBE2zPBNYw7GRv.jpg",
+      "aliases": [
+        "Cidade dos Homens",
+        "City of Men",
+        "City of men",
+        "La Cité des hommes",
+        "Город бога 2"
+      ],
+      "releases": [
+        {
+          "country": "BR",
+          "type": 3,
+          "date": "2007-08-31"
+        },
+        {
+          "country": "DE",
+          "type": 3,
+          "date": "2008-02-29"
+        },
+        {
+          "country": "FR",
+          "type": 3,
+          "date": "2008-07-23"
+        },
+        {
+          "country": "FR",
+          "type": 4,
+          "date": "2021-10-01"
+        },
+        {
+          "country": "FR",
+          "type": 4,
+          "date": "2009-01-15"
+        },
+        {
+          "country": "FR",
+          "type": 5,
+          "date": "2013-12-04"
+        },
+        {
+          "country": "FR",
+          "type": 5,
+          "date": "2009-01-22"
+        },
+        {
+          "country": "IE",
+          "type": 4,
+          "date": "2008-07-18"
+        },
+        {
+          "country": "US",
+          "type": 3,
+          "date": "2008-02-29"
+        }
+      ],
+      "source_url": "https://www.themoviedb.org/movie/7343",
+      "fetched_at": "2026-12-08T19:48:35+01:00"
+    },
+    "290250": {
+      "id": "tmdb:290250",
+      "tmdb_id": 290250,
+      "title": "Dos buenos tipos",
+      "original_title": "The Nice Guys",
+      "year": 2016,
+      "director": "Shane Black",
+      "directors": [
+        "Shane Black"
+      ],
+      "runtime": 116,
+      "poster_path": "/kgMpKQMKyS7oYmPffKyyOv0VqyT.jpg",
+      "aliases": [
+        "The Nice Guys - Nett war gestern!",
+        "בלשים בע\"מ",
+        "مردان نازنین",
+        "黐筋雙響炮"
+      ],
+      "releases": [
+        {
+          "country": "AR",
+          "type": 3,
+          "date": "2016-06-16"
+        },
+        {
+          "country": "AU",
+          "type": 3,
+          "date": "2016-05-26"
+        },
+        {
+          "country": "AZ",
+          "type": 3,
+          "date": "2016-05-26"
+        },
+        {
+          "country": "BE",
+          "type": 2,
+          "date": "2016-05-15"
+        },
+        {
+          "country": "BG",
+          "type": 3,
+          "date": "2016-05-27"
+        },
+        {
+          "country": "BR",
+          "type": 3,
+          "date": "2016-06-16"
+        },
+        {
+          "country": "BY",
+          "type": 3,
+          "date": "2016-05-26"
+        },
+        {
+          "country": "CH",
+          "type": 3,
+          "date": "2016-05-15"
+        },
+        {
+          "country": "CO",
+          "type": 3,
+          "date": "2016-06-16"
+        },
+        {
+          "country": "CZ",
+          "type": 4,
+          "date": "2016-06-02"
+        },
+        {
+          "country": "DE",
+          "type": 3,
+          "date": "2016-06-02"
+        },
+        {
+          "country": "DK",
+          "type": 3,
+          "date": "2016-06-09"
+        },
+        {
+          "country": "DO",
+          "type": 3,
+          "date": "2016-06-16"
+        },
+        {
+          "country": "EE",
+          "type": 3,
+          "date": "2016-05-27"
+        },
+        {
+          "country": "ES",
+          "type": 3,
+          "date": "2016-06-10"
+        },
+        {
+          "country": "FR",
+          "type": 1,
+          "date": "2016-05-15"
+        },
+        {
+          "country": "FR",
+          "type": 3,
+          "date": "2016-05-15"
+        },
+        {
+          "country": "FR",
+          "type": 4,
+          "date": "2019-05-16"
+        },
+        {
+          "country": "FR",
+          "type": 4,
+          "date": "2019-05-15"
+        },
+        {
+          "country": "FR",
+          "type": 5,
+          "date": "2016-09-23"
+        },
+        {
+          "country": "GB",
+          "type": 3,
+          "date": "2016-06-03"
+        },
+        {
+          "country": "GR",
+          "type": 3,
+          "date": "2016-05-26"
+        },
+        {
+          "country": "GR",
+          "type": 5,
+          "date": "2016-10-14"
+        },
+        {
+          "country": "HK",
+          "type": 3,
+          "date": "2016-06-16"
+        },
+        {
+          "country": "IE",
+          "type": 3,
+          "date": "2016-05-20"
+        },
+        {
+          "country": "IT",
+          "type": 3,
+          "date": "2016-06-01"
+        },
+        {
+          "country": "JP",
+          "type": 3,
+          "date": "2017-02-18"
+        },
+        {
+          "country": "KR",
+          "type": 1,
+          "date": "2016-07-06"
+        },
+        {
+          "country": "KZ",
+          "type": 3,
+          "date": "2016-05-26"
+        },
+        {
+          "country": "LT",
+          "type": 3,
+          "date": "2016-05-27"
+        },
+        {
+          "country": "MX",
+          "type": 3,
+          "date": "2016-06-16"
+        },
+        {
+          "country": "NL",
+          "type": 3,
+          "date": "2016-05-26"
+        },
+        {
+          "country": "NL",
+          "type": 5,
+          "date": "2016-09-23"
+        },
+        {
+          "country": "NZ",
+          "type": 3,
+          "date": "2017-04-06"
+        },
+        {
+          "country": "PL",
+          "type": 3,
+          "date": "2016-05-20"
+        },
+        {
+          "country": "PT",
+          "type": 3,
+          "date": "2016-05-25"
+        },
+        {
+          "country": "RU",
+          "type": 3,
+          "date": "2016-05-26"
+        },
+        {
+          "country": "SE",
+          "type": 3,
+          "date": "2016-06-08"
+        },
+        {
+          "country": "TH",
+          "type": 3,
+          "date": "2016-06-16"
+        },
+        {
+          "country": "TR",
+          "type": 3,
+          "date": "2016-05-20"
+        },
+        {
+          "country": "UA",
+          "type": 3,
+          "date": "2016-05-26"
+        },
+        {
+          "country": "UA",
+          "type": 4,
+          "date": "2016-07-30"
+        },
+        {
+          "country": "US",
+          "type": 1,
+          "date": "2016-05-10"
+        },
+        {
+          "country": "US",
+          "type": 3,
+          "date": "2016-05-20"
+        },
+        {
+          "country": "US",
+          "type": 5,
+          "date": "2016-08-23"
+        },
+        {
+          "country": "VN",
+          "type": 3,
+          "date": "2016-05-27"
+        }
+      ],
+      "source_url": "https://www.themoviedb.org/movie/290250",
+      "fetched_at": "2026-12-08T19:48:35+01:00"
+    },
+    "1101412": {
+      "id": "tmdb:1101412",
+      "tmdb_id": 1101412,
+      "title": "Fall 2: Deadpoint",
+      "original_title": "Fall 2: Deadpoint",
+      "year": 2026,
+      "director": "Michael Spierig, Peter Spierig",
+      "directors": [
+        "Michael Spierig",
+        "Peter Spierig"
+      ],
+      "runtime": 98,
+      "poster_path": "/ccBIyg1ITvuCDr4eMeEH0ZgNh4t.jpg",
+      "aliases": [
+        "A Queda 2",
+        "Fall II: Deadpoint",
+        "Nie patrz w dół 2",
+        "Padec 2: Brez povratka",
+        "Svaiginantis aukštis 2",
+        "Vertige 2: Point Mort",
+        "Vertigo 2: Punto Muerto",
+        "Вышка 2: Мёртвая точка",
+        "แส่! ท้านรก",
+        "坠落2：死点"
+      ],
+      "releases": [
+        {
+          "country": "AE",
+          "type": 3,
+          "date": "2026-09-03"
+        },
+        {
+          "country": "AR",
+          "type": 3,
+          "date": "2026-10-01"
+        },
+        {
+          "country": "AU",
+          "type": 3,
+          "date": "2026-09-03"
+        },
+        {
+          "country": "AZ",
+          "type": 3,
+          "date": "2026-09-03"
+        },
+        {
+          "country": "BE",
+          "type": 3,
+          "date": "2026-10-28"
+        },
+        {
+          "country": "BG",
+          "type": 3,
+          "date": "2026-09-04"
+        },
+        {
+          "country": "BH",
+          "type": 3,
+          "date": "2026-09-03"
+        },
+        {
+          "country": "BR",
+          "type": 3,
+          "date": "2026-10-01"
+        },
+        {
+          "country": "BR",
+          "type": 4,
+          "date": "2026-11-25"
+        },
+        {
+          "country": "CA",
+          "type": 3,
+          "date": "2026-09-02"
+        },
+        {
+          "country": "CL",
+          "type": 3,
+          "date": "2026-10-01"
+        },
+        {
+          "country": "CN",
+          "type": 2,
+          "date": "2026-09-01"
+        },
+        {
+          "country": "CN",
+          "type": 3,
+          "date": "2026-09-04"
+        },
+        {
+          "country": "CO",
+          "type": 3,
+          "date": "2026-10-01"
+        },
+        {
+          "country": "CZ",
+          "type": 3,
+          "date": "2026-09-24"
+        },
+        {
+          "country": "DE",
+          "type": 4,
+          "date": "2026-11-14"
+        },
+        {
+          "country": "EE",
+          "type": 3,
+          "date": "2026-09-04"
+        },
+        {
+          "country": "ES",
+          "type": 3,
+          "date": "2026-09-25"
+        },
+        {
+          "country": "GB",
+          "type": 3,
+          "date": "2026-09-09"
+        },
+        {
+          "country": "GR",
+          "type": 3,
+          "date": "2026-09-03"
+        },
+        {
+          "country": "GT",
+          "type": 3,
+          "date": "2026-10-01"
+        },
+        {
+          "country": "HK",
+          "type": 3,
+          "date": "2026-09-03"
+        },
+        {
+          "country": "HU",
+          "type": 3,
+          "date": "2026-09-03"
+        },
+        {
+          "country": "ID",
+          "type": 3,
+          "date": "2026-09-16"
+        },
+        {
+          "country": "IE",
+          "type": 3,
+          "date": "2026-09-09"
+        },
+        {
+          "country": "IL",
+          "type": 3,
+          "date": "2026-09-17"
+        },
+        {
+          "country": "IN",
+          "type": 3,
+          "date": "2026-09-17"
+        },
+        {
+          "country": "KR",
+          "type": 3,
+          "date": "2026-11-11"
+        },
+        {
+          "country": "KW",
+          "type": 3,
+          "date": "2026-09-03"
+        },
+        {
+          "country": "KZ",
+          "type": 3,
+          "date": "2026-09-03"
+        },
+        {
+          "country": "LT",
+          "type": 3,
+          "date": "2026-09-04"
+        },
+        {
+          "country": "LV",
+          "type": 3,
+          "date": "2026-09-04"
+        },
+        {
+          "country": "MX",
+          "type": 3,
+          "date": "2026-09-24"
+        },
+        {
+          "country": "MY",
+          "type": 3,
+          "date": "2026-09-03"
+        },
+        {
+          "country": "NL",
+          "type": 3,
+          "date": "2026-09-17"
+        },
+        {
+          "country": "NP",
+          "type": 3,
+          "date": "2026-09-11"
+        },
+        {
+          "country": "NZ",
+          "type": 4,
+          "date": "2026-11-01"
+        },
+        {
+          "country": "OM",
+          "type": 3,
+          "date": "2026-09-03"
+        },
+        {
+          "country": "PE",
+          "type": 3,
+          "date": "2026-10-01"
+        },
+        {
+          "country": "PH",
+          "type": 3,
+          "date": "2026-09-09"
+        },
+        {
+          "country": "PL",
+          "type": 3,
+          "date": "2026-09-04"
+        },
+        {
+          "country": "PR",
+          "type": 3,
+          "date": "2026-09-03"
+        },
+        {
+          "country": "PY",
+          "type": 3,
+          "date": "2026-10-01"
+        },
+        {
+          "country": "QA",
+          "type": 3,
+          "date": "2026-09-03"
+        },
+        {
+          "country": "RO",
+          "type": 3,
+          "date": "2026-09-04"
+        },
+        {
+          "country": "RU",
+          "type": 3,
+          "date": "2026-09-24"
+        },
+        {
+          "country": "SA",
+          "type": 3,
+          "date": "2026-09-03"
+        },
+        {
+          "country": "SK",
+          "type": 3,
+          "date": "2026-09-17"
+        },
+        {
+          "country": "TH",
+          "type": 3,
+          "date": "2026-09-03"
+        },
+        {
+          "country": "TR",
+          "type": 3,
+          "date": "2026-09-02"
+        },
+        {
+          "country": "TW",
+          "type": 3,
+          "date": "2026-09-04"
+        },
+        {
+          "country": "UA",
+          "type": 3,
+          "date": "2026-09-10"
+        },
+        {
+          "country": "US",
+          "type": 3,
+          "date": "2026-09-02"
+        },
+        {
+          "country": "US",
+          "type": 4,
+          "date": "2026-10-06"
+        },
+        {
+          "country": "ZA",
+          "type": 3,
+          "date": "2026-09-04"
+        }
+      ],
+      "source_url": "https://www.themoviedb.org/movie/1101412",
+      "fetched_at": "2026-12-08T19:48:36+01:00"
+    },
+    "1301248": {
+      "id": "tmdb:1301248",
+      "tmdb_id": 1301248,
+      "title": "2 Aile Arasında",
+      "original_title": "2 Aile Arasında",
+      "year": 2026,
+      "director": "Ozan Açıktan",
+      "directors": [
+        "Ozan Açıktan"
+      ],
+      "runtime": 137,
+      "poster_path": "/yxN4HqPSZxXcThktZNHd7zdInuM.jpg",
+      "aliases": [
+        "2 Ailə Arasında",
+        "Aile Arasında 2",
+        "Entre Duas Famílias 2",
+        "İki Ailə Arasında"
+      ],
+      "releases": [
+        {
+          "country": "AT",
+          "type": 3,
+          "date": "2026-12-03"
+        },
+        {
+          "country": "AU",
+          "type": 3,
+          "date": "2026-12-03"
+        },
+        {
+          "country": "AZ",
+          "type": 3,
+          "date": "2026-12-04"
+        },
+        {
+          "country": "BE",
+          "type": 3,
+          "date": "2026-12-03"
+        },
+        {
+          "country": "CH",
+          "type": 3,
+          "date": "2026-12-03"
+        },
+        {
+          "country": "CZ",
+          "type": 3,
+          "date": "2026-12-03"
+        },
+        {
+          "country": "DE",
+          "type": 3,
+          "date": "2026-12-03"
+        },
+        {
+          "country": "DK",
+          "type": 3,
+          "date": "2026-12-03"
+        },
+        {
+          "country": "FR",
+          "type": 2,
+          "date": "2026-12-03"
+        },
+        {
+          "country": "GB",
+          "type": 3,
+          "date": "2026-12-03"
+        },
+        {
+          "country": "MT",
+          "type": 3,
+          "date": "2026-12-03"
+        },
+        {
+          "country": "NL",
+          "type": 3,
+          "date": "2026-12-03"
+        },
+        {
+          "country": "SE",
+          "type": 3,
+          "date": "2026-12-03"
+        },
+        {
+          "country": "TR",
+          "type": 1,
+          "date": "2026-11-30"
+        },
+        {
+          "country": "TR",
+          "type": 3,
+          "date": "2026-12-04"
+        }
+      ],
+      "source_url": "https://www.themoviedb.org/movie/1301248",
+      "fetched_at": "2026-12-08T19:48:37+01:00"
+    },
+    "1084242": {
+      "id": "tmdb:1084242",
+      "tmdb_id": 1084242,
+      "title": "Zootrópolis 2",
+      "original_title": "Zootopia 2",
+      "year": 2025,
+      "director": "Jared Bush, Byron Howard",
+      "directors": [
+        "Jared Bush",
+        "Byron Howard"
+      ],
+      "runtime": 107,
+      "poster_path": "/4fRdfQPjHiuDSkzaxFAV44k7Iem.jpg",
+      "aliases": [
+        "Heyvanlar diyarı 2",
+        "Phi Vụ Động Trời 2",
+        "Zoomania 2",
+        "Zoopolis 2",
+        "Zootopia 2",
+        "Zootopie 2",
+        "Zootropola 2",
+        "Zootropole 2",
+        "Zootropoli 2",
+        "Zootropolis",
+        "Zootropolis 2",
+        "Zootropolis 2.",
+        "Zootropolis – eläinten kaupunki 2",
+        "Zootropolis: Město zvířat 2",
+        "Zootròpolis 2",
+        "Zootrópolis 2",
+        "Zwierzogrod 2",
+        "Zwierzogród 2",
+        "Ζωούπολη 2",
+        "Звераполіс 2",
+        "Зверополис 2",
+        "Зверополис: Змеиная история",
+        "Зоотропола 2",
+        "Зоотрополис 2",
+        "Зоотрополіс 2",
+        "Шаҳри ҳайвонот 2",
+        "Կենդանապոլիս 2",
+        "זוטרופוליס 2",
+        "زوتروبوليس 2",
+        "زوتروبوليس ٢",
+        "زوتوپیا 2",
+        "زوٹوپیا 2",
+        "झूटोपिया २",
+        "சூடோபியா 2",
+        "นครสัตว์มหาสนุก 2",
+        "ຊູໂທເປຍ 2",
+        "ზოოტოპია 2",
+        "ズートピア2",
+        "優獸大都會 2",
+        "动物乌托邦2",
+        "动物大都会2",
+        "動物方城市2",
+        "주토피아 2"
+      ],
+      "releases": [
+        {
+          "country": "AE",
+          "type": 3,
+          "date": "2025-11-27"
+        },
+        {
+          "country": "AG",
+          "type": 4,
+          "date": "2026-03-11"
+        },
+        {
+          "country": "AI",
+          "type": 4,
+          "date": "2026-03-11"
+        },
+        {
+          "country": "AR",
+          "type": 3,
+          "date": "2025-11-27"
+        },
+        {
+          "country": "AR",
+          "type": 4,
+          "date": "2026-03-11"
+        },
+        {
+          "country": "AS",
+          "type": 4,
+          "date": "2026-03-10"
+        },
+        {
+          "country": "AT",
+          "type": 3,
+          "date": "2025-11-26"
+        },
+        {
+          "country": "AU",
+          "type": 3,
+          "date": "2025-11-27"
+        },
+        {
+          "country": "AU",
+          "type": 4,
+          "date": "2026-03-11"
+        },
+        {
+          "country": "AW",
+          "type": 4,
+          "date": "2026-03-11"
+        },
+        {
+          "country": "AZ",
+          "type": 3,
+          "date": "2025-11-27"
+        },
+        {
+          "country": "BB",
+          "type": 4,
+          "date": "2026-03-11"
+        },
+        {
+          "country": "BE",
+          "type": 3,
+          "date": "2025-11-26"
+        },
+        {
+          "country": "BE",
+          "type": 4,
+          "date": "2026-03-11"
+        },
+        {
+          "country": "BG",
+          "type": 3,
+          "date": "2025-11-28"
+        },
+        {
+          "country": "BH",
+          "type": 3,
+          "date": "2025-11-27"
+        },
+        {
+          "country": "BM",
+          "type": 4,
+          "date": "2026-03-11"
+        },
+        {
+          "country": "BO",
+          "type": 4,
+          "date": "2026-03-11"
+        },
+        {
+          "country": "BR",
+          "type": 3,
+          "date": "2025-11-27"
+        },
+        {
+          "country": "BR",
+          "type": 4,
+          "date": "2026-03-11"
+        },
+        {
+          "country": "BS",
+          "type": 4,
+          "date": "2026-03-11"
+        },
+        {
+          "country": "BY",
+          "type": 3,
+          "date": "2025-12-04"
+        },
+        {
+          "country": "BZ",
+          "type": 4,
+          "date": "2026-03-11"
+        },
+        {
+          "country": "CA",
+          "type": 3,
+          "date": "2025-11-26"
+        },
+        {
+          "country": "CA",
+          "type": 4,
+          "date": "2026-03-11"
+        },
+        {
+          "country": "CA",
+          "type": 5,
+          "date": "2026-03-03"
+        },
+        {
+          "country": "CC",
+          "type": 4,
+          "date": "2026-03-11"
+        },
+        {
+          "country": "CH",
+          "type": 3,
+          "date": "2025-11-26"
+        },
+        {
+          "country": "CK",
+          "type": 4,
+          "date": "2026-03-10"
+        },
+        {
+          "country": "CL",
+          "type": 3,
+          "date": "2025-11-27"
+        },
+        {
+          "country": "CL",
+          "type": 4,
+          "date": "2026-03-11"
+        },
+        {
+          "country": "CN",
+          "type": 1,
+          "date": "2025-11-18"
+        },
+        {
+          "country": "CN",
+          "type": 1,
+          "date": "2025-11-20"
+        },
+        {
+          "country": "CN",
+          "type": 3,
+          "date": "2025-11-26"
+        },
+        {
+          "country": "CN",
+          "type": 4,
+          "date": "2026-04-03"
+        },
+        {
+          "country": "CO",
+          "type": 3,
+          "date": "2025-11-27"
+        },
+        {
+          "country": "CO",
+          "type": 4,
+          "date": "2026-03-11"
+        },
+        {
+          "country": "CR",
+          "type": 4,
+          "date": "2026-03-11"
+        },
+        {
+          "country": "CX",
+          "type": 4,
+          "date": "2026-03-11"
+        },
+        {
+          "country": "CZ",
+          "type": 3,
+          "date": "2025-11-26"
+        },
+        {
+          "country": "CZ",
+          "type": 4,
+          "date": "2026-03-11"
+        },
+        {
+          "country": "CZ",
+          "type": 5,
+          "date": "2026-03-11"
+        },
+        {
+          "country": "DE",
+          "type": 3,
+          "date": "2025-11-26"
+        },
+        {
+          "country": "DE",
+          "type": 4,
+          "date": "2026-01-27"
+        },
+        {
+          "country": "DE",
+          "type": 5,
+          "date": "2026-03-13"
+        },
+        {
+          "country": "DK",
+          "type": 3,
+          "date": "2025-11-27"
+        },
+        {
+          "country": "DM",
+          "type": 4,
+          "date": "2026-03-11"
+        },
+        {
+          "country": "DO",
+          "type": 4,
+          "date": "2026-03-11"
+        },
+        {
+          "country": "EC",
+          "type": 4,
+          "date": "2026-03-11"
+        },
+        {
+          "country": "EE",
+          "type": 3,
+          "date": "2025-11-26"
+        },
+        {
+          "country": "ES",
+          "type": 3,
+          "date": "2025-11-28"
+        },
+        {
+          "country": "FI",
+          "type": 3,
+          "date": "2025-11-28"
+        },
+        {
+          "country": "FK",
+          "type": 4,
+          "date": "2026-03-11"
+        },
+        {
+          "country": "FR",
+          "type": 3,
+          "date": "2025-11-26"
+        },
+        {
+          "country": "FR",
+          "type": 5,
+          "date": "2026-03-26"
+        },
+        {
+          "country": "GB",
+          "type": 1,
+          "date": "2025-11-23"
+        },
+        {
+          "country": "GB",
+          "type": 3,
+          "date": "2025-11-28"
+        },
+        {
+          "country": "GB",
+          "type": 4,
+          "date": "2026-03-11"
+        },
+        {
+          "country": "GD",
+          "type": 4,
+          "date": "2026-03-11"
+        },
+        {
+          "country": "GR",
+          "type": 3,
+          "date": "2025-11-27"
+        },
+        {
+          "country": "GS",
+          "type": 4,
+          "date": "2026-03-11"
+        },
+        {
+          "country": "GT",
+          "type": 3,
+          "date": "2025-11-27"
+        },
+        {
+          "country": "GT",
+          "type": 4,
+          "date": "2026-03-11"
+        },
+        {
+          "country": "GU",
+          "type": 4,
+          "date": "2026-03-11"
+        },
+        {
+          "country": "GY",
+          "type": 4,
+          "date": "2026-03-11"
+        },
+        {
+          "country": "HK",
+          "type": 2,
+          "date": "2025-11-26"
+        },
+        {
+          "country": "HK",
+          "type": 3,
+          "date": "2025-11-27"
+        },
+        {
+          "country": "HK",
+          "type": 4,
+          "date": "2026-03-11"
+        },
+        {
+          "country": "HN",
+          "type": 4,
+          "date": "2026-03-11"
+        },
+        {
+          "country": "HR",
+          "type": 1,
+          "date": "2025-11-23"
+        },
+        {
+          "country": "HR",
+          "type": 3,
+          "date": "2025-11-27"
+        },
+        {
+          "country": "HT",
+          "type": 4,
+          "date": "2026-03-11"
+        },
+        {
+          "country": "HU",
+          "type": 3,
+          "date": "2025-11-27"
+        },
+        {
+          "country": "ID",
+          "type": 3,
+          "date": "2025-11-26"
+        },
+        {
+          "country": "IE",
+          "type": 3,
+          "date": "2025-11-28"
+        },
+        {
+          "country": "IL",
+          "type": 1,
+          "date": "2025-11-22"
+        },
+        {
+          "country": "IL",
+          "type": 3,
+          "date": "2025-11-27"
+        },
+        {
+          "country": "IL",
+          "type": 4,
+          "date": "2026-01-27"
+        },
+        {
+          "country": "IL",
+          "type": 4,
+          "date": "2026-03-11"
+        },
+        {
+          "country": "IN",
+          "type": 3,
+          "date": "2025-11-28"
+        },
+        {
+          "country": "IT",
+          "type": 1,
+          "date": "2025-11-25"
+        },
+        {
+          "country": "IT",
+          "type": 3,
+          "date": "2025-11-26"
+        },
+        {
+          "country": "JM",
+          "type": 4,
+          "date": "2026-03-11"
+        },
+        {
+          "country": "JP",
+          "type": 3,
+          "date": "2025-12-05"
+        },
+        {
+          "country": "JP",
+          "type": 4,
+          "date": "2026-04-15"
+        },
+        {
+          "country": "KN",
+          "type": 4,
+          "date": "2026-03-11"
+        },
+        {
+          "country": "KR",
+          "type": 3,
+          "date": "2025-11-26"
+        },
+        {
+          "country": "KR",
+          "type": 4,
+          "date": "2026-03-11"
+        },
+        {
+          "country": "KY",
+          "type": 4,
+          "date": "2026-03-11"
+        },
+        {
+          "country": "KZ",
+          "type": 3,
+          "date": "2025-11-27"
+        },
+        {
+          "country": "LB",
+          "type": 3,
+          "date": "2025-11-27"
+        },
+        {
+          "country": "LC",
+          "type": 4,
+          "date": "2026-03-11"
+        },
+        {
+          "country": "LV",
+          "type": 3,
+          "date": "2025-11-26"
+        },
+        {
+          "country": "MH",
+          "type": 4,
+          "date": "2026-03-11"
+        },
+        {
+          "country": "MO",
+          "type": 3,
+          "date": "2025-11-27"
+        },
+        {
+          "country": "MP",
+          "type": 4,
+          "date": "2026-03-11"
+        },
+        {
+          "country": "MS",
+          "type": 4,
+          "date": "2026-03-11"
+        },
+        {
+          "country": "MX",
+          "type": 3,
+          "date": "2025-11-27"
+        },
+        {
+          "country": "MX",
+          "type": 4,
+          "date": "2026-03-11"
+        },
+        {
+          "country": "NF",
+          "type": 4,
+          "date": "2026-03-11"
+        },
+        {
+          "country": "NI",
+          "type": 4,
+          "date": "2026-03-11"
+        },
+        {
+          "country": "NL",
+          "type": 3,
+          "date": "2025-11-26"
+        },
+        {
+          "country": "NO",
+          "type": 3,
+          "date": "2025-11-26"
+        },
+        {
+          "country": "NU",
+          "type": 4,
+          "date": "2026-03-10"
+        },
+        {
+          "country": "NZ",
+          "type": 3,
+          "date": "2025-11-27"
+        },
+        {
+          "country": "NZ",
+          "type": 4,
+          "date": "2026-03-11"
+        },
+        {
+          "country": "PA",
+          "type": 3,
+          "date": "2025-11-27"
+        },
+        {
+          "country": "PA",
+          "type": 4,
+          "date": "2026-03-11"
+        },
+        {
+          "country": "PE",
+          "type": 3,
+          "date": "2025-11-27"
+        },
+        {
+          "country": "PE",
+          "type": 4,
+          "date": "2026-03-11"
+        },
+        {
+          "country": "PH",
+          "type": 3,
+          "date": "2025-11-26"
+        },
+        {
+          "country": "PK",
+          "type": 3,
+          "date": "2025-11-28"
+        },
+        {
+          "country": "PL",
+          "type": 3,
+          "date": "2025-11-26"
+        },
+        {
+          "country": "PR",
+          "type": 3,
+          "date": "2025-11-26"
+        },
+        {
+          "country": "PR",
+          "type": 4,
+          "date": "2026-03-11"
+        },
+        {
+          "country": "PT",
+          "type": 3,
+          "date": "2025-11-27"
+        },
+        {
+          "country": "PY",
+          "type": 4,
+          "date": "2026-03-11"
+        },
+        {
+          "country": "QA",
+          "type": 3,
+          "date": "2025-11-27"
+        },
+        {
+          "country": "RO",
+          "type": 3,
+          "date": "2025-11-28"
+        },
+        {
+          "country": "RO",
+          "type": 4,
+          "date": "2026-01-26"
+        },
+        {
+          "country": "SA",
+          "type": 3,
+          "date": "2025-11-26"
+        },
+        {
+          "country": "SE",
+          "type": 3,
+          "date": "2025-11-28"
+        },
+        {
+          "country": "SG",
+          "type": 3,
+          "date": "2025-11-27"
+        },
+        {
+          "country": "SG",
+          "type": 4,
+          "date": "2026-03-11"
+        },
+        {
+          "country": "SR",
+          "type": 4,
+          "date": "2026-03-11"
+        },
+        {
+          "country": "SV",
+          "type": 4,
+          "date": "2026-03-11"
+        },
+        {
+          "country": "TC",
+          "type": 4,
+          "date": "2026-03-11"
+        },
+        {
+          "country": "TH",
+          "type": 3,
+          "date": "2025-11-27"
+        },
+        {
+          "country": "TK",
+          "type": 4,
+          "date": "2026-03-11"
+        },
+        {
+          "country": "TR",
+          "type": 3,
+          "date": "2025-11-28"
+        },
+        {
+          "country": "TT",
+          "type": 4,
+          "date": "2026-03-11"
+        },
+        {
+          "country": "TW",
+          "type": 3,
+          "date": "2025-11-26"
+        },
+        {
+          "country": "TW",
+          "type": 4,
+          "date": "2026-03-11"
+        },
+        {
+          "country": "UA",
+          "type": 3,
+          "date": "2025-11-27"
+        },
+        {
+          "country": "US",
+          "type": 1,
+          "date": "2025-11-13"
+        },
+        {
+          "country": "US",
+          "type": 3,
+          "date": "2025-11-26"
+        },
+        {
+          "country": "US",
+          "type": 4,
+          "date": "2026-01-26"
+        },
+        {
+          "country": "US",
+          "type": 4,
+          "date": "2026-03-11"
+        },
+        {
+          "country": "US",
+          "type": 5,
+          "date": "2026-03-03"
+        },
+        {
+          "country": "UY",
+          "type": 4,
+          "date": "2026-03-11"
+        },
+        {
+          "country": "VC",
+          "type": 4,
+          "date": "2026-03-11"
+        },
+        {
+          "country": "VE",
+          "type": 4,
+          "date": "2026-03-11"
+        },
+        {
+          "country": "VG",
+          "type": 4,
+          "date": "2026-03-11"
+        },
+        {
+          "country": "VI",
+          "type": 4,
+          "date": "2026-03-11"
+        },
+        {
+          "country": "VN",
+          "type": 3,
+          "date": "2025-11-28"
+        },
+        {
+          "country": "ZA",
+          "type": 3,
+          "date": "2025-11-28"
+        }
+      ],
+      "source_url": "https://www.themoviedb.org/movie/1084242",
+      "fetched_at": "2026-12-08T19:48:37+01:00"
+    },
+    "840464": {
+      "id": "tmdb:840464",
+      "tmdb_id": 840464,
+      "title": "Greenland 2",
+      "original_title": "Greenland 2: Migration",
+      "year": 2026,
+      "director": "Ric Roman Waugh",
+      "directors": [
+        "Ric Roman Waugh"
+      ],
+      "runtime": 98,
+      "poster_path": "/vPftEQkiMXzOEYfz1VjmERPcCa0.jpg",
+      "aliases": [
+        "El Día Del Fin Del Mundo: Migración",
+        "Greenland 2",
+        "Greenland 2 - Migration",
+        "Greenland 2 Migration",
+        "Greenland 2: Útěk",
+        "Greenland: Migration",
+        "Thảm Họa Địa Cầu 2",
+        "Ґренландія: Міграція",
+        "גרינלנד 2: בתנועה",
+        "غرينلاند ٢: الهجرة"
+      ],
+      "releases": [
+        {
+          "country": "AR",
+          "type": 3,
+          "date": "2026-02-05"
+        },
+        {
+          "country": "AT",
+          "type": 3,
+          "date": "2026-01-08"
+        },
+        {
+          "country": "AU",
+          "type": 4,
+          "date": "2026-04-27"
+        },
+        {
+          "country": "AU",
+          "type": 5,
+          "date": "2026-09-02"
+        },
+        {
+          "country": "BE",
+          "type": 3,
+          "date": "2026-01-14"
+        },
+        {
+          "country": "BG",
+          "type": 3,
+          "date": "2026-01-09"
+        },
+        {
+          "country": "BR",
+          "type": 3,
+          "date": "2026-02-05"
+        },
+        {
+          "country": "CH",
+          "type": 3,
+          "date": "2026-01-08"
+        },
+        {
+          "country": "CL",
+          "type": 3,
+          "date": "2026-01-29"
+        },
+        {
+          "country": "CN",
+          "type": 3,
+          "date": "2026-01-31"
+        },
+        {
+          "country": "CN",
+          "type": 4,
+          "date": "2026-05-27"
+        },
+        {
+          "country": "CO",
+          "type": 3,
+          "date": "2026-02-05"
+        },
+        {
+          "country": "CZ",
+          "type": 3,
+          "date": "2026-01-08"
+        },
+        {
+          "country": "CZ",
+          "type": 5,
+          "date": "2026-06-10"
+        },
+        {
+          "country": "DE",
+          "type": 3,
+          "date": "2026-01-08"
+        },
+        {
+          "country": "DE",
+          "type": 4,
+          "date": "2026-03-20"
+        },
+        {
+          "country": "DE",
+          "type": 5,
+          "date": "2026-04-24"
+        },
+        {
+          "country": "ES",
+          "type": 3,
+          "date": "2026-02-20"
+        },
+        {
+          "country": "FI",
+          "type": 3,
+          "date": "2026-01-23"
+        },
+        {
+          "country": "FR",
+          "type": 3,
+          "date": "2026-01-14"
+        },
+        {
+          "country": "FR",
+          "type": 5,
+          "date": "2026-05-15"
+        },
+        {
+          "country": "FR",
+          "type": 6,
+          "date": "2026-08-28"
+        },
+        {
+          "country": "GB",
+          "type": 4,
+          "date": "2026-04-24"
+        },
+        {
+          "country": "GR",
+          "type": 3,
+          "date": "2026-01-08"
+        },
+        {
+          "country": "GT",
+          "type": 3,
+          "date": "2026-02-05"
+        },
+        {
+          "country": "HK",
+          "type": 3,
+          "date": "2026-01-29"
+        },
+        {
+          "country": "HR",
+          "type": 3,
+          "date": "2026-01-08"
+        },
+        {
+          "country": "HU",
+          "type": 3,
+          "date": "2026-01-08"
+        },
+        {
+          "country": "ID",
+          "type": 3,
+          "date": "2026-01-07"
+        },
+        {
+          "country": "IE",
+          "type": 4,
+          "date": "2026-04-24"
+        },
+        {
+          "country": "IL",
+          "type": 3,
+          "date": "2026-01-08"
+        },
+        {
+          "country": "IL",
+          "type": 4,
+          "date": "2026-08-13"
+        },
+        {
+          "country": "IN",
+          "type": 3,
+          "date": "2026-01-09"
+        },
+        {
+          "country": "IN",
+          "type": 4,
+          "date": "2026-04-24"
+        },
+        {
+          "country": "IT",
+          "type": 3,
+          "date": "2026-01-26"
+        },
+        {
+          "country": "JP",
+          "type": 3,
+          "date": "2027-01-01"
+        },
+        {
+          "country": "KR",
+          "type": 3,
+          "date": "2026-07-01"
+        },
+        {
+          "country": "KZ",
+          "type": 3,
+          "date": "2026-01-29"
+        },
+        {
+          "country": "LT",
+          "type": 3,
+          "date": "2026-01-09"
+        },
+        {
+          "country": "LT",
+          "type": 4,
+          "date": "2026-04-02"
+        },
+        {
+          "country": "LV",
+          "type": 3,
+          "date": "2026-01-09"
+        },
+        {
+          "country": "MX",
+          "type": 3,
+          "date": "2026-02-05"
+        },
+        {
+          "country": "NL",
+          "type": 3,
+          "date": "2026-01-08"
+        },
+        {
+          "country": "NO",
+          "type": 3,
+          "date": "2026-01-28"
+        },
+        {
+          "country": "NZ",
+          "type": 4,
+          "date": "2026-06-01"
+        },
+        {
+          "country": "PA",
+          "type": 3,
+          "date": "2026-02-05"
+        },
+        {
+          "country": "PE",
+          "type": 3,
+          "date": "2026-01-29"
+        },
+        {
+          "country": "PH",
+          "type": 3,
+          "date": "2026-01-14"
+        },
+        {
+          "country": "PR",
+          "type": 3,
+          "date": "2026-01-08"
+        },
+        {
+          "country": "PT",
+          "type": 3,
+          "date": "2026-01-08"
+        },
+        {
+          "country": "QA",
+          "type": 3,
+          "date": "2026-01-08"
+        },
+        {
+          "country": "RO",
+          "type": 3,
+          "date": "2026-01-09"
+        },
+        {
+          "country": "RO",
+          "type": 4,
+          "date": "2026-03-26"
+        },
+        {
+          "country": "RO",
+          "type": 6,
+          "date": "2026-07-11"
+        },
+        {
+          "country": "RU",
+          "type": 3,
+          "date": "2026-01-29"
+        },
+        {
+          "country": "SE",
+          "type": 3,
+          "date": "2026-01-28"
+        },
+        {
+          "country": "SG",
+          "type": 3,
+          "date": "2026-01-08"
+        },
+        {
+          "country": "SK",
+          "type": 3,
+          "date": "2026-01-08"
+        },
+        {
+          "country": "TH",
+          "type": 3,
+          "date": "2026-01-15"
+        },
+        {
+          "country": "TR",
+          "type": 3,
+          "date": "2026-02-06"
+        },
+        {
+          "country": "TW",
+          "type": 3,
+          "date": "2026-01-09"
+        },
+        {
+          "country": "UA",
+          "type": 3,
+          "date": "2026-01-08"
+        },
+        {
+          "country": "US",
+          "type": 3,
+          "date": "2026-01-09"
+        },
+        {
+          "country": "US",
+          "type": 4,
+          "date": "2026-01-27"
+        },
+        {
+          "country": "US",
+          "type": 4,
+          "date": "2026-05-08"
+        },
+        {
+          "country": "US",
+          "type": 6,
+          "date": "2026-05-09"
+        },
+        {
+          "country": "VN",
+          "type": 3,
+          "date": "2026-03-13"
+        },
+        {
+          "country": "ZA",
+          "type": 3,
+          "date": "2026-01-09"
+        }
+      ],
+      "source_url": "https://www.themoviedb.org/movie/840464",
+      "fetched_at": "2026-12-08T19:48:37+01:00"
+    },
+    "1241982": {
+      "id": "tmdb:1241982",
+      "tmdb_id": 1241982,
+      "title": "Vaiana 2",
+      "original_title": "Moana 2",
+      "year": 2024,
+      "director": "David G. Derrick Jr., Jason Hand, Dana Ledoux Miller",
+      "directors": [
+        "David G. Derrick Jr.",
+        "Jason Hand",
+        "Dana Ledoux Miller"
+      ],
+      "runtime": 100,
+      "poster_path": "/bit1B5F7IQydiWqdwAAD8f9TkXs.jpg",
+      "aliases": [
+        "Moana 2",
+        "Moana: Um Mar de Aventuras 2",
+        "Vaiana 2",
+        "Vajana 2",
+        "Маана 2",
+        "Մոանա 2",
+        "موانا ٢",
+        "モアナ２",
+        "海洋奇緣2",
+        "海洋奇缘2",
+        "莫阿娜2"
+      ],
+      "releases": [
+        {
+          "country": "AD",
+          "type": 4,
+          "date": "2025-03-12"
+        },
+        {
+          "country": "AE",
+          "type": 4,
+          "date": "2025-03-12"
+        },
+        {
+          "country": "AG",
+          "type": 4,
+          "date": "2025-03-12"
+        },
+        {
+          "country": "AI",
+          "type": 4,
+          "date": "2025-03-12"
+        },
+        {
+          "country": "AL",
+          "type": 4,
+          "date": "2025-03-12"
+        },
+        {
+          "country": "AR",
+          "type": 4,
+          "date": "2025-03-12"
+        },
+        {
+          "country": "AS",
+          "type": 4,
+          "date": "2025-01-27"
+        },
+        {
+          "country": "AS",
+          "type": 4,
+          "date": "2025-03-11"
+        },
+        {
+          "country": "AT",
+          "type": 4,
+          "date": "2025-03-12"
+        },
+        {
+          "country": "AU",
+          "type": 1,
+          "date": "2024-11-24"
+        },
+        {
+          "country": "AU",
+          "type": 3,
+          "date": "2024-11-28"
+        },
+        {
+          "country": "AU",
+          "type": 4,
+          "date": "2025-03-12"
+        },
+        {
+          "country": "AW",
+          "type": 4,
+          "date": "2025-03-12"
+        },
+        {
+          "country": "AZ",
+          "type": 3,
+          "date": "2024-11-28"
+        },
+        {
+          "country": "BA",
+          "type": 4,
+          "date": "2025-03-12"
+        },
+        {
+          "country": "BB",
+          "type": 4,
+          "date": "2025-03-12"
+        },
+        {
+          "country": "BE",
+          "type": 4,
+          "date": "2025-03-12"
+        },
+        {
+          "country": "BG",
+          "type": 3,
+          "date": "2024-11-29"
+        },
+        {
+          "country": "BG",
+          "type": 4,
+          "date": "2025-03-12"
+        },
+        {
+          "country": "BH",
+          "type": 4,
+          "date": "2025-03-12"
+        },
+        {
+          "country": "BM",
+          "type": 4,
+          "date": "2025-03-12"
+        },
+        {
+          "country": "BO",
+          "type": 4,
+          "date": "2025-03-12"
+        },
+        {
+          "country": "BR",
+          "type": 3,
+          "date": "2024-11-28"
+        },
+        {
+          "country": "BR",
+          "type": 4,
+          "date": "2025-03-12"
+        },
+        {
+          "country": "BS",
+          "type": 4,
+          "date": "2025-03-12"
+        },
+        {
+          "country": "BZ",
+          "type": 4,
+          "date": "2025-03-12"
+        },
+        {
+          "country": "CA",
+          "type": 3,
+          "date": "2024-11-27"
+        },
+        {
+          "country": "CA",
+          "type": 4,
+          "date": "2025-03-12"
+        },
+        {
+          "country": "CC",
+          "type": 4,
+          "date": "2025-03-12"
+        },
+        {
+          "country": "CH",
+          "type": 4,
+          "date": "2025-03-12"
+        },
+        {
+          "country": "CK",
+          "type": 4,
+          "date": "2025-03-11"
+        },
+        {
+          "country": "CL",
+          "type": 4,
+          "date": "2025-03-12"
+        },
+        {
+          "country": "CN",
+          "type": 1,
+          "date": "2024-11-22"
+        },
+        {
+          "country": "CN",
+          "type": 3,
+          "date": "2024-11-29"
+        },
+        {
+          "country": "CN",
+          "type": 4,
+          "date": "2025-03-08"
+        },
+        {
+          "country": "CO",
+          "type": 4,
+          "date": "2025-03-12"
+        },
+        {
+          "country": "CR",
+          "type": 4,
+          "date": "2025-03-12"
+        },
+        {
+          "country": "CX",
+          "type": 4,
+          "date": "2025-03-12"
+        },
+        {
+          "country": "CZ",
+          "type": 3,
+          "date": "2024-11-28"
+        },
+        {
+          "country": "CZ",
+          "type": 4,
+          "date": "2025-03-12"
+        },
+        {
+          "country": "DE",
+          "type": 3,
+          "date": "2024-11-28"
+        },
+        {
+          "country": "DE",
+          "type": 4,
+          "date": "2025-03-12"
+        },
+        {
+          "country": "DK",
+          "type": 4,
+          "date": "2025-03-12"
+        },
+        {
+          "country": "DM",
+          "type": 4,
+          "date": "2025-03-12"
+        },
+        {
+          "country": "DO",
+          "type": 4,
+          "date": "2025-03-12"
+        },
+        {
+          "country": "DZ",
+          "type": 4,
+          "date": "2025-03-12"
+        },
+        {
+          "country": "EC",
+          "type": 4,
+          "date": "2025-03-12"
+        },
+        {
+          "country": "EE",
+          "type": 3,
+          "date": "2024-11-27"
+        },
+        {
+          "country": "EE",
+          "type": 4,
+          "date": "2025-03-12"
+        },
+        {
+          "country": "EG",
+          "type": 4,
+          "date": "2025-03-12"
+        },
+        {
+          "country": "ES",
+          "type": 3,
+          "date": "2024-11-29"
+        },
+        {
+          "country": "ES",
+          "type": 4,
+          "date": "2025-03-12"
+        },
+        {
+          "country": "FI",
+          "type": 3,
+          "date": "2024-11-29"
+        },
+        {
+          "country": "FI",
+          "type": 4,
+          "date": "2025-03-12"
+        },
+        {
+          "country": "FK",
+          "type": 4,
+          "date": "2025-03-12"
+        },
+        {
+          "country": "FO",
+          "type": 4,
+          "date": "2025-03-12"
+        },
+        {
+          "country": "FR",
+          "type": 3,
+          "date": "2024-11-27"
+        },
+        {
+          "country": "FR",
+          "type": 4,
+          "date": "2025-08-28"
+        },
+        {
+          "country": "FR",
+          "type": 5,
+          "date": "2025-03-27"
+        },
+        {
+          "country": "GB",
+          "type": 3,
+          "date": "2024-11-29"
+        },
+        {
+          "country": "GB",
+          "type": 4,
+          "date": "2025-01-28"
+        },
+        {
+          "country": "GB",
+          "type": 4,
+          "date": "2025-03-12"
+        },
+        {
+          "country": "GB",
+          "type": 5,
+          "date": "2025-03-17"
+        },
+        {
+          "country": "GD",
+          "type": 4,
+          "date": "2025-03-12"
+        },
+        {
+          "country": "GI",
+          "type": 4,
+          "date": "2025-03-12"
+        },
+        {
+          "country": "GL",
+          "type": 4,
+          "date": "2025-03-12"
+        },
+        {
+          "country": "GR",
+          "type": 3,
+          "date": "2024-11-28"
+        },
+        {
+          "country": "GR",
+          "type": 4,
+          "date": "2025-03-12"
+        },
+        {
+          "country": "GS",
+          "type": 4,
+          "date": "2025-03-12"
+        },
+        {
+          "country": "GT",
+          "type": 4,
+          "date": "2025-03-12"
+        },
+        {
+          "country": "GU",
+          "type": 4,
+          "date": "2025-01-28"
+        },
+        {
+          "country": "GU",
+          "type": 4,
+          "date": "2025-03-12"
+        },
+        {
+          "country": "GY",
+          "type": 4,
+          "date": "2025-03-12"
+        },
+        {
+          "country": "HK",
+          "type": 3,
+          "date": "2024-12-05"
+        },
+        {
+          "country": "HK",
+          "type": 4,
+          "date": "2025-03-12"
+        },
+        {
+          "country": "HN",
+          "type": 4,
+          "date": "2025-03-12"
+        },
+        {
+          "country": "HR",
+          "type": 3,
+          "date": "2024-11-28"
+        },
+        {
+          "country": "HR",
+          "type": 4,
+          "date": "2025-03-12"
+        },
+        {
+          "country": "HT",
+          "type": 4,
+          "date": "2025-03-12"
+        },
+        {
+          "country": "HU",
+          "type": 4,
+          "date": "2025-03-12"
+        },
+        {
+          "country": "ID",
+          "type": 3,
+          "date": "2024-11-27"
+        },
+        {
+          "country": "IE",
+          "type": 3,
+          "date": "2024-11-29"
+        },
+        {
+          "country": "IE",
+          "type": 4,
+          "date": "2025-03-12"
+        },
+        {
+          "country": "IL",
+          "type": 3,
+          "date": "2024-11-28"
+        },
+        {
+          "country": "IL",
+          "type": 4,
+          "date": "2025-03-12"
+        },
+        {
+          "country": "IN",
+          "type": 1,
+          "date": "2024-11-27"
+        },
+        {
+          "country": "IO",
+          "type": 4,
+          "date": "2025-03-12"
+        },
+        {
+          "country": "IQ",
+          "type": 4,
+          "date": "2025-03-12"
+        },
+        {
+          "country": "IS",
+          "type": 4,
+          "date": "2025-03-12"
+        },
+        {
+          "country": "IT",
+          "type": 3,
+          "date": "2024-11-27"
+        },
+        {
+          "country": "IT",
+          "type": 4,
+          "date": "2025-03-12"
+        },
+        {
+          "country": "JM",
+          "type": 4,
+          "date": "2025-03-12"
+        },
+        {
+          "country": "JO",
+          "type": 4,
+          "date": "2025-03-12"
+        },
+        {
+          "country": "JP",
+          "type": 3,
+          "date": "2024-12-06"
+        },
+        {
+          "country": "JP",
+          "type": 4,
+          "date": "2025-03-26"
+        },
+        {
+          "country": "JP",
+          "type": 5,
+          "date": "2025-04-16"
+        },
+        {
+          "country": "KN",
+          "type": 4,
+          "date": "2025-03-12"
+        },
+        {
+          "country": "KR",
+          "type": 3,
+          "date": "2024-11-27"
+        },
+        {
+          "country": "KR",
+          "type": 4,
+          "date": "2025-03-12"
+        },
+        {
+          "country": "KW",
+          "type": 4,
+          "date": "2025-03-12"
+        },
+        {
+          "country": "KY",
+          "type": 4,
+          "date": "2025-03-12"
+        },
+        {
+          "country": "KZ",
+          "type": 3,
+          "date": "2024-11-28"
+        },
+        {
+          "country": "LB",
+          "type": 4,
+          "date": "2025-03-12"
+        },
+        {
+          "country": "LC",
+          "type": 4,
+          "date": "2025-03-12"
+        },
+        {
+          "country": "LI",
+          "type": 4,
+          "date": "2025-03-12"
+        },
+        {
+          "country": "LT",
+          "type": 3,
+          "date": "2024-11-29"
+        },
+        {
+          "country": "LT",
+          "type": 4,
+          "date": "2025-03-12"
+        },
+        {
+          "country": "LU",
+          "type": 4,
+          "date": "2025-03-12"
+        },
+        {
+          "country": "LV",
+          "type": 4,
+          "date": "2025-03-12"
+        },
+        {
+          "country": "LY",
+          "type": 4,
+          "date": "2025-03-12"
+        },
+        {
+          "country": "MA",
+          "type": 4,
+          "date": "2025-03-12"
+        },
+        {
+          "country": "ME",
+          "type": 4,
+          "date": "2025-03-12"
+        },
+        {
+          "country": "MH",
+          "type": 4,
+          "date": "2025-03-12"
+        },
+        {
+          "country": "MK",
+          "type": 4,
+          "date": "2025-03-12"
+        },
+        {
+          "country": "MP",
+          "type": 4,
+          "date": "2025-01-28"
+        },
+        {
+          "country": "MP",
+          "type": 4,
+          "date": "2025-03-12"
+        },
+        {
+          "country": "MS",
+          "type": 4,
+          "date": "2025-03-12"
+        },
+        {
+          "country": "MT",
+          "type": 4,
+          "date": "2025-03-12"
+        },
+        {
+          "country": "MX",
+          "type": 3,
+          "date": "2024-11-28"
+        },
+        {
+          "country": "MX",
+          "type": 4,
+          "date": "2025-03-12"
+        },
+        {
+          "country": "MY",
+          "type": 3,
+          "date": "2024-11-28"
+        },
+        {
+          "country": "NF",
+          "type": 4,
+          "date": "2025-03-12"
+        },
+        {
+          "country": "NI",
+          "type": 4,
+          "date": "2025-03-12"
+        },
+        {
+          "country": "NL",
+          "type": 3,
+          "date": "2024-11-27"
+        },
+        {
+          "country": "NL",
+          "type": 4,
+          "date": "2025-03-12"
+        },
+        {
+          "country": "NO",
+          "type": 3,
+          "date": "2024-11-29"
+        },
+        {
+          "country": "NO",
+          "type": 4,
+          "date": "2025-03-12"
+        },
+        {
+          "country": "NU",
+          "type": 4,
+          "date": "2025-03-11"
+        },
+        {
+          "country": "NZ",
+          "type": 3,
+          "date": "2024-11-28"
+        },
+        {
+          "country": "NZ",
+          "type": 4,
+          "date": "2025-03-12"
+        },
+        {
+          "country": "OM",
+          "type": 4,
+          "date": "2025-03-12"
+        },
+        {
+          "country": "PA",
+          "type": 3,
+          "date": "2024-11-28"
+        },
+        {
+          "country": "PA",
+          "type": 4,
+          "date": "2025-03-12"
+        },
+        {
+          "country": "PE",
+          "type": 3,
+          "date": "2024-11-28"
+        },
+        {
+          "country": "PE",
+          "type": 4,
+          "date": "2025-03-12"
+        },
+        {
+          "country": "PH",
+          "type": 1,
+          "date": "2024-11-23"
+        },
+        {
+          "country": "PH",
+          "type": 3,
+          "date": "2024-11-27"
+        },
+        {
+          "country": "PH",
+          "type": 4,
+          "date": "2025-03-12"
+        },
+        {
+          "country": "PL",
+          "type": 3,
+          "date": "2024-11-29"
+        },
+        {
+          "country": "PL",
+          "type": 4,
+          "date": "2025-03-12"
+        },
+        {
+          "country": "PN",
+          "type": 4,
+          "date": "2025-03-11"
+        },
+        {
+          "country": "PR",
+          "type": 3,
+          "date": "2024-11-27"
+        },
+        {
+          "country": "PR",
+          "type": 4,
+          "date": "2025-01-28"
+        },
+        {
+          "country": "PR",
+          "type": 4,
+          "date": "2025-03-12"
+        },
+        {
+          "country": "PR",
+          "type": 5,
+          "date": "2025-03-18"
+        },
+        {
+          "country": "PS",
+          "type": 4,
+          "date": "2025-03-12"
+        },
+        {
+          "country": "PT",
+          "type": 4,
+          "date": "2025-03-12"
+        },
+        {
+          "country": "PY",
+          "type": 4,
+          "date": "2025-03-12"
+        },
+        {
+          "country": "QA",
+          "type": 4,
+          "date": "2025-03-12"
+        },
+        {
+          "country": "RO",
+          "type": 3,
+          "date": "2024-11-29"
+        },
+        {
+          "country": "RO",
+          "type": 4,
+          "date": "2025-03-12"
+        },
+        {
+          "country": "RS",
+          "type": 4,
+          "date": "2025-03-12"
+        },
+        {
+          "country": "RU",
+          "type": 3,
+          "date": "2024-11-21"
+        },
+        {
+          "country": "SA",
+          "type": 4,
+          "date": "2025-03-12"
+        },
+        {
+          "country": "SE",
+          "type": 3,
+          "date": "2024-11-29"
+        },
+        {
+          "country": "SE",
+          "type": 4,
+          "date": "2025-03-12"
+        },
+        {
+          "country": "SG",
+          "type": 3,
+          "date": "2024-11-28"
+        },
+        {
+          "country": "SG",
+          "type": 4,
+          "date": "2025-03-12"
+        },
+        {
+          "country": "SH",
+          "type": 4,
+          "date": "2025-03-12"
+        },
+        {
+          "country": "SI",
+          "type": 4,
+          "date": "2025-03-12"
+        },
+        {
+          "country": "SJ",
+          "type": 4,
+          "date": "2025-03-12"
+        },
+        {
+          "country": "SK",
+          "type": 3,
+          "date": "2024-11-28"
+        },
+        {
+          "country": "SK",
+          "type": 4,
+          "date": "2025-03-12"
+        },
+        {
+          "country": "SM",
+          "type": 4,
+          "date": "2025-03-12"
+        },
+        {
+          "country": "SR",
+          "type": 4,
+          "date": "2025-03-12"
+        },
+        {
+          "country": "SV",
+          "type": 3,
+          "date": "2024-11-28"
+        },
+        {
+          "country": "SV",
+          "type": 4,
+          "date": "2025-03-12"
+        },
+        {
+          "country": "TC",
+          "type": 4,
+          "date": "2025-03-12"
+        },
+        {
+          "country": "TH",
+          "type": 3,
+          "date": "2024-12-04"
+        },
+        {
+          "country": "TK",
+          "type": 4,
+          "date": "2025-03-12"
+        },
+        {
+          "country": "TN",
+          "type": 4,
+          "date": "2025-03-12"
+        },
+        {
+          "country": "TR",
+          "type": 3,
+          "date": "2024-11-29"
+        },
+        {
+          "country": "TR",
+          "type": 4,
+          "date": "2025-03-12"
+        },
+        {
+          "country": "TT",
+          "type": 4,
+          "date": "2025-03-12"
+        },
+        {
+          "country": "TW",
+          "type": 3,
+          "date": "2024-11-28"
+        },
+        {
+          "country": "TW",
+          "type": 4,
+          "date": "2025-03-12"
+        },
+        {
+          "country": "UA",
+          "type": 3,
+          "date": "2024-11-28"
+        },
+        {
+          "country": "US",
+          "type": 1,
+          "date": "2024-11-21"
+        },
+        {
+          "country": "US",
+          "type": 3,
+          "date": "2024-11-27"
+        },
+        {
+          "country": "US",
+          "type": 4,
+          "date": "2025-01-28"
+        },
+        {
+          "country": "US",
+          "type": 4,
+          "date": "2025-03-12"
+        },
+        {
+          "country": "US",
+          "type": 5,
+          "date": "2025-03-18"
+        },
+        {
+          "country": "UY",
+          "type": 4,
+          "date": "2025-03-12"
+        },
+        {
+          "country": "VA",
+          "type": 4,
+          "date": "2025-03-12"
+        },
+        {
+          "country": "VC",
+          "type": 4,
+          "date": "2025-03-12"
+        },
+        {
+          "country": "VE",
+          "type": 4,
+          "date": "2025-03-12"
+        },
+        {
+          "country": "VG",
+          "type": 4,
+          "date": "2025-03-12"
+        },
+        {
+          "country": "VI",
+          "type": 3,
+          "date": "2024-11-27"
+        },
+        {
+          "country": "VI",
+          "type": 4,
+          "date": "2025-01-28"
+        },
+        {
+          "country": "VI",
+          "type": 4,
+          "date": "2025-03-12"
+        },
+        {
+          "country": "VI",
+          "type": 5,
+          "date": "2025-03-18"
+        },
+        {
+          "country": "VN",
+          "type": 3,
+          "date": "2024-11-29"
+        },
+        {
+          "country": "YE",
+          "type": 4,
+          "date": "2025-03-12"
+        },
+        {
+          "country": "ZA",
+          "type": 3,
+          "date": "2024-11-29"
+        },
+        {
+          "country": "ZA",
+          "type": 4,
+          "date": "2025-03-12"
+        }
+      ],
+      "source_url": "https://www.themoviedb.org/movie/1241982",
+      "fetched_at": "2026-12-08T19:48:37+01:00"
+    },
+    "12177": {
+      "id": "tmdb:12177",
+      "tmdb_id": 12177,
+      "title": "El gurú del buen rollo",
+      "original_title": "The Love Guru",
+      "year": 2008,
+      "director": "Marco Schnabel",
+      "directors": [
+        "Marco Schnabel"
+      ],
+      "runtime": 87,
+      "poster_path": "/k0DzninBIULWq7z8wPrUvvWUE0e.jpg",
+      "aliases": [
+        "El gurú del buen rollo",
+        "Love Gouru",
+        "Love Guru",
+        "O Guru do Amor",
+        "Секс Гуру"
+      ],
+      "releases": [
+        {
+          "country": "AU",
+          "type": 3,
+          "date": "2008-07-10"
+        },
+        {
+          "country": "BR",
+          "type": 3,
+          "date": "2008-06-27"
+        },
+        {
+          "country": "CH",
+          "type": 4,
+          "date": "2008-09-17"
+        },
+        {
+          "country": "DE",
+          "type": 3,
+          "date": "2008-10-02"
+        },
+        {
+          "country": "DK",
+          "type": 3,
+          "date": "2008-09-05"
+        },
+        {
+          "country": "FR",
+          "type": 3,
+          "date": "2008-09-17"
+        },
+        {
+          "country": "GB",
+          "type": 3,
+          "date": "2008-08-01"
+        },
+        {
+          "country": "IE",
+          "type": 4,
+          "date": "2008-08-01"
+        },
+        {
+          "country": "IT",
+          "type": 3,
+          "date": "2008-08-01"
+        },
+        {
+          "country": "JP",
+          "type": 4,
+          "date": "2008-11-24"
+        },
+        {
+          "country": "NL",
+          "type": 3,
+          "date": "2008-09-04"
+        },
+        {
+          "country": "SK",
+          "type": 6,
+          "date": "2024-05-22"
+        },
+        {
+          "country": "SK",
+          "type": 6,
+          "date": "2010-06-14"
+        },
+        {
+          "country": "US",
+          "type": 3,
+          "date": "2008-06-20"
+        },
+        {
+          "country": "US",
+          "type": 4,
+          "date": "2008-09-16"
+        },
+        {
+          "country": "VN",
+          "type": 3,
+          "date": "2008-09-26"
+        }
+      ],
+      "source_url": "https://www.themoviedb.org/movie/12177",
+      "fetched_at": "2026-12-08T19:48:37+01:00"
+    },
+    "9027": {
+      "id": "tmdb:9027",
+      "tmdb_id": 9027,
+      "title": "El gurú del sexo",
+      "original_title": "The Guru",
+      "year": 2002,
+      "director": "Daisy von Scherler Mayer",
+      "directors": [
+        "Daisy von Scherler Mayer"
+      ],
+      "runtime": 90,
+      "poster_path": "/97EPUhuY1PKUB086ySo04GwErpp.jpg",
+      "aliases": [
+        "Der Sex-Guru",
+        "El Gurú del Sexo"
+      ],
+      "releases": [
+        {
+          "country": "AT",
+          "type": 4,
+          "date": "2002-10-11"
+        },
+        {
+          "country": "CH",
+          "type": 4,
+          "date": "2002-10-10"
+        },
+        {
+          "country": "CZ",
+          "type": 3,
+          "date": "2002-12-26"
+        },
+        {
+          "country": "DE",
+          "type": 3,
+          "date": "2002-10-17"
+        },
+        {
+          "country": "GB",
+          "type": 3,
+          "date": "2002-08-23"
+        },
+        {
+          "country": "IE",
+          "type": 4,
+          "date": "2002-08-23"
+        },
+        {
+          "country": "JP",
+          "type": 4,
+          "date": "2003-07-25"
+        },
+        {
+          "country": "SK",
+          "type": 4,
+          "date": "2026-09-28"
+        },
+        {
+          "country": "US",
+          "type": 3,
+          "date": "2002-08-21"
+        }
+      ],
+      "source_url": "https://www.themoviedb.org/movie/9027",
+      "fetched_at": "2026-12-08T19:48:38+01:00"
+    },
+    "1259983": {
+      "id": "tmdb:1259983",
+      "tmdb_id": 1259983,
+      "title": "Gurú",
+      "original_title": "Gourou",
+      "year": 2026,
+      "director": "Yann Gozlan",
+      "directors": [
+        "Yann Gozlan"
+      ],
+      "runtime": 126,
+      "poster_path": "/jyApsgqoJrvV9O3xpNyCYjl9qc6.jpg",
+      "aliases": [
+        "Coach",
+        "Guru",
+        "Gurú"
+      ],
+      "releases": [
+        {
+          "country": "AU",
+          "type": 1,
+          "date": "2026-03-05"
+        },
+        {
+          "country": "CH",
+          "type": 1,
+          "date": "2025-11-07"
+        },
+        {
+          "country": "CZ",
+          "type": 3,
+          "date": "2026-09-10"
+        },
+        {
+          "country": "DE",
+          "type": 3,
+          "date": "2026-06-18"
+        },
+        {
+          "country": "EE",
+          "type": 3,
+          "date": "2026-04-24"
+        },
+        {
+          "country": "ES",
+          "type": 3,
+          "date": "2026-12-11"
+        },
+        {
+          "country": "FR",
+          "type": 3,
+          "date": "2026-01-28"
+        },
+        {
+          "country": "FR",
+          "type": 4,
+          "date": "2026-09-18"
+        },
+        {
+          "country": "FR",
+          "type": 5,
+          "date": "2026-05-28"
+        },
+        {
+          "country": "FR",
+          "type": 6,
+          "date": "2026-09-18"
+        },
+        {
+          "country": "HK",
+          "type": 1,
+          "date": "2025-11-29"
+        },
+        {
+          "country": "PT",
+          "type": 3,
+          "date": "2026-08-27"
+        },
+        {
+          "country": "RU",
+          "type": 3,
+          "date": "2026-04-16"
+        },
+        {
+          "country": "UA",
+          "type": 3,
+          "date": "2026-04-09"
+        }
+      ],
+      "source_url": "https://www.themoviedb.org/movie/1259983",
+      "fetched_at": "2026-12-08T19:48:38+01:00",
+      "vote_count": 358,
+      "vote_average": 6.038,
+      "statistics_checked_at": "2026-12-08T19:48:38+01:00"
+    },
+    "252838": {
+      "id": "tmdb:252838",
+      "tmdb_id": 252838,
+      "title": "El gurú de las bodas",
+      "original_title": "The Wedding Ringer",
+      "year": 2015,
+      "director": "Jeremy Garelick",
+      "directors": [
+        "Jeremy Garelick"
+      ],
+      "runtime": 101,
+      "poster_path": "/ilKzvVJhghzfiK4qiTwc5qjtKhm.jpg",
+      "aliases": [
+        "Alquiler de padrinos",
+        "Padrinhos LTDA.",
+        "The Golden Tux",
+        "ベストマン シャイな花婿と壮大なる悪夢の2週間",
+        "ベストマン シャイな花婿と壮大なる悪夢の２週間",
+        "伴郎友沒友",
+        "더 웨딩 링어",
+        "웨딩 링거",
+        "웨딩 링어"
+      ],
+      "releases": [
+        {
+          "country": "AT",
+          "type": 3,
+          "date": "2015-03-12"
+        },
+        {
+          "country": "AU",
+          "type": 3,
+          "date": "2015-02-12"
+        },
+        {
+          "country": "BG",
+          "type": 3,
+          "date": "2015-01-16"
+        },
+        {
+          "country": "BR",
+          "type": 3,
+          "date": "2015-03-26"
+        },
+        {
+          "country": "CZ",
+          "type": 4,
+          "date": "2015-04-23"
+        },
+        {
+          "country": "DE",
+          "type": 3,
+          "date": "2015-03-12"
+        },
+        {
+          "country": "DK",
+          "type": 3,
+          "date": "2015-03-26"
+        },
+        {
+          "country": "DK",
+          "type": 5,
+          "date": "2015-08-28"
+        },
+        {
+          "country": "ES",
+          "type": 3,
+          "date": "2015-05-08"
+        },
+        {
+          "country": "FR",
+          "type": 4,
+          "date": "2015-04-26"
+        },
+        {
+          "country": "FR",
+          "type": 4,
+          "date": "2022-05-01"
+        },
+        {
+          "country": "FR",
+          "type": 5,
+          "date": "2016-01-06"
+        },
+        {
+          "country": "GB",
+          "type": 3,
+          "date": "2015-02-20"
+        },
+        {
+          "country": "GR",
+          "type": 5,
+          "date": "2015-04-27"
+        },
+        {
+          "country": "HU",
+          "type": 3,
+          "date": "2015-03-26"
+        },
+        {
+          "country": "IE",
+          "type": 3,
+          "date": "2015-02-20"
+        },
+        {
+          "country": "JP",
+          "type": 4,
+          "date": "2015-11-04"
+        },
+        {
+          "country": "KR",
+          "type": 4,
+          "date": "2015-04-21"
+        },
+        {
+          "country": "NL",
+          "type": 5,
+          "date": "2015-08-19"
+        },
+        {
+          "country": "PL",
+          "type": 4,
+          "date": "2015-07-08"
+        },
+        {
+          "country": "PT",
+          "type": 3,
+          "date": "2015-02-26"
+        },
+        {
+          "country": "RO",
+          "type": 4,
+          "date": "2015-01-30"
+        },
+        {
+          "country": "SE",
+          "type": 3,
+          "date": "2015-02-25"
+        },
+        {
+          "country": "SE",
+          "type": 5,
+          "date": "2015-08-24"
+        },
+        {
+          "country": "US",
+          "type": 1,
+          "date": "2015-01-06"
+        },
+        {
+          "country": "US",
+          "type": 3,
+          "date": "2015-01-16"
+        },
+        {
+          "country": "US",
+          "type": 5,
+          "date": "2015-04-28"
+        }
+      ],
+      "source_url": "https://www.themoviedb.org/movie/252838",
+      "fetched_at": "2026-12-08T19:48:38+01:00"
+    },
+    "9713": {
+      "id": "tmdb:9713",
+      "tmdb_id": 9713,
+      "title": "El gurú",
+      "original_title": "Holy Man",
+      "year": 1998,
+      "director": "Stephen Herek",
+      "directors": [
+        "Stephen Herek"
+      ],
+      "runtime": 114,
+      "poster_path": "/6jJoUKSZp8Q3y79E12p4dZzHc2A.jpg",
+      "aliases": [
+        "Agios anthropos",
+        "El gurú",
+        "El tele-Gurú",
+        "Mister G",
+        "摇钱树"
+      ],
+      "releases": [
+        {
+          "country": "CZ",
+          "type": 3,
+          "date": "1999-03-04"
+        },
+        {
+          "country": "DE",
+          "type": 3,
+          "date": "1999-06-03"
+        },
+        {
+          "country": "FR",
+          "type": 3,
+          "date": "1999-08-11"
+        },
+        {
+          "country": "FR",
+          "type": 4,
+          "date": "2021-02-23"
+        },
+        {
+          "country": "GB",
+          "type": 3,
+          "date": "1998-11-20"
+        },
+        {
+          "country": "GR",
+          "type": 3,
+          "date": "1999-11-22"
+        },
+        {
+          "country": "JP",
+          "type": 4,
+          "date": "2000-02-24"
+        },
+        {
+          "country": "PT",
+          "type": 3,
+          "date": "1999-04-23"
+        },
+        {
+          "country": "US",
+          "type": 3,
+          "date": "1998-10-08"
+        }
+      ],
+      "source_url": "https://www.themoviedb.org/movie/9713",
+      "fetched_at": "2026-12-08T19:48:38+01:00"
+    },
+    "621753": {
+      "id": "tmdb:621753",
+      "tmdb_id": 621753,
+      "title": "Bikram: Yogui, gurú, depredador",
+      "original_title": "Bikram: Yogi, Guru, Predator",
+      "year": 2019,
+      "director": "Eva Orner",
+      "directors": [
+        "Eva Orner"
+      ],
+      "runtime": 86,
+      "poster_path": "/4qzgxaWtAtl19YwHvtQ1E8Kju6P.jpg",
+      "aliases": [
+        "Bikram: Yogi, gourou, prédateur",
+        "ビクラムの正体 ヨガ、教祖、プレデター"
+      ],
+      "releases": [
+        {
+          "country": "CA",
+          "type": 1,
+          "date": "2019-09-10"
+        },
+        {
+          "country": "FR",
+          "type": 4,
+          "date": "2019-11-20"
+        },
+        {
+          "country": "NL",
+          "type": 4,
+          "date": "2019-11-20"
+        },
+        {
+          "country": "PL",
+          "type": 4,
+          "date": "2019-11-20"
+        },
+        {
+          "country": "RO",
+          "type": 4,
+          "date": "2019-09-10"
+        },
+        {
+          "country": "SG",
+          "type": 4,
+          "date": "2019-11-20"
+        }
+      ],
+      "source_url": "https://www.themoviedb.org/movie/621753",
+      "fetched_at": "2026-12-08T19:48:38+01:00"
+    },
+    "1276521": {
+      "id": "tmdb:1276521",
+      "tmdb_id": 1276521,
+      "title": "Charlie el superperro",
+      "original_title": "Charlie the Wonderdog",
+      "year": 2025,
+      "director": "Shea Wageman",
+      "directors": [
+        "Shea Wageman"
+      ],
+      "runtime": 92,
+      "poster_path": "/4EQZV1gne05R8UT217BBu59WeJr.jpg",
+      "aliases": [
+        "Charlie de wonderhond",
+        "Charlie el Superperro",
+        "Charlie, o Super Cão",
+        "Súper Canino",
+        "Süper Köpek Charlie",
+        "Čarlis nuostabusis",
+        "צ'ארלי כלב הפלא"
+      ],
+      "releases": [
+        {
+          "country": "AT",
+          "type": 3,
+          "date": "2026-01-29"
+        },
+        {
+          "country": "BE",
+          "type": 3,
+          "date": "2026-02-11"
+        },
+        {
+          "country": "BG",
+          "type": 3,
+          "date": "2026-01-09"
+        },
+        {
+          "country": "BR",
+          "type": 4,
+          "date": "2026-04-09"
+        },
+        {
+          "country": "CA",
+          "type": 3,
+          "date": "2026-01-16"
+        },
+        {
+          "country": "CO",
+          "type": 3,
+          "date": "2026-09-17"
+        },
+        {
+          "country": "CZ",
+          "type": 3,
+          "date": "2026-02-05"
+        },
+        {
+          "country": "DE",
+          "type": 3,
+          "date": "2026-01-29"
+        },
+        {
+          "country": "EE",
+          "type": 3,
+          "date": "2026-01-16"
+        },
+        {
+          "country": "ES",
+          "type": 3,
+          "date": "2026-12-11"
+        },
+        {
+          "country": "FR",
+          "type": 3,
+          "date": "2026-02-04"
+        },
+        {
+          "country": "GB",
+          "type": 3,
+          "date": "2026-05-22"
+        },
+        {
+          "country": "GR",
+          "type": 3,
+          "date": "2026-02-26"
+        },
+        {
+          "country": "GT",
+          "type": 3,
+          "date": "2026-12-03"
+        },
+        {
+          "country": "HU",
+          "type": 3,
+          "date": "2026-04-30"
+        },
+        {
+          "country": "IL",
+          "type": 3,
+          "date": "2026-09-24"
+        },
+        {
+          "country": "IT",
+          "type": 4,
+          "date": "2026-06-22"
+        },
+        {
+          "country": "LV",
+          "type": 3,
+          "date": "2026-02-06"
+        },
+        {
+          "country": "MX",
+          "type": 3,
+          "date": "2026-10-15"
+        },
+        {
+          "country": "NA",
+          "type": 3,
+          "date": "2026-01-23"
+        },
+        {
+          "country": "NL",
+          "type": 3,
+          "date": "2026-02-11"
+        },
+        {
+          "country": "PL",
+          "type": 3,
+          "date": "2025-10-24"
+        },
+        {
+          "country": "PT",
+          "type": 3,
+          "date": "2027-01-14"
+        },
+        {
+          "country": "QA",
+          "type": 3,
+          "date": "2026-01-15"
+        },
+        {
+          "country": "RO",
+          "type": 3,
+          "date": "2026-01-30"
+        },
+        {
+          "country": "RO",
+          "type": 4,
+          "date": "2026-04-10"
+        },
+        {
+          "country": "RU",
+          "type": 3,
+          "date": "2026-01-29"
+        },
+        {
+          "country": "RU",
+          "type": 4,
+          "date": "2026-04-25"
+        },
+        {
+          "country": "SE",
+          "type": 3,
+          "date": "2026-09-11"
+        },
+        {
+          "country": "SK",
+          "type": 3,
+          "date": "2026-02-19"
+        },
+        {
+          "country": "TR",
+          "type": 3,
+          "date": "2026-09-25"
+        },
+        {
+          "country": "TW",
+          "type": 3,
+          "date": "2026-07-24"
+        },
+        {
+          "country": "UA",
+          "type": 3,
+          "date": "2026-01-15"
+        },
+        {
+          "country": "US",
+          "type": 3,
+          "date": "2026-01-16"
+        },
+        {
+          "country": "VN",
+          "type": 3,
+          "date": "2026-08-28"
+        },
+        {
+          "country": "ZA",
+          "type": 3,
+          "date": "2026-01-23"
+        }
+      ],
+      "source_url": "https://www.themoviedb.org/movie/1276521",
+      "fetched_at": "2026-12-08T19:48:39+01:00",
+      "vote_count": 32,
+      "vote_average": 6.2,
+      "statistics_checked_at": "2026-12-08T19:48:40+01:00"
+    },
+    "1580923": {
+      "id": "tmdb:1580923",
+      "tmdb_id": 1580923,
+      "title": "El arte de lo sencillo",
+      "original_title": "El arte de lo sencillo",
+      "year": 2025,
+      "director": "Arpad Bondy, Magdalena Puigserver",
+      "directors": [
+        "Arpad Bondy",
+        "Magdalena Puigserver"
+      ],
+      "runtime": 36,
+      "poster_path": "/duuI2HNP0ARc9vIO2PKsTZHLX55.jpg",
+      "aliases": [],
+      "releases": [
+        {
+          "country": "ES",
+          "type": 1,
+          "date": "2025-08-30"
+        }
+      ],
+      "source_url": "https://www.themoviedb.org/movie/1580923",
+      "fetched_at": "2026-12-08T19:48:40+01:00"
+    },
+    "1132224": {
+      "id": "tmdb:1132224",
+      "tmdb_id": 1132224,
+      "title": "El arte de hacer lo sencillo, complicado.",
+      "original_title": "El arte de hacer lo sencillo, complicado.",
+      "year": 2023,
+      "director": "Maria Jose Noriega, Karla Enriqueta Noriega",
+      "directors": [
+        "Maria Jose Noriega",
+        "Karla Enriqueta Noriega"
+      ],
+      "runtime": 15,
+      "poster_path": "/abLwGLkl630BvVtMBeK6hXqnzBQ.jpg",
+      "aliases": [],
+      "releases": [
+        {
+          "country": "CA",
+          "type": 1,
+          "date": "2023-05-24"
+        }
+      ],
+      "source_url": "https://www.themoviedb.org/movie/1132224",
+      "fetched_at": "2026-12-08T19:48:41+01:00"
+    },
+    "1386309": {
+      "id": "tmdb:1386309",
+      "tmdb_id": 1386309,
+      "title": "Censurada",
+      "original_title": "Censurada",
+      "year": 2026,
+      "director": "Mario Garza",
+      "directors": [
+        "Mario Garza"
+      ],
+      "runtime": 85,
+      "poster_path": "/y1oheyWpXb7cwJY8ZyXTwN8N0ZN.jpg",
+      "aliases": [],
+      "releases": [
+        {
+          "country": "ES",
+          "type": 3,
+          "date": "2026-12-11"
+        },
+        {
+          "country": "US",
+          "type": 1,
+          "date": "2025-09-21"
+        }
+      ],
+      "source_url": "https://www.themoviedb.org/movie/1386309",
+      "fetched_at": "2026-12-08T19:48:41+01:00",
+      "vote_count": 0,
+      "vote_average": 0.0,
+      "statistics_checked_at": "2026-12-08T19:48:42+01:00"
+    },
+    "1614724": {
+      "id": "tmdb:1614724",
+      "tmdb_id": 1614724,
+      "title": "La cançó censurada",
+      "original_title": "La cançó censurada",
+      "year": 2016,
+      "director": "Lluís Danés",
+      "directors": [
+        "Lluís Danés"
+      ],
+      "runtime": 0,
+      "poster_path": "/f1bbw36LcTgS1St5RvT4UgT74x9.jpg",
+      "aliases": [],
+      "releases": [
+        {
+          "country": "ES",
+          "type": 1,
+          "date": "2016-01-19"
+        }
+      ],
+      "source_url": "https://www.themoviedb.org/movie/1614724",
+      "fetched_at": "2026-12-08T19:48:41+01:00"
+    },
+    "1031687": {
+      "id": "tmdb:1031687",
+      "tmdb_id": 1031687,
+      "title": "Making Of: Yo Sin Ella: versión censurada",
+      "original_title": "Making Of: Yo Sin Ella: versión censurada",
+      "year": 2022,
+      "director": "Sebastián Coloma",
+      "directors": [
+        "Sebastián Coloma"
+      ],
+      "runtime": 8,
+      "poster_path": null,
+      "aliases": [],
+      "releases": [
+        {
+          "country": "CL",
+          "type": 4,
+          "date": "2022-10-03"
+        }
+      ],
+      "source_url": "https://www.themoviedb.org/movie/1031687",
+      "fetched_at": "2026-12-08T19:48:41+01:00"
+    },
+    "1739627": {
+      "id": "tmdb:1739627",
+      "tmdb_id": 1739627,
+      "title": "Descifrando a Hermida",
+      "original_title": "Descifrando a Hermida",
+      "year": null,
+      "director": "Eteban Magaz",
+      "directors": [
+        "Eteban Magaz"
+      ],
+      "runtime": 60,
+      "poster_path": "/3Rn0cDiKcTO0KwVDWMwuyZrcU5P.jpg",
+      "aliases": [],
+      "releases": [],
+      "source_url": "https://www.themoviedb.org/movie/1739627",
+      "fetched_at": "2026-12-08T19:48:42+01:00"
+    },
+    "431580": {
+      "id": "tmdb:431580",
+      "tmdb_id": 431580,
+      "title": "Abominable",
+      "original_title": "Abominable",
+      "year": 2019,
+      "director": "Jill Culton",
+      "directors": [
+        "Jill Culton"
+      ],
+      "runtime": 97,
+      "poster_path": "/436T2Ct0SyQlb262ogsHLumepwi.jpg",
+      "aliases": [
+        "Abominable",
+        "Den avskyelige snømannen",
+        "Everest",
+        "Everest: Mladi Jeti",
+        "Lumepoiss Everest",
+        "Mladi jeti",
+        "スノーベイビー",
+        "長毛雪寶",
+        "雪人奇缘",
+        "스노우몬스터",
+        "어바머너블"
+      ],
+      "releases": [
+        {
+          "country": "AT",
+          "type": 3,
+          "date": "2019-09-27"
+        },
+        {
+          "country": "AU",
+          "type": 3,
+          "date": "2019-09-19"
+        },
+        {
+          "country": "BR",
+          "type": 3,
+          "date": "2019-09-26"
+        },
+        {
+          "country": "BR",
+          "type": 4,
+          "date": "2020-01-10"
+        },
+        {
+          "country": "CA",
+          "type": 1,
+          "date": "2019-09-07"
+        },
+        {
+          "country": "CA",
+          "type": 3,
+          "date": "2019-09-27"
+        },
+        {
+          "country": "CH",
+          "type": 3,
+          "date": "2019-10-23"
+        },
+        {
+          "country": "CN",
+          "type": 3,
+          "date": "2019-10-01"
+        },
+        {
+          "country": "CZ",
+          "type": 3,
+          "date": "2019-10-24"
+        },
+        {
+          "country": "DE",
+          "type": 3,
+          "date": "2019-09-26"
+        },
+        {
+          "country": "DK",
+          "type": 3,
+          "date": "2019-10-03"
+        },
+        {
+          "country": "ES",
+          "type": 3,
+          "date": "2019-10-11"
+        },
+        {
+          "country": "ES",
+          "type": 5,
+          "date": "2020-01-31"
+        },
+        {
+          "country": "FI",
+          "type": 3,
+          "date": "2019-10-18"
+        },
+        {
+          "country": "FR",
+          "type": 3,
+          "date": "2019-10-23"
+        },
+        {
+          "country": "FR",
+          "type": 5,
+          "date": "2020-04-04"
+        },
+        {
+          "country": "GB",
+          "type": 1,
+          "date": "2019-10-05"
+        },
+        {
+          "country": "GB",
+          "type": 3,
+          "date": "2019-10-11"
+        },
+        {
+          "country": "GB",
+          "type": 5,
+          "date": "2020-02-10"
+        },
+        {
+          "country": "GR",
+          "type": 3,
+          "date": "2019-10-24"
+        },
+        {
+          "country": "HK",
+          "type": 3,
+          "date": "2019-10-01"
+        },
+        {
+          "country": "HU",
+          "type": 3,
+          "date": "2019-10-24"
+        },
+        {
+          "country": "IE",
+          "type": 3,
+          "date": "2019-10-11"
+        },
+        {
+          "country": "IT",
+          "type": 3,
+          "date": "2019-10-03"
+        },
+        {
+          "country": "JP",
+          "type": 4,
+          "date": "2019-09-19"
+        },
+        {
+          "country": "KR",
+          "type": 4,
+          "date": "2019-11-08"
+        },
+        {
+          "country": "MX",
+          "type": 3,
+          "date": "2019-09-27"
+        },
+        {
+          "country": "NL",
+          "type": 3,
+          "date": "2019-10-10"
+        },
+        {
+          "country": "PL",
+          "type": 4,
+          "date": "2019-10-11"
+        },
+        {
+          "country": "PT",
+          "type": 3,
+          "date": "2019-10-17"
+        },
+        {
+          "country": "RO",
+          "type": 1,
+          "date": "2019-09-19"
+        },
+        {
+          "country": "RU",
+          "type": 3,
+          "date": "2019-10-03"
+        },
+        {
+          "country": "SE",
+          "type": 3,
+          "date": "2019-10-25"
+        },
+        {
+          "country": "SG",
+          "type": 3,
+          "date": "2019-11-07"
+        },
+        {
+          "country": "SI",
+          "type": 3,
+          "date": "2019-10-17"
+        },
+        {
+          "country": "SK",
+          "type": 3,
+          "date": "2019-10-24"
+        },
+        {
+          "country": "SK",
+          "type": 6,
+          "date": "2024-12-22"
+        },
+        {
+          "country": "TH",
+          "type": 3,
+          "date": "2019-09-26"
+        },
+        {
+          "country": "UA",
+          "type": 3,
+          "date": "2019-10-27"
+        },
+        {
+          "country": "US",
+          "type": 3,
+          "date": "2019-09-27"
+        },
+        {
+          "country": "US",
+          "type": 4,
+          "date": "2019-12-03"
+        },
+        {
+          "country": "US",
+          "type": 5,
+          "date": "2019-12-17"
+        },
+        {
+          "country": "VN",
+          "type": 3,
+          "date": "2019-10-04"
+        }
+      ],
+      "source_url": "https://www.themoviedb.org/movie/431580",
+      "fetched_at": "2026-12-08T19:48:43+01:00"
+    },
+    "379170": {
+      "id": "tmdb:379170",
+      "tmdb_id": 379170,
+      "title": "Sherlock: la novia abominable",
+      "original_title": "Sherlock: The Abominable Bride",
+      "year": 2016,
+      "director": "Douglas Mackinnon",
+      "directors": [
+        "Douglas Mackinnon"
+      ],
+      "runtime": 90,
+      "poster_path": "/xmhJiJjDEQ7I6pcVzr01fLPwlhv.jpg",
+      "aliases": [
+        "A Noiva Abominável",
+        "Přízračná nevěsta",
+        "SHERLOCK/シャーロック 忌まわしき花嫁",
+        "Sherlock - A Noiva Abominável",
+        "Sherlock – Die Braut des Grauens",
+        "Sherlock: L'Effroyable Mariée",
+        "Sherlock: L'abominevole sposa",
+        "The Abominable Bride",
+        "Upiorna panna młoda",
+        "Шерлок: Огидна наречена",
+        "Шерлок: Ужасяващата булка",
+        "神探夏洛克：可恶的新娘",
+        "神探夏洛克：地狱的新娘",
+        "셜록: 유령신부"
+      ],
+      "releases": [
+        {
+          "country": "BR",
+          "type": 3,
+          "date": "2016-01-01"
+        },
+        {
+          "country": "DE",
+          "type": 6,
+          "date": "2016-03-28"
+        },
+        {
+          "country": "GB",
+          "type": 2,
+          "date": "2016-01-01"
+        },
+        {
+          "country": "GB",
+          "type": 6,
+          "date": "2016-01-01"
+        },
+        {
+          "country": "IT",
+          "type": 2,
+          "date": "2016-02-12"
+        },
+        {
+          "country": "KR",
+          "type": 3,
+          "date": "2016-01-02"
+        },
+        {
+          "country": "PL",
+          "type": 2,
+          "date": "2016-01-07"
+        },
+        {
+          "country": "RU",
+          "type": 3,
+          "date": "2016-01-22"
+        },
+        {
+          "country": "US",
+          "type": 2,
+          "date": "2016-01-05"
+        },
+        {
+          "country": "US",
+          "type": 6,
+          "date": "2016-01-01"
+        }
+      ],
+      "source_url": "https://www.themoviedb.org/movie/379170",
+      "fetched_at": "2026-12-08T19:48:43+01:00"
+    },
+    "10011": {
+      "id": "tmdb:10011",
+      "tmdb_id": 10011,
+      "title": "Abominable",
+      "original_title": "Abominable",
+      "year": 2006,
+      "director": "Ryan Schifrin",
+      "directors": [
+        "Ryan Schifrin"
+      ],
+      "runtime": 94,
+      "poster_path": "/hVz9kkRU0RmkjHrb1JQBLlQCncS.jpg",
+      "aliases": [
+        "Abominable - Entsetzlich",
+        "Мерзость"
+      ],
+      "releases": [
+        {
+          "country": "DE",
+          "type": 3,
+          "date": "2007-03-08"
+        },
+        {
+          "country": "DE",
+          "type": 4,
+          "date": "2021-06-06"
+        },
+        {
+          "country": "US",
+          "type": 3,
+          "date": "2006-04-10"
+        }
+      ],
+      "source_url": "https://www.themoviedb.org/movie/10011",
+      "fetched_at": "2026-12-08T19:48:43+01:00"
+    },
+    "38006": {
+      "id": "tmdb:38006",
+      "tmdb_id": 38006,
+      "title": "El abominable hombre de las nieves",
+      "original_title": "The Abominable Snowman",
+      "year": 1957,
+      "director": "Val Guest",
+      "directors": [
+        "Val Guest"
+      ],
+      "runtime": 85,
+      "poster_path": "/oM9sBLictHHCHSBioH1Z7So7S9M.jpg",
+      "aliases": [
+        "Das Geheimnis des Himalaya",
+        "El abominable hombre de las nieves",
+        "Förtelmes havasi ember",
+        "Il mostruoso uomo delle nevi",
+        "Le redoutable homme des neiges",
+        "Lumihirviö",
+        "O Abominável Homem da Neve",
+        "O Abominável Homem das Neves",
+        "O Monstro do Himalaia",
+        "O hionanthropos ton imalaion",
+        "Odrazajacy czlowiek sniegu",
+        "Sneeuwmannen van de Himalaya",
+        "Snömannen",
+        "Snömonstret",
+        "The Abominable Snowman of the Himalayas",
+        "Yeti, der Schneemensch",
+        "Отвратительный снежный человек",
+        "Снежный человек"
+      ],
+      "releases": [
+        {
+          "country": "FR",
+          "type": 5,
+          "date": "2005-10-05"
+        },
+        {
+          "country": "FR",
+          "type": 5,
+          "date": "2022-08-03"
+        },
+        {
+          "country": "GB",
+          "type": 3,
+          "date": "1957-08-26"
+        },
+        {
+          "country": "GB",
+          "type": 5,
+          "date": "2011-09-12"
+        },
+        {
+          "country": "US",
+          "type": 3,
+          "date": "1957-10-01"
+        }
+      ],
+      "source_url": "https://www.themoviedb.org/movie/38006",
+      "fetched_at": "2026-12-08T19:48:43+01:00"
+    },
+    "150776": {
+      "id": "tmdb:150776",
+      "tmdb_id": 150776,
+      "title": "Abominable Christmas",
+      "original_title": "Abominable Christmas",
+      "year": 2012,
+      "director": "Chad Van De Keere",
+      "directors": [
+        "Chad Van De Keere"
+      ],
+      "runtime": 44,
+      "poster_path": "/hshCr07tDJOQV84yX85k3u5M2rG.jpg",
+      "aliases": [
+        "A Monster Christmas",
+        "L'Abominable Noël"
+      ],
+      "releases": [
+        {
+          "country": "FR",
+          "type": 5,
+          "date": "2013-12-09"
+        },
+        {
+          "country": "US",
+          "type": 4,
+          "date": "2012-10-23"
+        },
+        {
+          "country": "US",
+          "type": 5,
+          "date": "2013-08-13"
+        },
+        {
+          "country": "US",
+          "type": 5,
+          "date": "2012-10-23"
+        },
+        {
+          "country": "US",
+          "type": 6,
+          "date": "2012-12-03"
+        }
+      ],
+      "source_url": "https://www.themoviedb.org/movie/150776",
+      "fetched_at": "2026-12-08T19:48:43+01:00"
+    },
+    "17965": {
+      "id": "tmdb:17965",
+      "tmdb_id": 17965,
+      "title": "El abominable Dr. Phibes",
+      "original_title": "The Abominable Dr. Phibes",
+      "year": 1971,
+      "director": "Robert Fuest",
+      "directors": [
+        "Robert Fuest"
+      ],
+      "runtime": 94,
+      "poster_path": "/4853HMKlJl1RozE6OyHBKQemCE0.jpg",
+      "aliases": [
+        "Champagner für den Satan",
+        "Das Schreckens-Cabinett des Dr. Phibes",
+        "Das Schreckenscabinett des Dr. Phibes",
+        "Den blodtörstige hämnaren",
+        "Dr. Phibes",
+        "El abominable doctor Phibes",
+        "Kaijin Dokutâ Faibusu",
+        "Ohavny Dr. Phibes",
+        "The Abominable Dr. Phibes",
+        "The Curse of Dr. Phibes",
+        "Ужасный доктор Файбс",
+        "恐怖博士菲布斯",
+        "恐怖博士费比斯",
+        "歌剧院杀人王",
+        "血咒追魂",
+        "魔鬼怪医",
+        "魔鬼怪婴"
+      ],
+      "releases": [
+        {
+          "country": "DE",
+          "type": 3,
+          "date": "1972-05-04"
+        },
+        {
+          "country": "GB",
+          "type": 3,
+          "date": "1971-04-01"
+        },
+        {
+          "country": "GB",
+          "type": 5,
+          "date": "2003-10-20"
+        },
+        {
+          "country": "IE",
+          "type": 3,
+          "date": "1972-03-03"
+        },
+        {
+          "country": "SK",
+          "type": 6,
+          "date": "1996-11-09"
+        },
+        {
+          "country": "US",
+          "type": 2,
+          "date": "1971-07-07"
+        },
+        {
+          "country": "US",
+          "type": 3,
+          "date": "1971-05-18"
+        },
+        {
+          "country": "US",
+          "type": 3,
+          "date": "2000-03-03"
+        },
+        {
+          "country": "US",
+          "type": 5,
+          "date": "2001-02-20"
+        },
+        {
+          "country": "US",
+          "type": 5,
+          "date": "1994-08-06"
+        }
+      ],
+      "source_url": "https://www.themoviedb.org/movie/17965",
+      "fetched_at": "2026-12-08T19:48:44+01:00"
+    },
+    "416435": {
+      "id": "tmdb:416435",
+      "tmdb_id": 416435,
+      "title": "Simon Boccanegra",
+      "original_title": "Simon Boccanegra",
+      "year": 1984,
+      "director": "Tito Capobianco, Brian Large",
+      "directors": [
+        "Tito Capobianco",
+        "Brian Large"
+      ],
+      "runtime": 150,
+      "poster_path": null,
+      "aliases": [],
+      "releases": [
+        {
+          "country": "US",
+          "type": 3,
+          "date": "1984-12-29"
+        }
+      ],
+      "source_url": "https://www.themoviedb.org/movie/416435",
+      "fetched_at": "2026-12-08T19:48:46+01:00"
+    },
+    "477326": {
+      "id": "tmdb:477326",
+      "tmdb_id": 477326,
+      "title": "Simon Boccanegra",
+      "original_title": "Simon Boccanegra",
+      "year": 2002,
+      "director": "Peter Stein",
+      "directors": [
+        "Peter Stein"
+      ],
+      "runtime": 137,
+      "poster_path": "/kaUBtrVoqeuwiQJgIZ7euGtEd1J.jpg",
+      "aliases": [],
+      "releases": [
+        {
+          "country": "AT",
+          "type": 3,
+          "date": "2002-10-22"
+        }
+      ],
+      "source_url": "https://www.themoviedb.org/movie/477326",
+      "fetched_at": "2026-12-08T19:48:46+01:00"
+    },
+    "577818": {
+      "id": "tmdb:577818",
+      "tmdb_id": 577818,
+      "title": "Simon Boccanegra",
+      "original_title": "Simon Boccanegra",
+      "year": 2008,
+      "director": "",
+      "directors": [],
+      "runtime": 140,
+      "poster_path": "/mbocmAh5Wn6QgSmPCqLo5lvk9Bf.jpg",
+      "aliases": [],
+      "releases": [
+        {
+          "country": "GB",
+          "type": 3,
+          "date": "2008-06-24"
+        }
+      ],
+      "source_url": "https://www.themoviedb.org/movie/577818",
+      "fetched_at": "2026-12-08T19:48:46+01:00"
+    },
+    "382040": {
+      "id": "tmdb:382040",
+      "tmdb_id": 382040,
+      "title": "Verdi: Simon Boccanegra",
+      "original_title": "Verdi: Simon Boccanegra",
+      "year": 2010,
+      "director": "Giorgio Gallione, Tiziano Mancini, Marina Bianchi",
+      "directors": [
+        "Giorgio Gallione",
+        "Tiziano Mancini",
+        "Marina Bianchi"
+      ],
+      "runtime": 137,
+      "poster_path": "/p6QpBD9ytLhmDbYB8yLmi7dcVw1.jpg",
+      "aliases": [],
+      "releases": [
+        {
+          "country": "IT",
+          "type": 1,
+          "date": "2010-03-23"
+        },
+        {
+          "country": "IT",
+          "type": 5,
+          "date": "2013-11-13"
+        }
+      ],
+      "source_url": "https://www.themoviedb.org/movie/382040",
+      "fetched_at": "2026-12-08T19:48:47+01:00"
+    },
+    "373208": {
+      "id": "tmdb:373208",
+      "tmdb_id": 373208,
+      "title": "Simon Boccanegra",
+      "original_title": "Simon Boccanegra",
+      "year": 2011,
+      "director": "",
+      "directors": [],
+      "runtime": 149,
+      "poster_path": null,
+      "aliases": [],
+      "releases": [
+        {
+          "country": "US",
+          "type": 3,
+          "date": "2011-01-11"
+        }
+      ],
+      "source_url": "https://www.themoviedb.org/movie/373208",
+      "fetched_at": "2026-12-08T19:48:47+01:00"
+    },
+    "635184": {
+      "id": "tmdb:635184",
+      "tmdb_id": 635184,
+      "title": "Verdi: Simon Boccanegra",
+      "original_title": "Verdi: Simon Boccanegra",
+      "year": 2019,
+      "director": "",
+      "directors": [],
+      "runtime": 145,
+      "poster_path": "/c4OVJORvjktzBMwE4UpnrpRirVS.jpg",
+      "aliases": [],
+      "releases": [
+        {
+          "country": "AT",
+          "type": 3,
+          "date": "2019-08-20"
+        },
+        {
+          "country": "DE",
+          "type": 5,
+          "date": "2020-05-22"
+        }
+      ],
+      "source_url": "https://www.themoviedb.org/movie/635184",
+      "fetched_at": "2026-12-08T19:48:47+01:00"
     }
   }
 }
