@@ -503,5 +503,10 @@
     "director": "Ilker Çatak",
     "duration": 128,
     "fetched_day": "2026-12-08"
+  },
+  "https://cinerama.es/peliculas/dune-parte-tres/": {
+    "director": "Denis Villeneuve",
+    "duration": 151,
+    "fetched_day": "2026-12-09"
   }
 }
