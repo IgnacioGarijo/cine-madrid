@@ -292,7 +292,7 @@
   "https://cinerama.es/peliculas/el-mal-padre/": {
     "director": "Roberto Bueso",
     "duration": 119,
-    "fetched_day": "2026-12-03"
+    "fetched_day": "2026-12-11"
   },
   "https://cinerama.es/peliculas/iron-boy-le-corset/": {
     "director": "Louis Clichy",
@@ -357,7 +357,7 @@
   "https://cinerama.es/peliculas/sanguine/": {
     "director": "Marion Le Corroller",
     "duration": 101,
-    "fetched_day": "2026-12-02"
+    "fetched_day": "2026-12-11"
   },
   "https://cinerama.es/peliculas/la-maleta-de-alex/": {
     "director": "Alejandro Cortés Calahorra",
@@ -367,22 +367,22 @@
   "https://cinerama.es/peliculas/fatherland/": {
     "director": "Paweł Pawlikowski",
     "duration": 82,
-    "fetched_day": "2026-12-02"
+    "fetched_day": "2026-12-11"
   },
   "https://cinerama.es/peliculas/the-weight/": {
     "director": "Padraic McKinley",
     "duration": 112,
-    "fetched_day": "2026-12-02"
+    "fetched_day": "2026-12-11"
   },
   "https://cinerama.es/peliculas/hermanas/": {
     "director": "Ione Hernández Sáenz",
     "duration": 100,
-    "fetched_day": "2026-12-03"
+    "fetched_day": "2026-12-11"
   },
   "https://cinerama.es/peliculas/entre-fronteras/": {
     "director": "Mark Freiburger",
     "duration": 90,
-    "fetched_day": "2026-12-03"
+    "fetched_day": "2026-12-11"
   },
   "https://cinerama.es/peliculas/un-hombre-en-un-puente/": {
     "director": "David Martín de los Santos",
@@ -407,32 +407,32 @@
   "https://cinerama.es/peliculas/burundanga/": {
     "director": "José Corbacho",
     "duration": 88,
-    "fetched_day": "2026-12-02"
+    "fetched_day": "2026-12-11"
   },
   "https://cinerama.es/peliculas/desposados/": {
     "director": "Vicente Villanueva",
-    "duration": null,
-    "fetched_day": "2026-12-02"
+    "duration": 83,
+    "fetched_day": "2026-12-11"
   },
   "https://cinerama.es/peliculas/noche-de-paz-2/": {
     "director": "Tommy Wirkola",
     "duration": 110,
-    "fetched_day": "2026-12-02"
+    "fetched_day": "2026-12-11"
   },
   "https://cinerama.es/peliculas/momonsters-pelicula-de-navidad/": {
-    "director": "Christian Garnez, Javier Martinez",
+    "director": "Javier Martínez, Christian Garnez",
     "duration": 70,
-    "fetched_day": "2026-12-02"
+    "fetched_day": "2026-12-11"
   },
   "https://cinerama.es/peliculas/trinidad/": {
     "director": "José Ortuño, Laura Alvea",
     "duration": 115,
-    "fetched_day": "2026-12-02"
+    "fetched_day": "2026-12-11"
   },
   "https://cinerama.es/peliculas/i-want-your-sex/": {
     "director": "Gregg Araki",
     "duration": 90,
-    "fetched_day": "2026-12-02"
+    "fetched_day": "2026-12-11"
   },
   "https://cinerama.es/peliculas/forque-el-oficio-de-hacer-cine/": {
     "director": "Gaizka Urresti, Rafael Maluenda",
@@ -442,32 +442,32 @@
   "https://cinerama.es/peliculas/ray-gunn/": {
     "director": "Brad Bird",
     "duration": 119,
-    "fetched_day": "2026-12-02"
+    "fetched_day": "2026-12-11"
   },
   "https://cinerama.es/peliculas/pesadilla-antes-de-navidad/": {
     "director": "Henry Selick",
     "duration": 76,
-    "fetched_day": "2026-12-03"
+    "fetched_day": "2026-12-11"
   },
   "https://cinerama.es/peliculas/dune/": {
     "director": "Denis Villeneuve",
     "duration": 155,
-    "fetched_day": "2026-12-03"
+    "fetched_day": "2026-12-11"
   },
   "https://cinerama.es/peliculas/dune-parte-dos/": {
     "director": "Denis Villeneuve",
     "duration": null,
-    "fetched_day": "2026-12-03"
+    "fetched_day": "2026-12-11"
   },
   "https://cinerama.es/peliculas/everybody-digs-bill-evans-todo-el-mundo-quiere-a-bill-evans/": {
     "director": "Grant Gee",
     "duration": 102,
-    "fetched_day": "2026-12-03"
+    "fetched_day": "2026-12-11"
   },
   "https://cinerama.es/peliculas/adolescencia-sexo-y-muerte-en-el-campamento-miasma-teenage-sex-and-death-at-camp-miasma/": {
     "director": "Jane Schoenbrun",
     "duration": 106,
-    "fetched_day": "2026-12-03"
+    "fetched_day": "2026-12-11"
   },
   "https://cinerama.es/peliculas/la-profecia-the-omen/": {
     "director": "Richard Donner",
