@@ -137606,7 +137606,10 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/1538497",
-      "fetched_at": "2026-12-07T20:57:12+01:00"
+      "fetched_at": "2026-12-07T20:57:12+01:00",
+      "vote_count": 110,
+      "vote_average": 6.4,
+      "statistics_checked_at": "2026-12-11T09:38:54+01:00"
     },
     "1050981": {
       "id": "tmdb:1050981",
@@ -207911,7 +207914,10 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/1223178",
-      "fetched_at": "2026-12-06T16:55:37+01:00"
+      "fetched_at": "2026-12-06T16:55:37+01:00",
+      "vote_count": 36,
+      "vote_average": 8.6,
+      "statistics_checked_at": "2026-12-11T09:38:55+01:00"
     },
     "300521": {
       "id": "tmdb:300521",
@@ -223780,7 +223786,10 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/575219",
-      "fetched_at": "2026-12-04T16:07:22+01:00"
+      "fetched_at": "2026-12-04T16:07:22+01:00",
+      "vote_count": 130,
+      "vote_average": 6.615,
+      "statistics_checked_at": "2026-12-11T09:38:55+01:00"
     },
     "15906": {
       "id": "tmdb:15906",

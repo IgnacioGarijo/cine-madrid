@@ -508,5 +508,10 @@
     "director": "Denis Villeneuve",
     "duration": 151,
     "fetched_day": "2026-12-09"
+  },
+  "https://cinerama.es/peliculas/avengers-doomsday/": {
+    "director": "Anthony Russo, Joe Russo",
+    "duration": 150,
+    "fetched_day": "2026-12-11"
   }
 }
