@@ -317,12 +317,12 @@
   "https://cinerama.es/peliculas/club-kid/": {
     "director": "Jordan Firstman",
     "duration": 126,
-    "fetched_day": "2026-12-04"
+    "fetched_day": "2026-12-12"
   },
   "https://cinerama.es/peliculas/citas-la-pelicula/": {
     "director": "Gemma Ferraté",
     "duration": 87,
-    "fetched_day": "2026-12-04"
+    "fetched_day": "2026-12-12"
   },
   "https://cinerama.es/peliculas/ooh-la-la-cocorico/": {
     "director": "Julien Hervé",
@@ -392,7 +392,7 @@
   "https://cinerama.es/peliculas/primavera/": {
     "director": "Damiano Michieletto",
     "duration": 111,
-    "fetched_day": "2026-12-04"
+    "fetched_day": "2026-12-12"
   },
   "https://cinerama.es/peliculas/yeh-prem-mol-liya/": {
     "director": "Sooraj Barjatya",
@@ -513,5 +513,30 @@
     "director": "Anthony Russo, Joe Russo",
     "duration": 150,
     "fetched_day": "2026-12-11"
+  },
+  "https://cinerama.es/peliculas/eduardo-manostijeras/": {
+    "director": "Tim Burton",
+    "duration": 105,
+    "fetched_day": "2026-12-12"
+  },
+  "https://cinerama.es/peliculas/el-diario-de-bridget-jones/": {
+    "director": "Sharon Maguire",
+    "duration": 97,
+    "fetched_day": "2026-12-12"
+  },
+  "https://cinerama.es/peliculas/polar-express/": {
+    "director": "Robert Zemeckis",
+    "duration": 104,
+    "fetched_day": "2026-12-12"
+  },
+  "https://cinerama.es/peliculas/love-actually/": {
+    "director": "Richard Curtis",
+    "duration": 131,
+    "fetched_day": "2026-12-12"
+  },
+  "https://cinerama.es/peliculas/dos-dos/": {
+    "director": "Gracia Querejeta",
+    "duration": 103,
+    "fetched_day": "2026-12-12"
   }
 }
