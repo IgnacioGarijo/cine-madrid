@@ -57233,7 +57233,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/62",
-      "fetched_at": "2026-12-05T16:51:51+01:00"
+      "fetched_at": "2026-12-12T23:31:00+01:00"
     },
     "10845": {
       "id": "tmdb:10845",
@@ -57301,7 +57301,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/10845",
-      "fetched_at": "2026-12-05T16:51:51+01:00"
+      "fetched_at": "2026-12-12T23:31:00+01:00"
     },
     "1282099": {
       "id": "tmdb:1282099",
@@ -57431,7 +57431,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/10577",
-      "fetched_at": "2026-12-05T16:51:52+01:00"
+      "fetched_at": "2026-12-12T23:31:01+01:00"
     },
     "7290": {
       "id": "tmdb:7290",
@@ -57524,7 +57524,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/7290",
-      "fetched_at": "2026-12-05T16:51:52+01:00"
+      "fetched_at": "2026-12-12T23:31:01+01:00"
     },
     "1503361": {
       "id": "tmdb:1503361",
@@ -82482,7 +82482,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/1228238",
-      "fetched_at": "2026-12-05T16:51:45+01:00"
+      "fetched_at": "2026-12-12T23:30:58+01:00"
     },
     "170442": {
       "id": "tmdb:170442",
@@ -82525,7 +82525,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/170442",
-      "fetched_at": "2026-12-05T16:51:44+01:00"
+      "fetched_at": "2026-12-12T23:30:57+01:00"
     },
     "1316889": {
       "id": "tmdb:1316889",
@@ -82548,7 +82548,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/1316889",
-      "fetched_at": "2026-12-05T16:51:45+01:00"
+      "fetched_at": "2026-12-12T23:30:57+01:00"
     },
     "1465425": {
       "id": "tmdb:1465425",
@@ -82573,7 +82573,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/1465425",
-      "fetched_at": "2026-12-05T16:51:44+01:00"
+      "fetched_at": "2026-12-12T23:30:57+01:00"
     },
     "1821715": {
       "id": "tmdb:1821715",
@@ -82596,7 +82596,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/1821715",
-      "fetched_at": "2026-12-05T16:51:45+01:00"
+      "fetched_at": "2026-12-12T23:30:57+01:00"
     },
     "280400": {
       "id": "tmdb:280400",
@@ -82604,10 +82604,10 @@
       "title": "Breakdowns of 1939",
       "original_title": "Breakdowns of 1939",
       "year": 1939,
-      "director": "Cal Dalton, Ben Hardaway",
+      "director": "Ben Hardaway, Cal Dalton",
       "directors": [
-        "Cal Dalton",
-        "Ben Hardaway"
+        "Ben Hardaway",
+        "Cal Dalton"
       ],
       "runtime": 16,
       "poster_path": "/3tB2UsnyEqdRMsaUj1Jbdt0xll1.jpg",
@@ -82620,7 +82620,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/280400",
-      "fetched_at": "2026-12-05T16:51:45+01:00"
+      "fetched_at": "2026-12-12T23:30:57+01:00"
     },
     "13522": {
       "id": "tmdb:13522",
@@ -82700,7 +82700,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/191979",
-      "fetched_at": "2026-12-05T16:51:31+01:00"
+      "fetched_at": "2026-12-12T23:31:11+01:00"
     },
     "437699": {
       "id": "tmdb:437699",
@@ -82723,7 +82723,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/437699",
-      "fetched_at": "2026-12-05T16:51:31+01:00"
+      "fetched_at": "2026-12-12T23:31:11+01:00"
     },
     "361818": {
       "id": "tmdb:361818",
@@ -82747,7 +82747,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/361818",
-      "fetched_at": "2026-12-05T16:51:31+01:00"
+      "fetched_at": "2026-12-12T23:31:11+01:00"
     },
     "1304587": {
       "id": "tmdb:1304587",
@@ -82793,7 +82793,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/342105",
-      "fetched_at": "2026-12-05T16:51:32+01:00"
+      "fetched_at": "2026-12-12T23:31:12+01:00"
     },
     "1088247": {
       "id": "tmdb:1088247",
@@ -82816,7 +82816,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/1088247",
-      "fetched_at": "2026-12-05T16:51:32+01:00"
+      "fetched_at": "2026-12-12T23:31:12+01:00"
     },
     "925251": {
       "id": "tmdb:925251",
@@ -83892,7 +83892,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/1114368",
-      "fetched_at": "2026-12-05T16:51:56+01:00"
+      "fetched_at": "2026-12-12T23:31:04+01:00"
     },
     "1202233": {
       "id": "tmdb:1202233",
@@ -86528,7 +86528,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/866440",
-      "fetched_at": "2026-12-05T16:52:03+01:00"
+      "fetched_at": "2026-12-12T23:31:10+01:00"
     },
     "778678": {
       "id": "tmdb:778678",
@@ -86565,7 +86565,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/778678",
-      "fetched_at": "2026-12-05T16:52:04+01:00"
+      "fetched_at": "2026-12-12T23:31:10+01:00"
     },
     "628978": {
       "id": "tmdb:628978",
@@ -86588,7 +86588,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/628978",
-      "fetched_at": "2026-12-05T16:52:04+01:00"
+      "fetched_at": "2026-12-12T23:31:11+01:00"
     },
     "1319116": {
       "id": "tmdb:1319116",
@@ -86639,7 +86639,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/722462",
-      "fetched_at": "2026-12-05T16:52:04+01:00"
+      "fetched_at": "2026-12-12T23:31:10+01:00"
     },
     "573356": {
       "id": "tmdb:573356",
@@ -94939,7 +94939,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/62454",
-      "fetched_at": "2026-12-05T16:51:52+01:00"
+      "fetched_at": "2026-12-12T23:31:01+01:00"
     },
     "122907": {
       "id": "tmdb:122907",
@@ -101070,7 +101070,8 @@
         "אתם יכולים לראות הכל",
         "ユー・キャン・シー・エブリシング",
         "你能看見一切",
-        "你能看见一切"
+        "你能看见一切",
+        "袒程相見"
       ],
       "releases": [
         {
@@ -101282,6 +101283,11 @@
           "country": "IT",
           "type": 2,
           "date": "2026-11-27"
+        },
+        {
+          "country": "IT",
+          "type": 2,
+          "date": "2026-12-13"
         },
         {
           "country": "JP",
@@ -101510,10 +101516,10 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/1765072",
-      "fetched_at": "2026-12-05T16:50:31+01:00",
-      "vote_count": 490,
-      "vote_average": 8.321,
-      "statistics_checked_at": "2026-12-12T00:47:01+01:00"
+      "fetched_at": "2026-12-12T23:30:50+01:00",
+      "vote_count": 506,
+      "vote_average": 8.325,
+      "statistics_checked_at": "2026-12-12T23:30:50+01:00"
     },
     "1736731": {
       "id": "tmdb:1736731",
@@ -102503,10 +102509,10 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/1550356",
-      "fetched_at": "2026-12-05T16:50:35+01:00",
+      "fetched_at": "2026-12-12T23:30:51+01:00",
       "vote_count": 2,
       "vote_average": 6.2,
-      "statistics_checked_at": "2026-12-12T00:47:06+01:00"
+      "statistics_checked_at": "2026-12-12T23:30:51+01:00"
     },
     "1820004": {
       "id": "tmdb:1820004",
@@ -102525,11 +102531,11 @@
         {
           "country": "AR",
           "type": 4,
-          "date": "2026-12-15"
+          "date": "2026-12-07"
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/1820004",
-      "fetched_at": "2026-12-05T16:50:35+01:00"
+      "fetched_at": "2026-12-12T23:30:51+01:00"
     },
     "841525": {
       "id": "tmdb:841525",
@@ -102553,7 +102559,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/841525",
-      "fetched_at": "2026-12-05T16:50:36+01:00"
+      "fetched_at": "2026-12-12T23:30:51+01:00"
     },
     "1669682": {
       "id": "tmdb:1669682",
@@ -102570,7 +102576,7 @@
       "aliases": [],
       "releases": [],
       "source_url": "https://www.themoviedb.org/movie/1669682",
-      "fetched_at": "2026-12-05T16:50:36+01:00"
+      "fetched_at": "2026-12-12T23:30:51+01:00"
     },
     "1551049": {
       "id": "tmdb:1551049",
@@ -102593,7 +102599,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/1551049",
-      "fetched_at": "2026-12-05T16:50:36+01:00"
+      "fetched_at": "2026-12-12T23:30:51+01:00"
     },
     "1441697": {
       "id": "tmdb:1441697",
@@ -102616,7 +102622,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/1441697",
-      "fetched_at": "2026-12-05T16:50:36+01:00"
+      "fetched_at": "2026-12-12T23:30:51+01:00"
     },
     "11639": {
       "id": "tmdb:11639",
@@ -102768,17 +102774,17 @@
         {
           "country": "SE",
           "type": 5,
-          "date": "2018-03-05"
-        },
-        {
-          "country": "SE",
-          "type": 5,
           "date": "2004-09-01"
         },
         {
           "country": "SE",
           "type": 5,
           "date": "2009-09-23"
+        },
+        {
+          "country": "SE",
+          "type": 5,
+          "date": "2018-03-05"
         },
         {
           "country": "SU",
@@ -102797,10 +102803,10 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/11639",
-      "fetched_at": "2026-12-05T16:52:14+01:00",
+      "fetched_at": "2026-12-12T23:31:18+01:00",
       "vote_count": 1354,
       "vote_average": 7.164,
-      "statistics_checked_at": "2026-12-12T00:48:15+01:00"
+      "statistics_checked_at": "2026-12-12T23:31:18+01:00"
     },
     "627133": {
       "id": "tmdb:627133",
@@ -102833,7 +102839,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/627133",
-      "fetched_at": "2026-12-05T16:52:15+01:00"
+      "fetched_at": "2026-12-12T23:31:18+01:00"
     },
     "13597": {
       "id": "tmdb:13597",
@@ -102943,12 +102949,12 @@
         {
           "country": "NL",
           "type": 5,
-          "date": "2009-11-05"
+          "date": "2005-12-01"
         },
         {
           "country": "NL",
           "type": 5,
-          "date": "2005-12-01"
+          "date": "2009-11-05"
         },
         {
           "country": "PT",
@@ -102973,17 +102979,17 @@
         {
           "country": "SE",
           "type": 5,
-          "date": "2016-09-26"
-        },
-        {
-          "country": "SE",
-          "type": 5,
           "date": "2005-11-23"
         },
         {
           "country": "SE",
           "type": 5,
           "date": "2009-10-28"
+        },
+        {
+          "country": "SE",
+          "type": 5,
+          "date": "2016-09-26"
         },
         {
           "country": "SE",
@@ -103002,10 +103008,10 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/13597",
-      "fetched_at": "2026-12-05T16:52:16+01:00",
-      "vote_count": 2940,
+      "fetched_at": "2026-12-12T23:31:18+01:00",
+      "vote_count": 2941,
       "vote_average": 7.295,
-      "statistics_checked_at": "2026-12-12T00:48:16+01:00"
+      "statistics_checked_at": "2026-12-12T23:31:18+01:00"
     },
     "244316": {
       "id": "tmdb:244316",
@@ -103083,7 +103089,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/244316",
-      "fetched_at": "2026-12-05T16:52:16+01:00"
+      "fetched_at": "2026-12-12T23:31:18+01:00"
     },
     "145220": {
       "id": "tmdb:145220",
@@ -103255,10 +103261,10 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/145220",
-      "fetched_at": "2026-12-05T16:52:18+01:00",
+      "fetched_at": "2026-12-12T23:31:18+01:00",
       "vote_count": 934,
-      "vote_average": 6.325,
-      "statistics_checked_at": "2026-12-12T00:48:17+01:00"
+      "vote_average": 6.3,
+      "statistics_checked_at": "2026-12-12T23:31:19+01:00"
     },
     "64328": {
       "id": "tmdb:64328",
@@ -103416,10 +103422,10 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/64328",
-      "fetched_at": "2026-12-05T16:52:21+01:00",
+      "fetched_at": "2026-12-12T23:31:19+01:00",
       "vote_count": 1775,
       "vote_average": 6.676,
-      "statistics_checked_at": "2026-12-12T00:48:19+01:00"
+      "statistics_checked_at": "2026-12-12T23:31:19+01:00"
     },
     "1548113": {
       "id": "tmdb:1548113",
@@ -104149,7 +104155,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/1548113",
-      "fetched_at": "2026-12-05T16:52:22+01:00"
+      "fetched_at": "2026-12-12T23:31:19+01:00"
     },
     "10208": {
       "id": "tmdb:10208",
@@ -104221,12 +104227,12 @@
         {
           "country": "NL",
           "type": 5,
-          "date": "2000-01-01"
+          "date": "2014-03-24"
         },
         {
           "country": "NL",
           "type": 5,
-          "date": "2014-03-24"
+          "date": "2000-01-01"
         },
         {
           "country": "NL",
@@ -104250,7 +104256,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/10208",
-      "fetched_at": "2026-12-05T16:52:22+01:00"
+      "fetched_at": "2026-12-12T23:31:19+01:00"
     },
     "826914": {
       "id": "tmdb:826914",
@@ -104333,7 +104339,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/826914",
-      "fetched_at": "2026-12-05T16:52:22+01:00"
+      "fetched_at": "2026-12-12T23:31:19+01:00"
     },
     "10437": {
       "id": "tmdb:10437",
@@ -104492,10 +104498,10 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/10437",
-      "fetched_at": "2026-12-05T16:51:05+01:00",
-      "vote_count": 1261,
+      "fetched_at": "2026-12-12T23:30:52+01:00",
+      "vote_count": 1263,
       "vote_average": 7.47,
-      "statistics_checked_at": "2026-12-12T00:48:20+01:00"
+      "statistics_checked_at": "2026-12-12T23:31:20+01:00"
     },
     "11899": {
       "id": "tmdb:11899",
@@ -104552,10 +104558,10 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/11899",
-      "fetched_at": "2026-12-05T16:52:22+01:00",
-      "vote_count": 443,
+      "fetched_at": "2026-12-12T23:31:19+01:00",
+      "vote_count": 444,
       "vote_average": 6.62,
-      "statistics_checked_at": "2026-12-12T00:48:19+01:00"
+      "statistics_checked_at": "2026-12-12T23:31:20+01:00"
     },
     "13247": {
       "id": "tmdb:13247",
@@ -104593,7 +104599,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/13247",
-      "fetched_at": "2026-12-05T16:52:23+01:00"
+      "fetched_at": "2026-12-12T23:31:20+01:00"
     },
     "10874": {
       "id": "tmdb:10874",
@@ -104685,10 +104691,10 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/10874",
-      "fetched_at": "2026-12-05T16:52:23+01:00",
+      "fetched_at": "2026-12-12T23:31:20+01:00",
       "vote_count": 502,
       "vote_average": 6.738,
-      "statistics_checked_at": "2026-12-12T00:48:20+01:00"
+      "statistics_checked_at": "2026-12-12T23:31:20+01:00"
     },
     "9479": {
       "id": "tmdb:9479",
@@ -104946,6 +104952,11 @@
         },
         {
           "country": "US",
+          "type": 2,
+          "date": "2026-10-02"
+        },
+        {
+          "country": "US",
           "type": 3,
           "date": "1993-10-29"
         },
@@ -104956,8 +104967,8 @@
         },
         {
           "country": "US",
-          "type": 3,
-          "date": "2026-10-02"
+          "type": 4,
+          "date": "2018-09-02"
         },
         {
           "country": "US",
@@ -104971,6 +104982,41 @@
         },
         {
           "country": "US",
+          "type": 5,
+          "date": "1994-09-30"
+        },
+        {
+          "country": "US",
+          "type": 5,
+          "date": "2000-10-03"
+        },
+        {
+          "country": "US",
+          "type": 5,
+          "date": "2005-10-25"
+        },
+        {
+          "country": "US",
+          "type": 5,
+          "date": "2008-08-26"
+        },
+        {
+          "country": "US",
+          "type": 5,
+          "date": "2011-08-30"
+        },
+        {
+          "country": "US",
+          "type": 5,
+          "date": "2018-09-02"
+        },
+        {
+          "country": "US",
+          "type": 5,
+          "date": "2023-08-22"
+        },
+        {
+          "country": "US",
           "type": 6,
           "date": "2023-10-22"
         },
@@ -104981,10 +105027,10 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/9479",
-      "fetched_at": "2026-12-05T16:51:19+01:00",
-      "vote_count": 11024,
-      "vote_average": 7.86,
-      "statistics_checked_at": "2026-12-12T00:48:22+01:00"
+      "fetched_at": "2026-12-12T23:31:20+01:00",
+      "vote_count": 11029,
+      "vote_average": 7.859,
+      "statistics_checked_at": "2026-12-12T23:31:20+01:00"
     },
     "247182": {
       "id": "tmdb:247182",
@@ -107759,10 +107805,10 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/841",
-      "fetched_at": "2026-12-05T16:50:56+01:00",
+      "fetched_at": "2026-12-12T23:30:55+01:00",
       "vote_count": 3671,
       "vote_average": 6.2,
-      "statistics_checked_at": "2026-12-12T00:48:39+01:00"
+      "statistics_checked_at": "2026-12-12T23:31:21+01:00"
     },
     "915935": {
       "id": "tmdb:915935",
@@ -108251,7 +108297,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/915935",
-      "fetched_at": "2026-12-05T16:50:56+01:00"
+      "fetched_at": "2026-12-12T23:30:55+01:00"
     },
     "881460": {
       "id": "tmdb:881460",
@@ -108295,7 +108341,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/881460",
-      "fetched_at": "2026-12-05T16:50:56+01:00"
+      "fetched_at": "2026-12-12T23:30:55+01:00"
     },
     "1493400": {
       "id": "tmdb:1493400",
@@ -117912,19 +117958,19 @@
         {
           "country": "US",
           "type": 3,
-          "date": "2000-08-18"
+          "date": "2000-06-16"
         },
         {
           "country": "US",
           "type": 3,
-          "date": "2000-06-16"
+          "date": "2000-08-18"
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/31023",
-      "fetched_at": "2026-12-05T16:51:36+01:00",
+      "fetched_at": "2026-12-12T23:31:02+01:00",
       "vote_count": 256,
       "vote_average": 7.4,
-      "statistics_checked_at": "2026-12-12T00:48:01+01:00"
+      "statistics_checked_at": "2026-12-12T23:31:02+01:00"
     },
     "137409": {
       "id": "tmdb:137409",
@@ -137727,9 +137773,9 @@
       ],
       "source_url": "https://www.themoviedb.org/movie/1538497",
       "fetched_at": "2026-12-07T20:57:12+01:00",
-      "vote_count": 110,
+      "vote_count": 112,
       "vote_average": 6.4,
-      "statistics_checked_at": "2026-12-11T09:38:54+01:00"
+      "statistics_checked_at": "2026-12-12T23:30:54+01:00"
     },
     "1050981": {
       "id": "tmdb:1050981",
@@ -168226,7 +168272,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/677922",
-      "fetched_at": "2026-12-05T16:50:57+01:00"
+      "fetched_at": "2026-12-12T23:30:52+01:00"
     },
     "153518": {
       "id": "tmdb:153518",
@@ -168768,10 +168814,10 @@
       "title": "The Royal Ballet: La Bayadère",
       "original_title": "The Royal Ballet: La Bayadère",
       "year": 2011,
-      "director": "Natalia Makarova, Ross MacGibbon",
+      "director": "Ross MacGibbon, Natalia Makarova",
       "directors": [
-        "Natalia Makarova",
-        "Ross MacGibbon"
+        "Ross MacGibbon",
+        "Natalia Makarova"
       ],
       "runtime": 166,
       "poster_path": "/8aXB814JtPh07CXz1esSVko4B74.jpg",
@@ -168784,7 +168830,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/376531",
-      "fetched_at": "2026-12-05T16:50:44+01:00"
+      "fetched_at": "2026-12-12T23:30:52+01:00"
     },
     "440355": {
       "id": "tmdb:440355",
@@ -192205,10 +192251,10 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/258480",
-      "fetched_at": "2026-12-05T16:51:04+01:00",
+      "fetched_at": "2026-12-12T23:30:52+01:00",
       "vote_count": 4110,
       "vote_average": 7.485,
-      "statistics_checked_at": "2026-12-12T00:48:48+01:00"
+      "statistics_checked_at": "2026-12-12T23:31:22+01:00"
     },
     "17979": {
       "id": "tmdb:17979",
@@ -192414,7 +192460,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/17979",
-      "fetched_at": "2026-12-05T16:51:04+01:00"
+      "fetched_at": "2026-12-12T23:30:52+01:00"
     },
     "16716": {
       "id": "tmdb:16716",
@@ -192459,7 +192505,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/16716",
-      "fetched_at": "2026-12-05T16:51:05+01:00"
+      "fetched_at": "2026-12-12T23:30:53+01:00"
     },
     "1001865": {
       "id": "tmdb:1001865",
@@ -192567,7 +192613,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/1001865",
-      "fetched_at": "2026-12-05T16:51:05+01:00"
+      "fetched_at": "2026-12-12T23:30:53+01:00"
     },
     "13189": {
       "id": "tmdb:13189",
@@ -192629,7 +192675,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/13189",
-      "fetched_at": "2026-12-05T16:51:05+01:00"
+      "fetched_at": "2026-12-12T23:30:52+01:00"
     },
     "840430": {
       "id": "tmdb:840430",
@@ -192904,6 +192950,11 @@
         },
         {
           "country": "TH",
+          "type": 1,
+          "date": "2026-12-25"
+        },
+        {
+          "country": "TH",
           "type": 2,
           "date": "2024-02-22"
         },
@@ -192969,10 +193020,10 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/840430",
-      "fetched_at": "2026-12-05T16:51:08+01:00",
-      "vote_count": 2852,
-      "vote_average": 7.647,
-      "statistics_checked_at": "2026-12-12T00:48:51+01:00"
+      "fetched_at": "2026-12-12T23:30:53+01:00",
+      "vote_count": 2854,
+      "vote_average": 7.6,
+      "statistics_checked_at": "2026-12-12T23:31:24+01:00"
     },
     "267960": {
       "id": "tmdb:267960",
@@ -192996,7 +193047,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/267960",
-      "fetched_at": "2026-12-05T16:51:08+01:00"
+      "fetched_at": "2026-12-12T23:30:53+01:00"
     },
     "1719517": {
       "id": "tmdb:1719517",
@@ -193019,7 +193070,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/1719517",
-      "fetched_at": "2026-12-05T16:51:08+01:00"
+      "fetched_at": "2026-12-12T23:30:53+01:00"
     },
     "1581": {
       "id": "tmdb:1581",
@@ -193122,12 +193173,12 @@
         {
           "country": "FR",
           "type": 5,
-          "date": "2010-09-01"
+          "date": "2007-06-27"
         },
         {
           "country": "FR",
           "type": 5,
-          "date": "2007-06-27"
+          "date": "2010-09-01"
         },
         {
           "country": "FR",
@@ -193182,12 +193233,12 @@
         {
           "country": "NL",
           "type": 5,
-          "date": "2010-09-02"
+          "date": "2007-07-12"
         },
         {
           "country": "NL",
           "type": 5,
-          "date": "2007-07-12"
+          "date": "2010-09-02"
         },
         {
           "country": "NL",
@@ -193236,10 +193287,10 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/1581",
-      "fetched_at": "2026-12-05T16:51:10+01:00",
-      "vote_count": 5917,
+      "fetched_at": "2026-12-12T23:30:50+01:00",
+      "vote_count": 5919,
       "vote_average": 7.098,
-      "statistics_checked_at": "2026-12-12T00:47:05+01:00"
+      "statistics_checked_at": "2026-12-12T23:30:51+01:00"
     },
     "286488": {
       "id": "tmdb:286488",
@@ -193652,7 +193703,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/296099",
-      "fetched_at": "2026-12-05T16:51:11+01:00"
+      "fetched_at": "2026-12-12T23:30:50+01:00"
     },
     "804": {
       "id": "tmdb:804",
@@ -193859,7 +193910,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/804",
-      "fetched_at": "2026-12-05T16:51:11+01:00"
+      "fetched_at": "2026-12-12T23:30:50+01:00"
     },
     "9530": {
       "id": "tmdb:9530",
@@ -193947,7 +193998,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/9530",
-      "fetched_at": "2026-12-05T16:51:11+01:00"
+      "fetched_at": "2026-12-12T23:30:50+01:00"
     },
     "913616": {
       "id": "tmdb:913616",
@@ -193972,7 +194023,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/913616",
-      "fetched_at": "2026-12-05T16:51:11+01:00"
+      "fetched_at": "2026-12-12T23:30:50+01:00"
     },
     "926924": {
       "id": "tmdb:926924",
@@ -194642,6 +194693,11 @@
         },
         {
           "country": "US",
+          "type": 1,
+          "date": "2022-11-18"
+        },
+        {
+          "country": "US",
           "type": 4,
           "date": "2022-11-25"
         },
@@ -194697,7 +194753,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/774752",
-      "fetched_at": "2026-12-05T16:51:11+01:00"
+      "fetched_at": "2026-12-12T23:30:54+01:00"
     },
     "134375": {
       "id": "tmdb:134375",
@@ -194773,7 +194829,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/134375",
-      "fetched_at": "2026-12-05T16:51:12+01:00"
+      "fetched_at": "2026-12-12T23:30:54+01:00"
     },
     "531438": {
       "id": "tmdb:531438",
@@ -194848,7 +194904,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/531438",
-      "fetched_at": "2026-12-05T16:51:12+01:00"
+      "fetched_at": "2026-12-12T23:30:55+01:00"
     },
     "555850": {
       "id": "tmdb:555850",
@@ -194907,7 +194963,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/555850",
-      "fetched_at": "2026-12-05T16:51:12+01:00"
+      "fetched_at": "2026-12-12T23:30:55+01:00"
     },
     "74849": {
       "id": "tmdb:74849",
@@ -194992,7 +195048,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/215848",
-      "fetched_at": "2026-12-05T16:51:13+01:00"
+      "fetched_at": "2026-12-12T23:30:53+01:00"
     },
     "161791": {
       "id": "tmdb:161791",
@@ -195025,10 +195081,10 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/161791",
-      "fetched_at": "2026-12-05T16:51:14+01:00",
+      "fetched_at": "2026-12-12T23:30:53+01:00",
       "vote_count": 40,
       "vote_average": 6.55,
-      "statistics_checked_at": "2026-12-12T00:48:51+01:00"
+      "statistics_checked_at": "2026-12-12T23:31:24+01:00"
     },
     "1668404": {
       "id": "tmdb:1668404",
@@ -195042,10 +195098,13 @@
       ],
       "runtime": 85,
       "poster_path": "/rQIkPLuvsgZJCTl1uFQqWvBPli.jpg",
-      "aliases": [
-        "Üks suur perekond"
-      ],
+      "aliases": [],
       "releases": [
+        {
+          "country": "CU",
+          "type": 1,
+          "date": "2026-12-03"
+        },
         {
           "country": "EE",
           "type": 1,
@@ -195053,7 +195112,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/1668404",
-      "fetched_at": "2026-12-05T16:51:14+01:00"
+      "fetched_at": "2026-12-12T23:30:54+01:00"
     },
     "678517": {
       "id": "tmdb:678517",
@@ -195076,7 +195135,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/678517",
-      "fetched_at": "2026-12-05T16:51:14+01:00"
+      "fetched_at": "2026-12-12T23:30:54+01:00"
     },
     "639721": {
       "id": "tmdb:639721",
@@ -195131,12 +195190,12 @@
         {
           "country": "BR",
           "type": 4,
-          "date": "2022-04-16"
+          "date": "2021-12-23"
         },
         {
           "country": "BR",
           "type": 4,
-          "date": "2021-12-23"
+          "date": "2022-04-16"
         },
         {
           "country": "CA",
@@ -195325,7 +195384,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/639721",
-      "fetched_at": "2026-12-05T16:51:14+01:00"
+      "fetched_at": "2026-12-12T23:30:54+01:00"
     },
     "929563": {
       "id": "tmdb:929563",
@@ -195507,7 +195566,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/929563",
-      "fetched_at": "2026-12-05T16:51:14+01:00"
+      "fetched_at": "2026-12-12T23:30:54+01:00"
     },
     "228161": {
       "id": "tmdb:228161",
@@ -198381,7 +198440,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/88446",
-      "fetched_at": "2026-12-05T16:52:07+01:00"
+      "fetched_at": "2026-12-12T23:31:14+01:00"
     },
     "1002490": {
       "id": "tmdb:1002490",
@@ -198405,7 +198464,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/1002490",
-      "fetched_at": "2026-12-05T16:52:07+01:00"
+      "fetched_at": "2026-12-12T23:31:14+01:00"
     },
     "269798": {
       "id": "tmdb:269798",
@@ -198428,7 +198487,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/269798",
-      "fetched_at": "2026-12-05T16:52:08+01:00"
+      "fetched_at": "2026-12-12T23:31:14+01:00"
     },
     "694942": {
       "id": "tmdb:694942",
@@ -198454,7 +198513,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/694942",
-      "fetched_at": "2026-12-05T16:52:08+01:00"
+      "fetched_at": "2026-12-12T23:31:14+01:00"
     },
     "288800": {
       "id": "tmdb:288800",
@@ -198477,7 +198536,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/288800",
-      "fetched_at": "2026-12-05T16:52:08+01:00"
+      "fetched_at": "2026-12-12T23:31:14+01:00"
     },
     "1067261": {
       "id": "tmdb:1067261",
@@ -198500,7 +198559,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/1067261",
-      "fetched_at": "2026-12-05T16:52:08+01:00"
+      "fetched_at": "2026-12-12T23:31:15+01:00"
     },
     "413774": {
       "id": "tmdb:413774",
@@ -198556,7 +198615,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/92607",
-      "fetched_at": "2026-12-05T16:52:11+01:00"
+      "fetched_at": "2026-12-12T23:31:16+01:00"
     },
     "477413": {
       "id": "tmdb:477413",
@@ -198579,7 +198638,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/477413",
-      "fetched_at": "2026-12-05T16:52:11+01:00"
+      "fetched_at": "2026-12-12T23:31:16+01:00"
     },
     "661243": {
       "id": "tmdb:661243",
@@ -198602,7 +198661,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/661243",
-      "fetched_at": "2026-12-05T16:52:11+01:00"
+      "fetched_at": "2026-12-12T23:31:16+01:00"
     },
     "716347": {
       "id": "tmdb:716347",
@@ -198625,7 +198684,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/716347",
-      "fetched_at": "2026-12-05T16:52:11+01:00"
+      "fetched_at": "2026-12-12T23:31:16+01:00"
     },
     "31906": {
       "id": "tmdb:31906",
@@ -198685,12 +198744,12 @@
         {
           "country": "NL",
           "type": 5,
-          "date": "2006-01-02"
+          "date": "2014-08-06"
         },
         {
           "country": "NL",
           "type": 5,
-          "date": "2014-08-06"
+          "date": "2006-01-02"
         },
         {
           "country": "NL",
@@ -198714,10 +198773,10 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/31906",
-      "fetched_at": "2026-12-05T16:52:11+01:00",
-      "vote_count": 529,
+      "fetched_at": "2026-12-12T23:31:16+01:00",
+      "vote_count": 530,
       "vote_average": 7.0,
-      "statistics_checked_at": "2026-12-12T00:48:52+01:00"
+      "statistics_checked_at": "2026-12-12T23:31:24+01:00"
     },
     "322457": {
       "id": "tmdb:322457",
@@ -198744,7 +198803,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/322457",
-      "fetched_at": "2026-12-05T16:52:11+01:00"
+      "fetched_at": "2026-12-12T23:31:16+01:00"
     },
     "29231": {
       "id": "tmdb:29231",
@@ -199099,7 +199158,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/628596",
-      "fetched_at": "2026-12-05T16:52:00+01:00"
+      "fetched_at": "2026-12-12T23:31:07+01:00"
     },
     "357822": {
       "id": "tmdb:357822",
@@ -199120,7 +199179,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/357822",
-      "fetched_at": "2026-12-05T16:52:00+01:00"
+      "fetched_at": "2026-12-12T23:31:07+01:00"
     },
     "223400": {
       "id": "tmdb:223400",
@@ -199143,7 +199202,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/223400",
-      "fetched_at": "2026-12-05T16:52:00+01:00"
+      "fetched_at": "2026-12-12T23:31:07+01:00"
     },
     "258475": {
       "id": "tmdb:258475",
@@ -199179,7 +199238,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/258475",
-      "fetched_at": "2026-12-05T16:52:00+01:00"
+      "fetched_at": "2026-12-12T23:31:07+01:00"
     },
     "252139": {
       "id": "tmdb:252139",
@@ -199200,7 +199259,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/252139",
-      "fetched_at": "2026-12-05T16:52:00+01:00"
+      "fetched_at": "2026-12-12T23:31:07+01:00"
     },
     "57698": {
       "id": "tmdb:57698",
@@ -199228,7 +199287,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/57698",
-      "fetched_at": "2026-12-05T16:52:00+01:00"
+      "fetched_at": "2026-12-12T23:31:08+01:00"
     },
     "243928": {
       "id": "tmdb:243928",
@@ -199253,7 +199312,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/243928",
-      "fetched_at": "2026-12-05T16:52:01+01:00"
+      "fetched_at": "2026-12-12T23:31:08+01:00"
     },
     "341426": {
       "id": "tmdb:341426",
@@ -199279,7 +199338,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/341426",
-      "fetched_at": "2026-12-05T16:51:33+01:00"
+      "fetched_at": "2026-12-12T23:31:09+01:00"
     },
     "750758": {
       "id": "tmdb:750758",
@@ -199305,7 +199364,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/750758",
-      "fetched_at": "2026-12-05T16:51:33+01:00"
+      "fetched_at": "2026-12-12T23:31:09+01:00"
     },
     "849096": {
       "id": "tmdb:849096",
@@ -199328,7 +199387,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/849096",
-      "fetched_at": "2026-12-05T16:51:33+01:00"
+      "fetched_at": "2026-12-12T23:31:09+01:00"
     },
     "482398": {
       "id": "tmdb:482398",
@@ -199351,7 +199410,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/482398",
-      "fetched_at": "2026-12-05T16:51:33+01:00"
+      "fetched_at": "2026-12-12T23:31:09+01:00"
     },
     "1267455": {
       "id": "tmdb:1267455",
@@ -199377,7 +199436,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/1267455",
-      "fetched_at": "2026-12-05T16:51:33+01:00"
+      "fetched_at": "2026-12-12T23:31:10+01:00"
     },
     "1160813": {
       "id": "tmdb:1160813",
@@ -199400,7 +199459,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/1160813",
-      "fetched_at": "2026-12-05T16:51:34+01:00"
+      "fetched_at": "2026-12-12T23:31:10+01:00"
     },
     "391": {
       "id": "tmdb:391",
@@ -199725,10 +199784,10 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/82265",
-      "fetched_at": "2026-12-05T16:51:56+01:00",
+      "fetched_at": "2026-12-12T23:31:03+01:00",
       "vote_count": 35,
       "vote_average": 6.914,
-      "statistics_checked_at": "2026-12-12T00:48:02+01:00"
+      "statistics_checked_at": "2026-12-12T23:31:04+01:00"
     },
     "1559683": {
       "id": "tmdb:1559683",
@@ -200322,7 +200381,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/32580",
-      "fetched_at": "2026-12-05T16:51:26+01:00"
+      "fetched_at": "2026-12-12T23:31:12+01:00"
     },
     "1590432": {
       "id": "tmdb:1590432",
@@ -200345,7 +200404,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/1590432",
-      "fetched_at": "2026-12-05T16:51:26+01:00"
+      "fetched_at": "2026-12-12T23:31:12+01:00"
     },
     "1675940": {
       "id": "tmdb:1675940",
@@ -200362,7 +200421,7 @@
       "aliases": [],
       "releases": [],
       "source_url": "https://www.themoviedb.org/movie/1675940",
-      "fetched_at": "2026-12-05T16:51:26+01:00"
+      "fetched_at": "2026-12-12T23:31:13+01:00"
     },
     "944092": {
       "id": "tmdb:944092",
@@ -200385,7 +200444,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/944092",
-      "fetched_at": "2026-12-05T16:51:26+01:00"
+      "fetched_at": "2026-12-12T23:31:13+01:00"
     },
     "1851613": {
       "id": "tmdb:1851613",
@@ -200402,7 +200461,7 @@
       "aliases": [],
       "releases": [],
       "source_url": "https://www.themoviedb.org/movie/1851613",
-      "fetched_at": "2026-12-05T16:51:26+01:00"
+      "fetched_at": "2026-12-12T23:31:13+01:00"
     },
     "229975": {
       "id": "tmdb:229975",
@@ -200425,7 +200484,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/229975",
-      "fetched_at": "2026-12-05T16:51:27+01:00"
+      "fetched_at": "2026-12-12T23:31:13+01:00"
     },
     "1589891": {
       "id": "tmdb:1589891",
@@ -201607,7 +201666,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/1589891",
-      "fetched_at": "2026-12-05T16:51:27+01:00"
+      "fetched_at": "2026-12-12T23:31:13+01:00"
     },
     "124955": {
       "id": "tmdb:124955",
@@ -201630,10 +201689,10 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/124955",
-      "fetched_at": "2026-12-05T16:51:27+01:00",
+      "fetched_at": "2026-12-12T23:31:13+01:00",
       "vote_count": 13,
       "vote_average": 6.5,
-      "statistics_checked_at": "2026-12-12T00:48:08+01:00"
+      "statistics_checked_at": "2026-12-12T23:31:13+01:00"
     },
     "783476": {
       "id": "tmdb:783476",
@@ -201656,7 +201715,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/783476",
-      "fetched_at": "2026-12-05T16:51:28+01:00"
+      "fetched_at": "2026-12-12T23:31:05+01:00"
     },
     "878602": {
       "id": "tmdb:878602",
@@ -201679,7 +201738,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/878602",
-      "fetched_at": "2026-12-05T16:51:28+01:00"
+      "fetched_at": "2026-12-12T23:31:05+01:00"
     },
     "1731363": {
       "id": "tmdb:1731363",
@@ -201702,7 +201761,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/1731363",
-      "fetched_at": "2026-12-05T16:51:28+01:00"
+      "fetched_at": "2026-12-12T23:31:05+01:00"
     },
     "680733": {
       "id": "tmdb:680733",
@@ -201725,7 +201784,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/680733",
-      "fetched_at": "2026-12-05T16:51:28+01:00"
+      "fetched_at": "2026-12-12T23:31:05+01:00"
     },
     "418188": {
       "id": "tmdb:418188",
@@ -201749,7 +201808,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/418188",
-      "fetched_at": "2026-12-05T16:51:28+01:00"
+      "fetched_at": "2026-12-12T23:31:05+01:00"
     },
     "477486": {
       "id": "tmdb:477486",
@@ -201774,7 +201833,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/477486",
-      "fetched_at": "2026-12-05T16:51:28+01:00"
+      "fetched_at": "2026-12-12T23:31:05+01:00"
     },
     "429": {
       "id": "tmdb:429",
@@ -201821,6 +201880,7 @@
         "Yaxshi, yomon va jahldor",
         "Yaxşı, Pis və Çirkin",
         "Zoku yuuhi no ganman",
+        "Zwei glorreiche Halunken",
         "İyi, Kötü ve Çirkin",
         "Լավը, վատը, չարը",
         "الطيب , الشرس و القبيح",
@@ -201840,12 +201900,12 @@
         {
           "country": "AR",
           "type": 3,
-          "date": "1968-01-11"
+          "date": "1976-02-12"
         },
         {
           "country": "AR",
           "type": 3,
-          "date": "1976-02-12"
+          "date": "1968-01-11"
         },
         {
           "country": "AU",
@@ -202105,12 +202165,12 @@
         {
           "country": "NL",
           "type": 5,
-          "date": "2005-01-01"
+          "date": "2014-05-26"
         },
         {
           "country": "NL",
           "type": 5,
-          "date": "2014-05-26"
+          "date": "2005-01-01"
         },
         {
           "country": "NL",
@@ -202120,12 +202180,12 @@
         {
           "country": "NO",
           "type": 3,
-          "date": "1982-10-08"
+          "date": "2004-05-14"
         },
         {
           "country": "NO",
           "type": 3,
-          "date": "2004-05-14"
+          "date": "1982-10-08"
         },
         {
           "country": "PH",
@@ -202224,10 +202284,10 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/429",
-      "fetched_at": "2026-12-05T16:51:29+01:00",
-      "vote_count": 10234,
+      "fetched_at": "2026-12-12T23:31:05+01:00",
+      "vote_count": 10240,
       "vote_average": 8.469,
-      "statistics_checked_at": "2026-12-12T00:48:48+01:00"
+      "statistics_checked_at": "2026-12-12T23:31:22+01:00"
     },
     "217629": {
       "id": "tmdb:217629",
@@ -202366,7 +202426,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/1620557",
-      "fetched_at": "2026-12-05T16:51:32+01:00"
+      "fetched_at": "2026-12-12T23:31:12+01:00"
     },
     "23535": {
       "id": "tmdb:23535",
@@ -202433,7 +202493,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/23535",
-      "fetched_at": "2026-12-05T16:51:34+01:00"
+      "fetched_at": "2026-12-12T23:30:56+01:00"
     },
     "130095": {
       "id": "tmdb:130095",
@@ -202456,7 +202516,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/130095",
-      "fetched_at": "2026-12-05T16:51:35+01:00"
+      "fetched_at": "2026-12-12T23:30:56+01:00"
     },
     "75465": {
       "id": "tmdb:75465",
@@ -202488,7 +202548,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/75465",
-      "fetched_at": "2026-12-05T16:51:35+01:00"
+      "fetched_at": "2026-12-12T23:30:56+01:00"
     },
     "542499": {
       "id": "tmdb:542499",
@@ -202496,11 +202556,11 @@
       "title": "Spazio: 1999",
       "original_title": "Spazio: 1999",
       "year": 1975,
-      "director": "Lee H. Katzin, Ray Austin, David Tomblin",
+      "director": "David Tomblin, Ray Austin, Lee H. Katzin",
       "directors": [
-        "Lee H. Katzin",
+        "David Tomblin",
         "Ray Austin",
-        "David Tomblin"
+        "Lee H. Katzin"
       ],
       "runtime": 97,
       "poster_path": "/lfQCrhhkHiDwZCPcgg98r7ddADj.jpg",
@@ -202518,7 +202578,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/542499",
-      "fetched_at": "2026-12-05T16:51:35+01:00"
+      "fetched_at": "2026-12-12T23:30:56+01:00"
     },
     "122852": {
       "id": "tmdb:122852",
@@ -202548,7 +202608,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/122852",
-      "fetched_at": "2026-12-05T16:51:35+01:00"
+      "fetched_at": "2026-12-12T23:30:56+01:00"
     },
     "209857": {
       "id": "tmdb:209857",
@@ -202578,7 +202638,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/209857",
-      "fetched_at": "2026-12-05T16:51:35+01:00"
+      "fetched_at": "2026-12-12T23:30:56+01:00"
     },
     "428605": {
       "id": "tmdb:428605",
@@ -202874,7 +202934,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/1477458",
-      "fetched_at": "2026-12-05T16:51:42+01:00"
+      "fetched_at": "2026-12-12T23:31:17+01:00"
     },
     "1159204": {
       "id": "tmdb:1159204",
@@ -202897,7 +202957,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/1159204",
-      "fetched_at": "2026-12-05T16:51:42+01:00"
+      "fetched_at": "2026-12-12T23:31:17+01:00"
     },
     "508800": {
       "id": "tmdb:508800",
@@ -202920,7 +202980,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/508800",
-      "fetched_at": "2026-12-05T16:51:42+01:00"
+      "fetched_at": "2026-12-12T23:31:17+01:00"
     },
     "1128592": {
       "id": "tmdb:1128592",
@@ -202935,7 +202995,7 @@
       "aliases": [],
       "releases": [],
       "source_url": "https://www.themoviedb.org/movie/1128592",
-      "fetched_at": "2026-12-05T16:51:43+01:00"
+      "fetched_at": "2026-12-12T23:31:17+01:00"
     },
     "589440": {
       "id": "tmdb:589440",
@@ -202958,7 +203018,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/589440",
-      "fetched_at": "2026-12-05T16:51:43+01:00"
+      "fetched_at": "2026-12-12T23:31:17+01:00"
     },
     "1602755": {
       "id": "tmdb:1602755",
@@ -202981,7 +203041,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/1602755",
-      "fetched_at": "2026-12-05T16:51:43+01:00"
+      "fetched_at": "2026-12-12T23:31:17+01:00"
     },
     "774153": {
       "id": "tmdb:774153",
@@ -203004,7 +203064,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/774153",
-      "fetched_at": "2026-12-05T16:51:43+01:00"
+      "fetched_at": "2026-12-12T23:31:18+01:00"
     },
     "15387": {
       "id": "tmdb:15387",
@@ -203053,10 +203113,10 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/15387",
-      "fetched_at": "2026-12-05T16:51:44+01:00",
+      "fetched_at": "2026-12-12T23:30:56+01:00",
       "vote_count": 133,
       "vote_average": 8.083,
-      "statistics_checked_at": "2026-12-12T00:47:56+01:00"
+      "statistics_checked_at": "2026-12-12T23:30:57+01:00"
     },
     "472537": {
       "id": "tmdb:472537",
@@ -203064,10 +203124,10 @@
       "title": "Romancero marroquí",
       "original_title": "Romancero marroquí",
       "year": 1939,
-      "director": "Carlos Velo, Enrique Domínguez Rodiño",
+      "director": "Enrique Domínguez Rodiño, Carlos Velo",
       "directors": [
-        "Carlos Velo",
-        "Enrique Domínguez Rodiño"
+        "Enrique Domínguez Rodiño",
+        "Carlos Velo"
       ],
       "runtime": 103,
       "poster_path": "/lehQ5VTmBRiROaQa6x0KTfZph5S.jpg",
@@ -203082,10 +203142,10 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/472537",
-      "fetched_at": "2026-12-05T16:51:45+01:00",
+      "fetched_at": "2026-12-12T23:30:58+01:00",
       "vote_count": 1,
       "vote_average": 0.0,
-      "statistics_checked_at": "2026-12-12T00:47:57+01:00"
+      "statistics_checked_at": "2026-12-12T23:30:58+01:00"
     },
     "500247": {
       "id": "tmdb:500247",
@@ -203130,12 +203190,12 @@
         {
           "country": "DE",
           "type": 4,
-          "date": "2021-04-29"
+          "date": "2021-04-22"
         },
         {
           "country": "DE",
           "type": 4,
-          "date": "2021-04-22"
+          "date": "2021-04-29"
         },
         {
           "country": "EE",
@@ -203159,10 +203219,10 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/500247",
-      "fetched_at": "2026-12-05T16:51:47+01:00",
+      "fetched_at": "2026-12-12T23:30:58+01:00",
       "vote_count": 12,
       "vote_average": 7.1,
-      "statistics_checked_at": "2026-12-12T00:47:58+01:00"
+      "statistics_checked_at": "2026-12-12T23:30:58+01:00"
     },
     "50186": {
       "id": "tmdb:50186",
@@ -203220,7 +203280,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/50186",
-      "fetched_at": "2026-12-05T16:51:47+01:00"
+      "fetched_at": "2026-12-12T23:30:58+01:00"
     },
     "1623163": {
       "id": "tmdb:1623163",
@@ -203244,10 +203304,10 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/1623163",
-      "fetched_at": "2026-12-05T16:51:47+01:00",
+      "fetched_at": "2026-12-12T23:30:58+01:00",
       "vote_count": 0,
       "vote_average": 0.0,
-      "statistics_checked_at": "2026-12-12T00:47:58+01:00"
+      "statistics_checked_at": "2026-12-12T23:30:59+01:00"
     },
     "1277768": {
       "id": "tmdb:1277768",
@@ -203272,7 +203332,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/1277768",
-      "fetched_at": "2026-12-05T16:51:48+01:00"
+      "fetched_at": "2026-12-12T23:30:59+01:00"
     },
     "320037": {
       "id": "tmdb:320037",
@@ -203304,10 +203364,10 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/320037",
-      "fetched_at": "2026-12-05T16:51:49+01:00",
+      "fetched_at": "2026-12-12T23:30:59+01:00",
       "vote_count": 10,
       "vote_average": 6.0,
-      "statistics_checked_at": "2026-12-12T00:48:00+01:00"
+      "statistics_checked_at": "2026-12-12T23:30:59+01:00"
     },
     "851083": {
       "id": "tmdb:851083",
@@ -203527,7 +203587,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/851083",
-      "fetched_at": "2026-12-05T16:51:49+01:00"
+      "fetched_at": "2026-12-12T23:30:59+01:00"
     },
     "911068": {
       "id": "tmdb:911068",
@@ -203535,10 +203595,10 @@
       "title": "A la mierda el 2021",
       "original_title": "Death to 2021",
       "year": 2021,
-      "director": "Jack Clough, Josh Ruben",
+      "director": "Josh Ruben, Jack Clough",
       "directors": [
-        "Jack Clough",
-        "Josh Ruben"
+        "Josh Ruben",
+        "Jack Clough"
       ],
       "runtime": 60,
       "poster_path": "/qGt48Z1j4TuzPti8ZNWqqypa6w.jpg",
@@ -203605,7 +203665,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/911068",
-      "fetched_at": "2026-12-05T16:51:50+01:00"
+      "fetched_at": "2026-12-12T23:30:59+01:00"
     },
     "1022913": {
       "id": "tmdb:1022913",
@@ -203628,7 +203688,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/1022913",
-      "fetched_at": "2026-12-05T16:51:50+01:00"
+      "fetched_at": "2026-12-12T23:30:59+01:00"
     },
     "974804": {
       "id": "tmdb:974804",
@@ -203651,7 +203711,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/974804",
-      "fetched_at": "2026-12-05T16:51:50+01:00"
+      "fetched_at": "2026-12-12T23:31:00+01:00"
     },
     "906226": {
       "id": "tmdb:906226",
@@ -203679,7 +203739,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/906226",
-      "fetched_at": "2026-12-05T16:51:50+01:00"
+      "fetched_at": "2026-12-12T23:31:00+01:00"
     },
     "469694": {
       "id": "tmdb:469694",
@@ -203705,7 +203765,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/469694",
-      "fetched_at": "2026-12-05T16:51:50+01:00"
+      "fetched_at": "2026-12-12T23:31:00+01:00"
     },
     "638784": {
       "id": "tmdb:638784",
@@ -203798,10 +203858,10 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/638784",
-      "fetched_at": "2026-12-05T16:51:51+01:00",
+      "fetched_at": "2026-12-12T23:31:00+01:00",
       "vote_count": 60,
       "vote_average": 6.4,
-      "statistics_checked_at": "2026-12-12T00:48:00+01:00"
+      "statistics_checked_at": "2026-12-12T23:31:00+01:00"
     },
     "40912": {
       "id": "tmdb:40912",
@@ -203837,7 +203897,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/40912",
-      "fetched_at": "2026-12-05T16:51:52+01:00"
+      "fetched_at": "2026-12-12T23:31:01+01:00"
     },
     "715931": {
       "id": "tmdb:715931",
@@ -204447,7 +204507,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/715931",
-      "fetched_at": "2026-12-05T16:51:52+01:00"
+      "fetched_at": "2026-12-12T23:31:01+01:00"
     },
     "94649": {
       "id": "tmdb:94649",
@@ -204495,10 +204555,10 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/94649",
-      "fetched_at": "2026-12-05T16:51:52+01:00",
+      "fetched_at": "2026-12-12T23:31:01+01:00",
       "vote_count": 35,
       "vote_average": 6.3,
-      "statistics_checked_at": "2026-12-12T00:48:01+01:00"
+      "statistics_checked_at": "2026-12-12T23:31:02+01:00"
     },
     "49009": {
       "id": "tmdb:49009",
@@ -204759,7 +204819,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/49009",
-      "fetched_at": "2026-12-05T16:51:53+01:00"
+      "fetched_at": "2026-12-12T23:31:01+01:00"
     },
     "475310": {
       "id": "tmdb:475310",
@@ -204782,7 +204842,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/475310",
-      "fetched_at": "2026-12-05T16:51:53+01:00"
+      "fetched_at": "2026-12-12T23:31:02+01:00"
     },
     "945049": {
       "id": "tmdb:945049",
@@ -204805,7 +204865,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/945049",
-      "fetched_at": "2026-12-05T16:51:53+01:00"
+      "fetched_at": "2026-12-12T23:31:02+01:00"
     },
     "1731816": {
       "id": "tmdb:1731816",
@@ -204845,7 +204905,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/1731816",
-      "fetched_at": "2026-12-05T16:51:54+01:00"
+      "fetched_at": "2026-12-12T23:31:02+01:00"
     },
     "726542": {
       "id": "tmdb:726542",
@@ -204868,7 +204928,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/726542",
-      "fetched_at": "2026-12-05T16:51:54+01:00"
+      "fetched_at": "2026-12-12T23:31:02+01:00"
     },
     "493832": {
       "id": "tmdb:493832",
@@ -204891,7 +204951,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/493832",
-      "fetched_at": "2026-12-05T16:51:54+01:00"
+      "fetched_at": "2026-12-12T23:31:03+01:00"
     },
     "1731719": {
       "id": "tmdb:1731719",
@@ -204919,7 +204979,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/1731719",
-      "fetched_at": "2026-12-05T16:51:54+01:00"
+      "fetched_at": "2026-12-12T23:31:03+01:00"
     },
     "1303093": {
       "id": "tmdb:1303093",
@@ -204942,7 +205002,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/1303093",
-      "fetched_at": "2026-12-05T16:51:54+01:00"
+      "fetched_at": "2026-12-12T23:31:03+01:00"
     },
     "390275": {
       "id": "tmdb:390275",
@@ -204968,7 +205028,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/390275",
-      "fetched_at": "2026-12-05T16:51:54+01:00"
+      "fetched_at": "2026-12-12T23:31:03+01:00"
     },
     "47576": {
       "id": "tmdb:47576",
@@ -205033,10 +205093,10 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/47576",
-      "fetched_at": "2026-12-05T16:51:55+01:00",
+      "fetched_at": "2026-12-12T23:31:03+01:00",
       "vote_count": 101,
       "vote_average": 7.208,
-      "statistics_checked_at": "2026-12-12T00:48:02+01:00"
+      "statistics_checked_at": "2026-12-12T23:31:03+01:00"
     },
     "768439": {
       "id": "tmdb:768439",
@@ -205044,12 +205104,12 @@
       "title": "Erotica 2022",
       "original_title": "Erotica 2022",
       "year": 2020,
-      "director": "Anna Kazejak, Anna Jadowska, Jagoda Szelc, Kasia Adamik, Olga Chajdas",
+      "director": "Anna Jadowska, Kasia Adamik, Jagoda Szelc, Anna Kazejak, Olga Chajdas",
       "directors": [
-        "Anna Kazejak",
         "Anna Jadowska",
-        "Jagoda Szelc",
         "Kasia Adamik",
+        "Jagoda Szelc",
+        "Anna Kazejak",
         "Olga Chajdas"
       ],
       "runtime": 137,
@@ -205073,7 +205133,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/768439",
-      "fetched_at": "2026-12-05T16:51:56+01:00"
+      "fetched_at": "2026-12-12T23:31:04+01:00"
     },
     "1712083": {
       "id": "tmdb:1712083",
@@ -205094,7 +205154,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/1712083",
-      "fetched_at": "2026-12-05T16:51:57+01:00"
+      "fetched_at": "2026-12-12T23:31:04+01:00"
     },
     "1149990": {
       "id": "tmdb:1149990",
@@ -205117,7 +205177,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/1149990",
-      "fetched_at": "2026-12-05T16:51:57+01:00"
+      "fetched_at": "2026-12-12T23:31:04+01:00"
     },
     "1563932": {
       "id": "tmdb:1563932",
@@ -205140,7 +205200,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/1563932",
-      "fetched_at": "2026-12-05T16:51:57+01:00"
+      "fetched_at": "2026-12-12T23:31:04+01:00"
     },
     "1046243": {
       "id": "tmdb:1046243",
@@ -205168,10 +205228,10 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/1046243",
-      "fetched_at": "2026-12-05T16:51:57+01:00",
+      "fetched_at": "2026-12-12T23:31:04+01:00",
       "vote_count": 1,
       "vote_average": 6.0,
-      "statistics_checked_at": "2026-12-12T00:49:07+01:00"
+      "statistics_checked_at": "2026-12-12T23:31:25+01:00"
     },
     "1654648": {
       "id": "tmdb:1654648",
@@ -205194,7 +205254,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/1654648",
-      "fetched_at": "2026-12-05T16:51:58+01:00"
+      "fetched_at": "2026-12-12T23:31:06+01:00"
     },
     "359302": {
       "id": "tmdb:359302",
@@ -205217,7 +205277,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/359302",
-      "fetched_at": "2026-12-05T16:51:58+01:00"
+      "fetched_at": "2026-12-12T23:31:06+01:00"
     },
     "291081": {
       "id": "tmdb:291081",
@@ -205273,7 +205333,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/291081",
-      "fetched_at": "2026-12-05T16:51:58+01:00"
+      "fetched_at": "2026-12-12T23:31:06+01:00"
     },
     "438461": {
       "id": "tmdb:438461",
@@ -205306,7 +205366,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/438461",
-      "fetched_at": "2026-12-05T16:51:58+01:00"
+      "fetched_at": "2026-12-12T23:31:06+01:00"
     },
     "953922": {
       "id": "tmdb:953922",
@@ -205329,7 +205389,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/953922",
-      "fetched_at": "2026-12-05T16:51:59+01:00"
+      "fetched_at": "2026-12-12T23:31:06+01:00"
     },
     "469136": {
       "id": "tmdb:469136",
@@ -205352,7 +205412,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/469136",
-      "fetched_at": "2026-12-05T16:51:59+01:00"
+      "fetched_at": "2026-12-12T23:31:06+01:00"
     },
     "8348": {
       "id": "tmdb:8348",
@@ -205455,10 +205515,10 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/8348",
-      "fetched_at": "2026-12-05T16:51:59+01:00",
-      "vote_count": 699,
+      "fetched_at": "2026-12-12T23:31:06+01:00",
+      "vote_count": 700,
       "vote_average": 6.807,
-      "statistics_checked_at": "2026-12-12T00:48:52+01:00"
+      "statistics_checked_at": "2026-12-12T23:31:24+01:00"
     },
     "1326015": {
       "id": "tmdb:1326015",
@@ -205578,7 +205638,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/1326015",
-      "fetched_at": "2026-12-05T16:52:01+01:00"
+      "fetched_at": "2026-12-12T23:31:08+01:00"
     },
     "980426": {
       "id": "tmdb:980426",
@@ -205601,7 +205661,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/980426",
-      "fetched_at": "2026-12-05T16:52:01+01:00"
+      "fetched_at": "2026-12-12T23:31:08+01:00"
     },
     "1794571": {
       "id": "tmdb:1794571",
@@ -205625,10 +205685,10 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/1794571",
-      "fetched_at": "2026-12-05T16:52:02+01:00",
+      "fetched_at": "2026-12-12T23:31:08+01:00",
       "vote_count": 2,
       "vote_average": 8.5,
-      "statistics_checked_at": "2026-12-12T00:48:05+01:00"
+      "statistics_checked_at": "2026-12-12T23:31:09+01:00"
     },
     "1553288": {
       "id": "tmdb:1553288",
@@ -205645,7 +205705,7 @@
       "aliases": [],
       "releases": [],
       "source_url": "https://www.themoviedb.org/movie/1553288",
-      "fetched_at": "2026-12-05T16:52:02+01:00"
+      "fetched_at": "2026-12-12T23:31:08+01:00"
     },
     "1529163": {
       "id": "tmdb:1529163",
@@ -205668,7 +205728,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/1529163",
-      "fetched_at": "2026-12-05T16:52:02+01:00"
+      "fetched_at": "2026-12-12T23:31:08+01:00"
     },
     "460518": {
       "id": "tmdb:460518",
@@ -205694,7 +205754,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/460518",
-      "fetched_at": "2026-12-05T16:52:02+01:00"
+      "fetched_at": "2026-12-12T23:31:09+01:00"
     },
     "1218364": {
       "id": "tmdb:1218364",
@@ -205717,7 +205777,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/1218364",
-      "fetched_at": "2026-12-05T16:52:02+01:00"
+      "fetched_at": "2026-12-12T23:31:09+01:00"
     },
     "32307": {
       "id": "tmdb:32307",
@@ -205777,10 +205837,10 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/32307",
-      "fetched_at": "2026-12-05T16:52:03+01:00",
+      "fetched_at": "2026-12-12T23:31:10+01:00",
       "vote_count": 145,
       "vote_average": 3.2,
-      "statistics_checked_at": "2026-12-12T00:49:08+01:00"
+      "statistics_checked_at": "2026-12-12T23:31:25+01:00"
     },
     "566508": {
       "id": "tmdb:566508",
@@ -205824,7 +205884,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/572014",
-      "fetched_at": "2026-12-05T16:52:04+01:00"
+      "fetched_at": "2026-12-12T23:31:10+01:00"
     },
     "414030": {
       "id": "tmdb:414030",
@@ -205947,10 +206007,10 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/414030",
-      "fetched_at": "2026-12-05T16:52:05+01:00",
+      "fetched_at": "2026-12-12T23:31:11+01:00",
       "vote_count": 88,
       "vote_average": 6.256,
-      "statistics_checked_at": "2026-12-12T00:49:07+01:00"
+      "statistics_checked_at": "2026-12-12T23:31:25+01:00"
     },
     "15393": {
       "id": "tmdb:15393",
@@ -206108,10 +206168,10 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/15393",
-      "fetched_at": "2026-12-05T16:52:05+01:00",
+      "fetched_at": "2026-12-12T23:31:11+01:00",
       "vote_count": 605,
       "vote_average": 6.584,
-      "statistics_checked_at": "2026-12-12T00:48:49+01:00"
+      "statistics_checked_at": "2026-12-12T23:31:23+01:00"
     },
     "54419": {
       "id": "tmdb:54419",
@@ -206163,10 +206223,10 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/54419",
-      "fetched_at": "2026-12-05T16:52:05+01:00",
+      "fetched_at": "2026-12-12T23:31:12+01:00",
       "vote_count": 68,
       "vote_average": 6.6,
-      "statistics_checked_at": "2026-12-12T00:49:07+01:00"
+      "statistics_checked_at": "2026-12-12T23:31:25+01:00"
     },
     "10354": {
       "id": "tmdb:10354",
@@ -206392,10 +206452,10 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/10354",
-      "fetched_at": "2026-12-05T16:52:06+01:00",
+      "fetched_at": "2026-12-12T23:31:12+01:00",
       "vote_count": 906,
-      "vote_average": 6.518,
-      "statistics_checked_at": "2026-12-12T00:49:07+01:00"
+      "vote_average": 6.5,
+      "statistics_checked_at": "2026-12-12T23:31:25+01:00"
     },
     "494124": {
       "id": "tmdb:494124",
@@ -206418,10 +206478,10 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/494124",
-      "fetched_at": "2026-12-05T16:52:07+01:00",
+      "fetched_at": "2026-12-12T23:31:14+01:00",
       "vote_count": 2,
       "vote_average": 9.0,
-      "statistics_checked_at": "2026-12-12T00:48:09+01:00"
+      "statistics_checked_at": "2026-12-12T23:31:14+01:00"
     },
     "48395": {
       "id": "tmdb:48395",
@@ -206479,12 +206539,12 @@
         {
           "country": "FR",
           "type": 4,
-          "date": "2021-11-01"
+          "date": "2012-12-09"
         },
         {
           "country": "FR",
           "type": 4,
-          "date": "2012-12-09"
+          "date": "2021-11-01"
         },
         {
           "country": "FR",
@@ -206528,10 +206588,10 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/48395",
-      "fetched_at": "2026-12-05T16:52:09+01:00",
+      "fetched_at": "2026-12-12T23:31:15+01:00",
       "vote_count": 716,
       "vote_average": 6.238,
-      "statistics_checked_at": "2026-12-12T00:48:49+01:00"
+      "statistics_checked_at": "2026-12-12T23:31:22+01:00"
     },
     "4437": {
       "id": "tmdb:4437",
@@ -206647,7 +206707,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/4437",
-      "fetched_at": "2026-12-05T16:52:09+01:00"
+      "fetched_at": "2026-12-12T23:31:15+01:00"
     },
     "50053": {
       "id": "tmdb:50053",
@@ -206688,7 +206748,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/50053",
-      "fetched_at": "2026-12-05T16:52:09+01:00"
+      "fetched_at": "2026-12-12T23:31:15+01:00"
     },
     "38745": {
       "id": "tmdb:38745",
@@ -206851,7 +206911,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/38745",
-      "fetched_at": "2026-12-05T16:52:09+01:00"
+      "fetched_at": "2026-12-12T23:31:15+01:00"
     },
     "44829": {
       "id": "tmdb:44829",
@@ -206884,7 +206944,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/44829",
-      "fetched_at": "2026-12-05T16:52:09+01:00"
+      "fetched_at": "2026-12-12T23:31:15+01:00"
     },
     "108515": {
       "id": "tmdb:108515",
@@ -206912,7 +206972,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/108515",
-      "fetched_at": "2026-12-05T16:52:10+01:00"
+      "fetched_at": "2026-12-12T23:31:15+01:00"
     },
     "627568": {
       "id": "tmdb:627568",
@@ -206935,7 +206995,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/627568",
-      "fetched_at": "2026-12-05T16:52:10+01:00"
+      "fetched_at": "2026-12-12T23:31:16+01:00"
     },
     "1563543": {
       "id": "tmdb:1563543",
@@ -208052,7 +208112,7 @@
       "fetched_at": "2026-12-06T16:55:37+01:00",
       "vote_count": 36,
       "vote_average": 8.6,
-      "statistics_checked_at": "2026-12-11T09:38:55+01:00"
+      "statistics_checked_at": "2026-12-12T23:31:25+01:00"
     },
     "300521": {
       "id": "tmdb:300521",
@@ -225000,7 +225060,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/70809",
-      "fetched_at": "2026-12-05T16:51:12+01:00"
+      "fetched_at": "2026-12-12T23:30:55+01:00"
     },
     "563255": {
       "id": "tmdb:563255",
@@ -225044,7 +225104,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/563255",
-      "fetched_at": "2026-12-05T16:52:04+01:00"
+      "fetched_at": "2026-12-12T23:31:11+01:00"
     },
     "587": {
       "id": "tmdb:587",
@@ -225502,10 +225562,10 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/587",
-      "fetched_at": "2026-12-05T16:52:47+01:00",
-      "vote_count": 8103,
+      "fetched_at": "2026-12-12T23:31:21+01:00",
+      "vote_count": 8109,
       "vote_average": 7.745,
-      "statistics_checked_at": "2026-12-12T00:48:48+01:00"
+      "statistics_checked_at": "2026-12-12T23:31:22+01:00"
     },
     "271706": {
       "id": "tmdb:271706",
@@ -225617,7 +225677,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/271706",
-      "fetched_at": "2026-12-05T16:52:47+01:00"
+      "fetched_at": "2026-12-12T23:31:21+01:00"
     },
     "581879": {
       "id": "tmdb:581879",
@@ -225634,7 +225694,7 @@
       "aliases": [],
       "releases": [],
       "source_url": "https://www.themoviedb.org/movie/581879",
-      "fetched_at": "2026-12-05T16:52:47+01:00"
+      "fetched_at": "2026-12-12T23:31:21+01:00"
     },
     "1448352": {
       "id": "tmdb:1448352",
@@ -225659,7 +225719,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/1448352",
-      "fetched_at": "2026-12-05T16:52:47+01:00"
+      "fetched_at": "2026-12-12T23:31:22+01:00"
     },
     "1631521": {
       "id": "tmdb:1631521",
@@ -225683,7 +225743,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/1631521",
-      "fetched_at": "2026-12-05T16:52:47+01:00"
+      "fetched_at": "2026-12-12T23:31:22+01:00"
     },
     "768266": {
       "id": "tmdb:768266",
@@ -225691,10 +225751,10 @@
       "title": "Big Fish",
       "original_title": "Big Fish",
       "year": 2020,
-      "director": "Céline Ufenast, Samantha Turner",
+      "director": "Samantha Turner, Céline Ufenast",
       "directors": [
-        "Céline Ufenast",
-        "Samantha Turner"
+        "Samantha Turner",
+        "Céline Ufenast"
       ],
       "runtime": 2,
       "poster_path": null,
@@ -225707,7 +225767,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/768266",
-      "fetched_at": "2026-12-05T16:52:48+01:00"
+      "fetched_at": "2026-12-12T23:31:22+01:00"
     },
     "34584": {
       "id": "tmdb:34584",
@@ -225817,6 +225877,11 @@
         },
         {
           "country": "IT",
+          "type": 2,
+          "date": "2026-11-16"
+        },
+        {
+          "country": "IT",
           "type": 3,
           "date": "1984-12-06"
         },
@@ -225838,12 +225903,12 @@
         {
           "country": "NL",
           "type": 5,
-          "date": "2011-01-10"
+          "date": "2008-06-08"
         },
         {
           "country": "NL",
           "type": 5,
-          "date": "2008-06-08"
+          "date": "2011-01-10"
         },
         {
           "country": "NL",
@@ -225882,10 +225947,10 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/34584",
-      "fetched_at": "2026-12-05T16:52:51+01:00",
-      "vote_count": 4601,
+      "fetched_at": "2026-12-12T23:31:23+01:00",
+      "vote_count": 4604,
       "vote_average": 7.231,
-      "statistics_checked_at": "2026-12-12T00:48:50+01:00"
+      "statistics_checked_at": "2026-12-12T23:31:24+01:00"
     },
     "777220": {
       "id": "tmdb:777220",
@@ -225908,7 +225973,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/777220",
-      "fetched_at": "2026-12-05T16:52:51+01:00"
+      "fetched_at": "2026-12-12T23:31:23+01:00"
     },
     "1290781": {
       "id": "tmdb:1290781",
@@ -225931,7 +225996,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/1290781",
-      "fetched_at": "2026-12-05T16:52:52+01:00"
+      "fetched_at": "2026-12-12T23:31:23+01:00"
     },
     "34636": {
       "id": "tmdb:34636",
@@ -226044,7 +226109,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/34636",
-      "fetched_at": "2026-12-05T16:52:52+01:00"
+      "fetched_at": "2026-12-12T23:31:23+01:00"
     },
     "27793": {
       "id": "tmdb:27793",
@@ -226135,7 +226200,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/27793",
-      "fetched_at": "2026-12-05T16:52:52+01:00"
+      "fetched_at": "2026-12-12T23:31:23+01:00"
     },
     "1024468": {
       "id": "tmdb:1024468",
@@ -226159,7 +226224,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/1024468",
-      "fetched_at": "2026-12-05T16:52:52+01:00"
+      "fetched_at": "2026-12-12T23:31:24+01:00"
     },
     "162438": {
       "id": "tmdb:162438",
@@ -226201,10 +226266,10 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/162438",
-      "fetched_at": "2026-12-05T16:52:54+01:00",
+      "fetched_at": "2026-12-12T23:31:21+01:00",
       "vote_count": 13,
       "vote_average": 5.423,
-      "statistics_checked_at": "2026-12-12T00:48:42+01:00"
+      "statistics_checked_at": "2026-12-12T23:31:21+01:00"
     },
     "25842": {
       "id": "tmdb:25842",
