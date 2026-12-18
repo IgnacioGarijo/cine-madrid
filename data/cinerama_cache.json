@@ -548,5 +548,10 @@
     "director": "Andy Serkis",
     "duration": 96,
     "fetched_day": "2026-12-16"
+  },
+  "https://cinerama.es/peliculas/mis-queridisimos-padres-chers-parents/": {
+    "director": "Emmanuel Patron",
+    "duration": 86,
+    "fetched_day": "2026-12-18"
   }
 }
