@@ -292,7 +292,7 @@
   "https://cinerama.es/peliculas/el-mal-padre/": {
     "director": "Roberto Bueso",
     "duration": 119,
-    "fetched_day": "2026-12-11"
+    "fetched_day": "2026-12-19"
   },
   "https://cinerama.es/peliculas/iron-boy-le-corset/": {
     "director": "Louis Clichy",
@@ -342,7 +342,7 @@
   "https://cinerama.es/peliculas/puedes-verlo-todo-you-can-see-everything/": {
     "director": "Nathan Fielder, Lance Oppenheim",
     "duration": 174,
-    "fetched_day": "2026-11-20"
+    "fetched_day": "2026-12-19"
   },
   "https://cinerama.es/peliculas/focker-in-law-meet-the-parents-4/": {
     "director": "John Hamburg",
@@ -367,7 +367,7 @@
   "https://cinerama.es/peliculas/fatherland/": {
     "director": "Paweł Pawlikowski",
     "duration": 82,
-    "fetched_day": "2026-12-11"
+    "fetched_day": "2026-12-19"
   },
   "https://cinerama.es/peliculas/the-weight/": {
     "director": "Padraic McKinley",
@@ -412,17 +412,17 @@
   "https://cinerama.es/peliculas/desposados/": {
     "director": "Vicente Villanueva",
     "duration": 83,
-    "fetched_day": "2026-12-11"
+    "fetched_day": "2026-12-19"
   },
   "https://cinerama.es/peliculas/noche-de-paz-2/": {
     "director": "Tommy Wirkola",
     "duration": 110,
-    "fetched_day": "2026-12-11"
+    "fetched_day": "2026-12-19"
   },
   "https://cinerama.es/peliculas/momonsters-pelicula-de-navidad/": {
     "director": "Javier Martínez, Christian Garnez",
     "duration": 70,
-    "fetched_day": "2026-12-11"
+    "fetched_day": "2026-12-19"
   },
   "https://cinerama.es/peliculas/trinidad/": {
     "director": "José Ortuño, Laura Alvea",
@@ -512,7 +512,7 @@
   "https://cinerama.es/peliculas/avengers-doomsday/": {
     "director": "Anthony Russo, Joe Russo",
     "duration": 150,
-    "fetched_day": "2026-12-11"
+    "fetched_day": "2026-12-19"
   },
   "https://cinerama.es/peliculas/eduardo-manostijeras/": {
     "director": "Tim Burton",
@@ -553,5 +553,15 @@
     "director": "Emmanuel Patron",
     "duration": 86,
     "fetched_day": "2026-12-18"
+  },
+  "https://cinerama.es/peliculas/jumanji-open-world/": {
+    "director": "Jake Kasdan",
+    "duration": null,
+    "fetched_day": "2026-12-19"
+  },
+  "https://cinerama.es/peliculas/ano-cero-el-nacimiento-de-cristo/": {
+    "director": "Alejandro Monteverde",
+    "duration": 115,
+    "fetched_day": "2026-12-19"
   }
 }
