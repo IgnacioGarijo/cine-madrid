@@ -563,5 +563,10 @@
     "director": "Alejandro Monteverde",
     "duration": 115,
     "fetched_day": "2026-12-19"
+  },
+  "https://cinerama.es/peliculas/the-angry-birds-movie-3/": {
+    "director": "John Rice",
+    "duration": 98,
+    "fetched_day": "2026-12-22"
   }
 }
