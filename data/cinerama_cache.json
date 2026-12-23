@@ -257,7 +257,7 @@
   "https://cinerama.es/peliculas/el-director/": {
     "director": "Dani de la Orden",
     "duration": 115,
-    "fetched_day": "2026-12-15"
+    "fetched_day": "2026-12-23"
   },
   "https://cinerama.es/peliculas/como-robar-un-banco/": {
     "director": "David Leitch",
@@ -347,12 +347,12 @@
   "https://cinerama.es/peliculas/focker-in-law-meet-the-parents-4/": {
     "director": "John Hamburg",
     "duration": 105,
-    "fetched_day": "2026-12-15"
+    "fetched_day": "2026-12-23"
   },
   "https://cinerama.es/peliculas/hexed-hechizo/": {
     "director": "Jason Hand, Josie Trinidad, Fawn Veerasunthorn",
     "duration": 110,
-    "fetched_day": "2026-12-15"
+    "fetched_day": "2026-12-23"
   },
   "https://cinerama.es/peliculas/sanguine/": {
     "director": "Marion Le Corroller",
@@ -477,7 +477,7 @@
   "https://cinerama.es/peliculas/los-juegos-del-hambre-amanecer-en-la-cosecha/": {
     "director": "Francis Lawrence",
     "duration": 150,
-    "fetched_day": "2026-12-15"
+    "fetched_day": "2026-12-23"
   },
   "https://cinerama.es/peliculas/charlie-the-wonderdog-charlie-el-super-perro/": {
     "director": "Shea Wageman",
@@ -568,5 +568,15 @@
     "director": "John Rice",
     "duration": 98,
     "fetched_day": "2026-12-22"
+  },
+  "https://cinerama.es/peliculas/sucedera-esta-noche/": {
+    "director": "Nanni Moretti",
+    "duration": 103,
+    "fetched_day": "2026-12-23"
+  },
+  "https://cinerama.es/peliculas/carol/": {
+    "director": "Todd Haynes",
+    "duration": 118,
+    "fetched_day": "2026-12-23"
   }
 }
