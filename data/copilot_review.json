@@ -270,5 +270,21 @@
   "27d435dcd32d40849965": {
     "candidate_id": "tmdb:1650219",
     "reviewed_at": "2026-12-17T20:45:25+01:00"
+  },
+  "827cdde0ea07b036d655": {
+    "candidate_id": "tmdb:1538497",
+    "reviewed_at": "2026-12-24T21:39:59+01:00"
+  },
+  "1803ebf9e238f963092a": {
+    "candidate_id": "tmdb:1086011",
+    "reviewed_at": "2026-12-24T21:39:59+01:00"
+  },
+  "51085e6a425bb420619b": {
+    "candidate_id": "tmdb:928730",
+    "reviewed_at": "2026-12-24T21:39:59+01:00"
+  },
+  "7673d3101c0683a01847": {
+    "candidate_id": "tmdb:3989",
+    "reviewed_at": "2026-12-24T21:39:59+01:00"
   }
 }
