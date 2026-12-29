@@ -9956,7 +9956,7 @@
           "original_title": "La vita è bella"
         }
       ],
-      "fetched_at": "2026-12-26T14:29:38+01:00"
+      "fetched_at": "2026-12-29T16:16:57+01:00"
     },
     "domingodeclasicosalieneloctavopasajero": {
       "results": [],
@@ -13132,7 +13132,7 @@
           "original_title": "The Doom Generation"
         }
       ],
-      "fetched_at": "2026-12-23T15:04:51+01:00"
+      "fetched_at": "2026-12-29T16:16:57+01:00"
     },
     "hazquepare": {
       "results": [],
@@ -14022,7 +14022,7 @@
           "original_title": "La invasió dels bàrbars"
         }
       ],
-      "fetched_at": "2026-12-26T14:29:54+01:00"
+      "fetched_at": "2026-12-29T16:16:55+01:00"
     },
     "cineparaperdedoresstandbyme": {
       "results": [],
@@ -14568,7 +14568,7 @@
           "original_title": "Ink"
         }
       ],
-      "fetched_at": "2026-12-21T16:50:53+01:00"
+      "fetched_at": "2026-12-29T16:17:15+01:00"
     },
     "todoelmundoquiereabillevans": {
       "results": [
@@ -17054,7 +17054,7 @@
           "original_title": "INK"
         }
       ],
-      "fetched_at": "2026-12-21T16:49:48+01:00"
+      "fetched_at": "2026-12-29T16:16:46+01:00"
     },
     "cutrecon16bigshark": {
       "results": [],
@@ -22970,6 +22970,202 @@
         }
       ],
       "fetched_at": "2026-12-28T18:00:24+01:00"
+    },
+    "perfectosconocidos": {
+      "results": [
+        {
+          "id": 1548560,
+          "title": "Perfectos conocidos",
+          "original_title": "Perfectos conocidos"
+        }
+      ],
+      "fetched_at": "2026-12-29T16:16:49+01:00"
+    },
+    "vayatropa": {
+      "results": [
+        {
+          "id": 1783068,
+          "title": "Vaya tropa",
+          "original_title": "Vaya tropa"
+        }
+      ],
+      "fetched_at": "2026-12-29T16:16:52+01:00"
+    },
+    "apuntesparaunaficcionconsentida": {
+      "results": [
+        {
+          "id": 1342463,
+          "title": "Apuntes para una ficción consentida",
+          "original_title": "Apuntes para una ficción consentida"
+        }
+      ],
+      "fetched_at": "2026-12-29T16:16:53+01:00"
+    },
+    "nosferatu": {
+      "results": [
+        {
+          "id": 426063,
+          "title": "Nosferatu",
+          "original_title": "Nosferatu"
+        },
+        {
+          "id": 653,
+          "title": "Nosferatu",
+          "original_title": "Nosferatu, eine Symphonie des Grauens"
+        },
+        {
+          "id": 6404,
+          "title": "Nosferatu. Vampiro de la noche",
+          "original_title": "Nosferatu – Phantom der Nacht"
+        },
+        {
+          "id": 28198,
+          "title": "Nosferatu en Venecia",
+          "original_title": "Nosferatu a Venezia"
+        },
+        {
+          "id": 1528448,
+          "title": "Nosferatu",
+          "original_title": "Nosferatu"
+        },
+        {
+          "id": 548163,
+          "title": "Mimesis: Nosferatu",
+          "original_title": "Mimesis: Nosferatu"
+        }
+      ],
+      "fetched_at": "2026-12-29T16:16:55+01:00"
+    },
+    "angrybirds3lapeliculaalespanol": {
+      "results": [],
+      "fetched_at": "2026-12-29T16:16:57+01:00"
+    },
+    "lapeliculaalespanol": {
+      "results": [],
+      "fetched_at": "2026-12-29T16:16:57+01:00"
+    },
+    "lovepop": {
+      "results": [
+        {
+          "id": 70846,
+          "title": "Love and Pop",
+          "original_title": "ラブ&ポップ"
+        },
+        {
+          "id": 1891681,
+          "title": "Poppin Love",
+          "original_title": "Poppin Love"
+        },
+        {
+          "id": 485696,
+          "title": "Love's A-Poppin'",
+          "original_title": "Love's A-Poppin'"
+        },
+        {
+          "id": 1136867,
+          "title": "Materialistas",
+          "original_title": "Materialists"
+        },
+        {
+          "id": 198130,
+          "title": "Pop Redemption",
+          "original_title": "Pop Redemption"
+        },
+        {
+          "id": 320863,
+          "title": "Pope Benedict XVI: A Love Affair with the Truth",
+          "original_title": "Pope Benedict XVI: A Love Affair with the Truth"
+        }
+      ],
+      "fetched_at": "2026-12-29T16:17:10+01:00"
+    },
+    "losotros": {
+      "results": [
+        {
+          "id": 1933,
+          "title": "Los otros",
+          "original_title": "The Others"
+        },
+        {
+          "id": 27581,
+          "title": "Los otros dos",
+          "original_title": "The Other Guys"
+        },
+        {
+          "id": 582,
+          "title": "La vida de los otros",
+          "original_title": "Das Leben der Anderen"
+        },
+        {
+          "id": 1178585,
+          "title": "Los Otros",
+          "original_title": "Los Otros"
+        },
+        {
+          "id": 269953,
+          "title": "Los Otros Californios",
+          "original_title": "Los otros californios"
+        },
+        {
+          "id": 714165,
+          "title": "Los Otros",
+          "original_title": "Los Otros"
+        }
+      ],
+      "fetched_at": "2026-12-29T16:17:11+01:00"
+    },
+    "nuestratierra": {
+      "results": [
+        {
+          "id": 661603,
+          "title": "Nuestra Tierra",
+          "original_title": "Nuestra Tierra"
+        },
+        {
+          "id": 1426643,
+          "title": "Nuestra Tierra",
+          "original_title": "Nuestra Tierra"
+        },
+        {
+          "id": 798613,
+          "title": "Nuestra tierra de paz",
+          "original_title": "Nuestra tierra de paz"
+        },
+        {
+          "id": 1760509,
+          "title": "Ons Londt (Nuestra Tierra)",
+          "original_title": "Ons Londt (Nuestra Tierra)"
+        },
+        {
+          "id": 1330344,
+          "title": "Esta Tierra Nuestra",
+          "original_title": "Esta Tierra Nuestra"
+        },
+        {
+          "id": 1398119,
+          "title": "Nuestra tierra era verde",
+          "original_title": "Nuestra tierra era verde"
+        }
+      ],
+      "fetched_at": "2026-12-29T16:17:13+01:00"
+    },
+    "loflamencoenlosorigenesdelcinecuerposimageneseimaginariosculturales": {
+      "results": [],
+      "fetched_at": "2026-12-29T16:17:20+01:00"
+    },
+    "cuerposimageneseimaginariosculturales": {
+      "results": [],
+      "fetched_at": "2026-12-29T16:17:20+01:00"
+    },
+    "thewrittenface": {
+      "results": [
+        {
+          "id": 507148,
+          "title": "Das geschriebene Gesicht",
+          "original_title": "Das geschriebene Gesicht"
+        }
+      ],
+      "fetched_at": "2026-12-29T16:17:20+01:00"
     }
   },
   "movies": {
@@ -35788,7 +35984,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/20537",
-      "fetched_at": "2026-12-22T15:23:25+01:00"
+      "fetched_at": "2026-12-29T16:17:17+01:00"
     },
     "600423": {
       "id": "tmdb:600423",
@@ -35832,7 +36028,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/954515",
-      "fetched_at": "2026-12-22T15:23:25+01:00"
+      "fetched_at": "2026-12-29T16:17:18+01:00"
     },
     "1496903": {
       "id": "tmdb:1496903",
@@ -35848,7 +36044,7 @@
       "runtime": 101,
       "poster_path": "/qt4glkkLRI192MBUfyuiiNnZzzy.jpg",
       "aliases": [
-        "Caravaggio"
+        "Exhibition on Screen: Caravaggio"
       ],
       "releases": [
         {
@@ -35873,10 +36069,10 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/1496903",
-      "fetched_at": "2026-12-22T15:23:25+01:00",
+      "fetched_at": "2026-12-29T16:17:17+01:00",
       "vote_count": 5,
       "vote_average": 9.4,
-      "statistics_checked_at": "2026-12-28T18:00:24+01:00"
+      "statistics_checked_at": "2026-12-29T16:17:18+01:00"
     },
     "159810": {
       "id": "tmdb:159810",
@@ -35899,7 +36095,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/159810",
-      "fetched_at": "2026-12-22T15:23:25+01:00"
+      "fetched_at": "2026-12-29T16:17:18+01:00"
     },
     "574438": {
       "id": "tmdb:574438",
@@ -35922,7 +36118,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/574438",
-      "fetched_at": "2026-12-22T15:23:25+01:00"
+      "fetched_at": "2026-12-29T16:17:18+01:00"
     },
     "1784105": {
       "id": "tmdb:1784105",
@@ -133490,10 +133686,10 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/1468846",
-      "fetched_at": "2026-12-22T15:23:21+01:00",
+      "fetched_at": "2026-12-29T16:17:14+01:00",
       "vote_count": 14,
       "vote_average": 5.571,
-      "statistics_checked_at": "2026-12-28T18:00:22+01:00"
+      "statistics_checked_at": "2026-12-29T16:17:15+01:00"
     },
     "1578719": {
       "id": "tmdb:1578719",
@@ -133516,7 +133712,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/1578719",
-      "fetched_at": "2026-12-22T15:23:22+01:00"
+      "fetched_at": "2026-12-29T16:17:15+01:00"
     },
     "1195853": {
       "id": "tmdb:1195853",
@@ -133539,7 +133735,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/1195853",
-      "fetched_at": "2026-12-22T15:23:21+01:00"
+      "fetched_at": "2026-12-29T16:17:14+01:00"
     },
     "1479920": {
       "id": "tmdb:1479920",
@@ -133585,7 +133781,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/1246932",
-      "fetched_at": "2026-12-22T15:23:22+01:00"
+      "fetched_at": "2026-12-29T16:17:15+01:00"
     },
     "1566781": {
       "id": "tmdb:1566781",
@@ -133608,7 +133804,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/1566781",
-      "fetched_at": "2026-12-22T15:23:22+01:00"
+      "fetched_at": "2026-12-29T16:17:15+01:00"
     },
     "1526726": {
       "id": "tmdb:1526726",
@@ -140949,7 +141145,8 @@
         "Fakerlərlə Tanışlıq: Yeni Bölüm",
         "Fakərlərlə Tanışlıq 4",
         "Focker-in-Law",
-        "Meet the Parents 4"
+        "Meet the Parents 4",
+        "Os Novos Sogros do Pior"
       ],
       "releases": [
         {
@@ -141249,10 +141446,10 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/1400336",
-      "fetched_at": "2026-12-22T15:22:59+01:00",
-      "vote_count": 197,
-      "vote_average": 6.873,
-      "statistics_checked_at": "2026-12-28T17:59:08+01:00"
+      "fetched_at": "2026-12-29T16:16:51+01:00",
+      "vote_count": 198,
+      "vote_average": 6.9,
+      "statistics_checked_at": "2026-12-29T16:16:51+01:00"
     },
     "1538497": {
       "id": "tmdb:1538497",
@@ -141271,6 +141468,7 @@
         "Billie maailmojen välissä",
         "Disney's Hexed",
         "Hechizo: Bienvenidos a Hexe",
+        "Hexe - O Reino da Magia",
         "Hexe: Kráľovstvo mágie",
         "Hexe: Magický svět",
         "มหัศจรรย์เวทมนตร์อลเวง",
@@ -141493,6 +141691,11 @@
           "date": "2026-11-25"
         },
         {
+          "country": "PL",
+          "type": 3,
+          "date": "2026-11-25"
+        },
+        {
           "country": "PR",
           "type": 3,
           "date": "2026-11-25"
@@ -141564,10 +141767,10 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/1538497",
-      "fetched_at": "2026-12-22T15:22:55+01:00",
-      "vote_count": 138,
-      "vote_average": 6.482,
-      "statistics_checked_at": "2026-12-28T18:00:23+01:00"
+      "fetched_at": "2026-12-29T16:16:46+01:00",
+      "vote_count": 141,
+      "vote_average": 6.472,
+      "statistics_checked_at": "2026-12-29T16:17:16+01:00"
     },
     "1050981": {
       "id": "tmdb:1050981",
@@ -147950,7 +148153,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/1205891",
-      "fetched_at": "2026-12-22T15:23:24+01:00"
+      "fetched_at": "2026-12-29T16:17:16+01:00"
     },
     "1685309": {
       "id": "tmdb:1685309",
@@ -148173,7 +148376,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/1685309",
-      "fetched_at": "2026-12-22T15:23:24+01:00"
+      "fetched_at": "2026-12-29T16:17:17+01:00"
     },
     "1134098": {
       "id": "tmdb:1134098",
@@ -148199,7 +148402,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/1134098",
-      "fetched_at": "2026-12-22T15:23:24+01:00"
+      "fetched_at": "2026-12-29T16:17:17+01:00"
     },
     "1513439": {
       "id": "tmdb:1513439",
@@ -148235,7 +148438,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/1513439",
-      "fetched_at": "2026-12-22T15:23:25+01:00"
+      "fetched_at": "2026-12-29T16:17:17+01:00"
     },
     "1594702": {
       "id": "tmdb:1594702",
@@ -172746,7 +172949,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/153518",
-      "fetched_at": "2026-12-22T15:23:00+01:00"
+      "fetched_at": "2026-12-29T16:16:51+01:00"
     },
     "1831171": {
       "id": "tmdb:1831171",
@@ -173541,10 +173744,10 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/1365683",
-      "fetched_at": "2026-12-22T15:22:57+01:00",
+      "fetched_at": "2026-12-29T16:16:49+01:00",
       "vote_count": 125,
       "vote_average": 7.1,
-      "statistics_checked_at": "2026-12-28T17:59:03+01:00"
+      "statistics_checked_at": "2026-12-29T16:16:50+01:00"
     },
     "460120": {
       "id": "tmdb:460120",
@@ -173567,7 +173770,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/460120",
-      "fetched_at": "2026-12-22T15:22:57+01:00"
+      "fetched_at": "2026-12-29T16:16:49+01:00"
     },
     "879312": {
       "id": "tmdb:879312",
@@ -173700,7 +173903,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/20530",
-      "fetched_at": "2026-12-22T15:22:57+01:00"
+      "fetched_at": "2026-12-29T16:16:49+01:00"
     },
     "935812": {
       "id": "tmdb:935812",
@@ -192690,7 +192893,7 @@
         {
           "country": "IL",
           "type": 3,
-          "date": "2027-01-07"
+          "date": "2027-03-11"
         },
         {
           "country": "IT",
@@ -192904,10 +193107,10 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/1532610",
-      "fetched_at": "2026-12-19T13:33:43+01:00",
-      "vote_count": 12,
-      "vote_average": 6.1,
-      "statistics_checked_at": "2026-12-21T16:50:54+01:00"
+      "fetched_at": "2026-12-29T16:16:46+01:00",
+      "vote_count": 14,
+      "vote_average": 6.3,
+      "statistics_checked_at": "2026-12-29T16:16:46+01:00"
     },
     "24869": {
       "id": "tmdb:24869",
@@ -192939,7 +193142,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/24869",
-      "fetched_at": "2026-12-19T13:34:35+01:00"
+      "fetched_at": "2026-12-29T16:17:15+01:00"
     },
     "511667": {
       "id": "tmdb:511667",
@@ -192962,7 +193165,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/511667",
-      "fetched_at": "2026-12-19T13:34:35+01:00"
+      "fetched_at": "2026-12-29T16:17:16+01:00"
     },
     "1479571": {
       "id": "tmdb:1479571",
@@ -192985,7 +193188,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/1479571",
-      "fetched_at": "2026-12-19T13:34:36+01:00"
+      "fetched_at": "2026-12-29T16:17:16+01:00"
     },
     "782050": {
       "id": "tmdb:782050",
@@ -193008,7 +193211,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/782050",
-      "fetched_at": "2026-12-19T13:34:36+01:00"
+      "fetched_at": "2026-12-29T16:17:16+01:00"
     },
     "1714040": {
       "id": "tmdb:1714040",
@@ -193023,7 +193226,7 @@
       "aliases": [],
       "releases": [],
       "source_url": "https://www.themoviedb.org/movie/1714040",
-      "fetched_at": "2026-12-19T13:34:36+01:00"
+      "fetched_at": "2026-12-29T16:17:16+01:00"
     },
     "270938": {
       "id": "tmdb:270938",
@@ -214193,10 +214396,10 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/77338",
-      "fetched_at": "2026-12-22T15:23:19+01:00",
-      "vote_count": 19266,
+      "fetched_at": "2026-12-29T16:16:54+01:00",
+      "vote_count": 19268,
       "vote_average": 8.274,
-      "statistics_checked_at": "2026-12-28T17:59:30+01:00"
+      "statistics_checked_at": "2026-12-29T16:16:55+01:00"
     },
     "789225": {
       "id": "tmdb:789225",
@@ -214219,7 +214422,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/789225",
-      "fetched_at": "2026-12-22T15:23:19+01:00"
+      "fetched_at": "2026-12-29T16:16:54+01:00"
     },
     "566236": {
       "id": "tmdb:566236",
@@ -214320,7 +214523,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/566236",
-      "fetched_at": "2026-12-22T15:23:20+01:00"
+      "fetched_at": "2026-12-29T16:16:54+01:00"
     },
     "332504": {
       "id": "tmdb:332504",
@@ -214346,7 +214549,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/332504",
-      "fetched_at": "2026-12-22T15:23:20+01:00"
+      "fetched_at": "2026-12-29T16:16:54+01:00"
     },
     "93550": {
       "id": "tmdb:93550",
@@ -214391,7 +214594,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/93550",
-      "fetched_at": "2026-12-22T15:23:20+01:00"
+      "fetched_at": "2026-12-29T16:16:55+01:00"
     },
     "117": {
       "id": "tmdb:117",
@@ -214756,7 +214959,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/117",
-      "fetched_at": "2026-12-22T15:23:20+01:00"
+      "fetched_at": "2026-12-29T16:16:55+01:00"
     },
     "137321": {
       "id": "tmdb:137321",
@@ -214928,7 +215131,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/137321",
-      "fetched_at": "2026-12-22T15:23:09+01:00"
+      "fetched_at": "2026-12-29T16:17:01+01:00"
     },
     "10241": {
       "id": "tmdb:10241",
@@ -215022,10 +215225,10 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/10241",
-      "fetched_at": "2026-12-22T15:23:09+01:00",
+      "fetched_at": "2026-12-29T16:17:01+01:00",
       "vote_count": 191,
       "vote_average": 7.0,
-      "statistics_checked_at": "2026-12-28T17:59:51+01:00"
+      "statistics_checked_at": "2026-12-29T16:17:02+01:00"
     },
     "471320": {
       "id": "tmdb:471320",
@@ -215040,7 +215243,7 @@
       "aliases": [],
       "releases": [],
       "source_url": "https://www.themoviedb.org/movie/471320",
-      "fetched_at": "2026-12-22T15:23:09+01:00"
+      "fetched_at": "2026-12-29T16:17:01+01:00"
     },
     "306800": {
       "id": "tmdb:306800",
@@ -215067,7 +215270,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/306800",
-      "fetched_at": "2026-12-22T15:23:09+01:00"
+      "fetched_at": "2026-12-29T16:17:01+01:00"
     },
     "410869": {
       "id": "tmdb:410869",
@@ -215098,7 +215301,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/410869",
-      "fetched_at": "2026-12-22T15:23:09+01:00"
+      "fetched_at": "2026-12-29T16:17:02+01:00"
     },
     "510199": {
       "id": "tmdb:510199",
@@ -215119,7 +215322,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/510199",
-      "fetched_at": "2026-12-22T15:23:09+01:00"
+      "fetched_at": "2026-12-29T16:17:02+01:00"
     },
     "9300": {
       "id": "tmdb:9300",
@@ -215453,7 +215656,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/1502642",
-      "fetched_at": "2026-12-22T15:23:25+01:00"
+      "fetched_at": "2026-12-29T16:17:17+01:00"
     },
     "119623": {
       "id": "tmdb:119623",
@@ -230390,7 +230593,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/25842",
-      "fetched_at": "2026-12-22T15:23:04+01:00"
+      "fetched_at": "2026-12-29T16:16:58+01:00"
     },
     "189291": {
       "id": "tmdb:189291",
@@ -230873,7 +231076,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/1605839",
-      "fetched_at": "2026-12-22T15:22:56+01:00"
+      "fetched_at": "2026-12-29T16:16:48+01:00"
     },
     "1031270": {
       "id": "tmdb:1031270",
@@ -230901,7 +231104,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/1031270",
-      "fetched_at": "2026-12-22T15:22:56+01:00"
+      "fetched_at": "2026-12-29T16:16:48+01:00"
     },
     "1719171": {
       "id": "tmdb:1719171",
@@ -230922,7 +231125,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/1719171",
-      "fetched_at": "2026-12-22T15:22:56+01:00"
+      "fetched_at": "2026-12-29T16:16:48+01:00"
     },
     "376718": {
       "id": "tmdb:376718",
@@ -230945,7 +231148,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/376718",
-      "fetched_at": "2026-12-22T15:22:57+01:00"
+      "fetched_at": "2026-12-29T16:16:48+01:00"
     },
     "1717439": {
       "id": "tmdb:1717439",
@@ -230968,7 +231171,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/1717439",
-      "fetched_at": "2026-12-22T15:22:57+01:00"
+      "fetched_at": "2026-12-29T16:16:48+01:00"
     },
     "959468": {
       "id": "tmdb:959468",
@@ -230985,7 +231188,7 @@
       "aliases": [],
       "releases": [],
       "source_url": "https://www.themoviedb.org/movie/959468",
-      "fetched_at": "2026-12-22T15:22:57+01:00"
+      "fetched_at": "2026-12-29T16:16:48+01:00"
     },
     "1263532": {
       "id": "tmdb:1263532",
@@ -243602,10 +243805,10 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/1084409",
-      "fetched_at": "2026-12-22T15:22:58+01:00",
-      "vote_count": 78,
-      "vote_average": 7.045,
-      "statistics_checked_at": "2026-12-28T17:59:07+01:00"
+      "fetched_at": "2026-12-29T16:16:50+01:00",
+      "vote_count": 80,
+      "vote_average": 7.019,
+      "statistics_checked_at": "2026-12-29T16:16:51+01:00"
     },
     "1789": {
       "id": "tmdb:1789",
@@ -243633,7 +243836,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/1789",
-      "fetched_at": "2026-12-22T15:22:59+01:00"
+      "fetched_at": "2026-12-29T16:16:50+01:00"
     },
     "378947": {
       "id": "tmdb:378947",
@@ -243661,7 +243864,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/378947",
-      "fetched_at": "2026-12-22T15:22:59+01:00"
+      "fetched_at": "2026-12-29T16:16:50+01:00"
     },
     "1714054": {
       "id": "tmdb:1714054",
@@ -245129,10 +245332,10 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/149871",
-      "fetched_at": "2026-12-22T15:23:21+01:00",
-      "vote_count": 2118,
-      "vote_average": 8.088,
-      "statistics_checked_at": "2026-12-28T18:00:14+01:00"
+      "fetched_at": "2026-12-29T16:17:09+01:00",
+      "vote_count": 2121,
+      "vote_average": 8.089,
+      "statistics_checked_at": "2026-12-29T16:17:10+01:00"
     },
     "693349": {
       "id": "tmdb:693349",
@@ -245347,7 +245550,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/10549",
-      "fetched_at": "2026-12-22T15:23:26+01:00"
+      "fetched_at": "2026-12-29T16:17:18+01:00"
     },
     "10264": {
       "id": "tmdb:10264",
@@ -245439,7 +245642,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/10264",
-      "fetched_at": "2026-12-22T15:23:26+01:00"
+      "fetched_at": "2026-12-29T16:17:19+01:00"
     },
     "843342": {
       "id": "tmdb:843342",
@@ -245502,10 +245705,10 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/843342",
-      "fetched_at": "2026-12-22T15:23:26+01:00",
+      "fetched_at": "2026-12-29T16:17:19+01:00",
       "vote_count": 18,
       "vote_average": 5.333,
-      "statistics_checked_at": "2026-12-28T18:00:26+01:00"
+      "statistics_checked_at": "2026-12-29T16:17:19+01:00"
     },
     "23383": {
       "id": "tmdb:23383",
@@ -245591,7 +245794,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/23383",
-      "fetched_at": "2026-12-22T15:23:27+01:00"
+      "fetched_at": "2026-12-29T16:17:19+01:00"
     },
     "10688": {
       "id": "tmdb:10688",
@@ -245647,7 +245850,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/10688",
-      "fetched_at": "2026-12-22T15:23:27+01:00"
+      "fetched_at": "2026-12-29T16:17:19+01:00"
     },
     "28238": {
       "id": "tmdb:28238",
@@ -245699,7 +245902,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/28238",
-      "fetched_at": "2026-12-22T15:23:27+01:00"
+      "fetched_at": "2026-12-29T16:17:19+01:00"
     },
     "539745": {
       "id": "tmdb:539745",
@@ -271972,10 +272175,20 @@
           "country": "GB",
           "type": 6,
           "date": "2024-12-23"
+        },
+        {
+          "country": "GB",
+          "type": 4,
+          "date": "2024-12-23"
+        },
+        {
+          "country": "US",
+          "type": 6,
+          "date": "2026-12-20"
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/1599569",
-      "fetched_at": "2026-12-22T15:22:55+01:00"
+      "fetched_at": "2026-12-29T16:16:47+01:00"
     },
     "719182": {
       "id": "tmdb:719182",
@@ -271996,7 +272209,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/719182",
-      "fetched_at": "2026-12-22T15:22:55+01:00"
+      "fetched_at": "2026-12-29T16:16:47+01:00"
     },
     "784507": {
       "id": "tmdb:784507",
@@ -272020,7 +272233,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/784507",
-      "fetched_at": "2026-12-22T15:22:56+01:00"
+      "fetched_at": "2026-12-29T16:16:47+01:00"
     },
     "719659": {
       "id": "tmdb:719659",
@@ -272041,7 +272254,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/719659",
-      "fetched_at": "2026-12-22T15:22:56+01:00"
+      "fetched_at": "2026-12-29T16:16:47+01:00"
     },
     "701702": {
       "id": "tmdb:701702",
@@ -272062,7 +272275,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/701702",
-      "fetched_at": "2026-12-22T15:22:56+01:00"
+      "fetched_at": "2026-12-29T16:16:47+01:00"
     },
     "1760605": {
       "id": "tmdb:1760605",
@@ -272098,7 +272311,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/1760605",
-      "fetched_at": "2026-12-22T15:22:56+01:00"
+      "fetched_at": "2026-12-29T16:16:47+01:00"
     },
     "1421967": {
       "id": "tmdb:1421967",
@@ -272139,7 +272352,7 @@
         {
           "country": "DE",
           "type": 3,
-          "date": "2027-05-06"
+          "date": "2027-04-29"
         },
         {
           "country": "DK",
@@ -272228,10 +272441,10 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/1421967",
-      "fetched_at": "2026-12-22T15:22:58+01:00",
-      "vote_count": 99,
-      "vote_average": 6.818,
-      "statistics_checked_at": "2026-12-28T17:59:04+01:00"
+      "fetched_at": "2026-12-29T16:16:50+01:00",
+      "vote_count": 101,
+      "vote_average": 6.777,
+      "statistics_checked_at": "2026-12-29T16:16:50+01:00"
     },
     "1300926": {
       "id": "tmdb:1300926",
@@ -272286,6 +272499,11 @@
           "date": "2027-01-01"
         },
         {
+          "country": "CH",
+          "type": 3,
+          "date": "2026-12-25"
+        },
+        {
           "country": "CL",
           "type": 3,
           "date": "2027-01-07"
@@ -272294,6 +272512,11 @@
           "country": "CN",
           "type": 3,
           "date": "2026-12-31"
+        },
+        {
+          "country": "CN",
+          "type": 2,
+          "date": "2026-12-26"
         },
         {
           "country": "CO",
@@ -272401,9 +272624,19 @@
           "date": "2026-12-31"
         },
         {
+          "country": "NG",
+          "type": 3,
+          "date": "2026-12-23"
+        },
+        {
           "country": "NL",
           "type": 3,
           "date": "2026-12-24"
+        },
+        {
+          "country": "NP",
+          "type": 3,
+          "date": "2027-01-07"
         },
         {
           "country": "OM",
@@ -272502,10 +272735,10 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/1300926",
-      "fetched_at": "2026-12-22T15:22:59+01:00",
-      "vote_count": 11,
-      "vote_average": 6.9,
-      "statistics_checked_at": "2026-12-28T17:59:43+01:00"
+      "fetched_at": "2026-12-29T16:16:51+01:00",
+      "vote_count": 14,
+      "vote_average": 7.0,
+      "statistics_checked_at": "2026-12-29T16:16:51+01:00"
     },
     "24922": {
       "id": "tmdb:24922",
@@ -272567,7 +272800,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/24922",
-      "fetched_at": "2026-12-22T15:23:00+01:00"
+      "fetched_at": "2026-12-29T16:16:52+01:00"
     },
     "422593": {
       "id": "tmdb:422593",
@@ -272590,10 +272823,10 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/422593",
-      "fetched_at": "2026-12-22T15:23:04+01:00",
+      "fetched_at": "2026-12-29T16:16:57+01:00",
       "vote_count": 4,
       "vote_average": 2.8,
-      "statistics_checked_at": "2026-12-28T18:00:28+01:00"
+      "statistics_checked_at": "2026-12-29T16:17:20+01:00"
     },
     "1002378": {
       "id": "tmdb:1002378",
@@ -272616,7 +272849,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/1002378",
-      "fetched_at": "2026-12-22T15:23:04+01:00"
+      "fetched_at": "2026-12-29T16:16:57+01:00"
     },
     "1412011": {
       "id": "tmdb:1412011",
@@ -272639,7 +272872,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/1412011",
-      "fetched_at": "2026-12-22T15:23:04+01:00"
+      "fetched_at": "2026-12-29T16:16:58+01:00"
     },
     "675935": {
       "id": "tmdb:675935",
@@ -272667,7 +272900,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/675935",
-      "fetched_at": "2026-12-22T15:23:04+01:00"
+      "fetched_at": "2026-12-29T16:16:58+01:00"
     },
     "1086011": {
       "id": "tmdb:1086011",
@@ -272800,10 +273033,10 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/1086011",
-      "fetched_at": "2026-12-22T15:23:06+01:00",
+      "fetched_at": "2026-12-29T16:16:58+01:00",
       "vote_count": 42,
       "vote_average": 7.0,
-      "statistics_checked_at": "2026-12-28T17:59:48+01:00"
+      "statistics_checked_at": "2026-12-29T16:16:58+01:00"
     },
     "9263": {
       "id": "tmdb:9263",
@@ -272855,7 +273088,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/9263",
-      "fetched_at": "2026-12-22T15:23:06+01:00"
+      "fetched_at": "2026-12-29T16:16:58+01:00"
     },
     "4883": {
       "id": "tmdb:4883",
@@ -272906,7 +273139,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/4883",
-      "fetched_at": "2026-12-22T15:23:07+01:00"
+      "fetched_at": "2026-12-29T16:16:59+01:00"
     },
     "4886": {
       "id": "tmdb:4886",
@@ -272982,7 +273215,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/4886",
-      "fetched_at": "2026-12-22T15:23:07+01:00"
+      "fetched_at": "2026-12-29T16:16:59+01:00"
     },
     "776075": {
       "id": "tmdb:776075",
@@ -273005,7 +273238,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/776075",
-      "fetched_at": "2026-12-22T15:23:07+01:00"
+      "fetched_at": "2026-12-29T16:16:59+01:00"
     },
     "1196442": {
       "id": "tmdb:1196442",
@@ -273076,7 +273309,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/1196442",
-      "fetched_at": "2026-12-22T15:23:07+01:00"
+      "fetched_at": "2026-12-29T16:16:59+01:00"
     },
     "29731": {
       "id": "tmdb:29731",
@@ -273099,7 +273332,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/29731",
-      "fetched_at": "2026-12-22T15:23:07+01:00"
+      "fetched_at": "2026-12-29T16:16:59+01:00"
     },
     "110852": {
       "id": "tmdb:110852",
@@ -273132,10 +273365,10 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/110852",
-      "fetched_at": "2026-12-22T15:23:07+01:00",
+      "fetched_at": "2026-12-29T16:17:00+01:00",
       "vote_count": 17,
       "vote_average": 6.6,
-      "statistics_checked_at": "2026-12-28T17:59:49+01:00"
+      "statistics_checked_at": "2026-12-29T16:17:00+01:00"
     },
     "108132": {
       "id": "tmdb:108132",
@@ -273163,7 +273396,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/108132",
-      "fetched_at": "2026-12-22T15:23:08+01:00"
+      "fetched_at": "2026-12-29T16:17:00+01:00"
     },
     "1465603": {
       "id": "tmdb:1465603",
@@ -273186,7 +273419,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/1465603",
-      "fetched_at": "2026-12-22T15:23:08+01:00"
+      "fetched_at": "2026-12-29T16:17:00+01:00"
     },
     "544344": {
       "id": "tmdb:544344",
@@ -273209,7 +273442,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/544344",
-      "fetched_at": "2026-12-22T15:23:08+01:00"
+      "fetched_at": "2026-12-29T16:17:00+01:00"
     },
     "16938": {
       "id": "tmdb:16938",
@@ -273362,7 +273595,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/16938",
-      "fetched_at": "2026-12-22T15:23:08+01:00"
+      "fetched_at": "2026-12-29T16:17:00+01:00"
     },
     "28055": {
       "id": "tmdb:28055",
@@ -273491,7 +273724,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/28055",
-      "fetched_at": "2026-12-22T15:23:08+01:00"
+      "fetched_at": "2026-12-29T16:17:00+01:00"
     },
     "24106": {
       "id": "tmdb:24106",
@@ -273539,7 +273772,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/24106",
-      "fetched_at": "2026-12-22T15:23:09+01:00"
+      "fetched_at": "2026-12-29T16:17:01+01:00"
     },
     "928730": {
       "id": "tmdb:928730",
@@ -273669,10 +273902,10 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/928730",
-      "fetched_at": "2026-12-22T15:23:10+01:00",
+      "fetched_at": "2026-12-29T16:17:02+01:00",
       "vote_count": 66,
       "vote_average": 6.8,
-      "statistics_checked_at": "2026-12-28T17:59:53+01:00"
+      "statistics_checked_at": "2026-12-29T16:17:02+01:00"
     },
     "849961": {
       "id": "tmdb:849961",
@@ -273700,7 +273933,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/849961",
-      "fetched_at": "2026-12-22T15:23:10+01:00"
+      "fetched_at": "2026-12-29T16:17:02+01:00"
     },
     "9820": {
       "id": "tmdb:9820",
@@ -273816,7 +274049,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/9820",
-      "fetched_at": "2026-12-22T15:23:11+01:00"
+      "fetched_at": "2026-12-29T16:17:03+01:00"
     },
     "117129": {
       "id": "tmdb:117129",
@@ -273860,10 +274093,10 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/117129",
-      "fetched_at": "2026-12-22T15:23:11+01:00",
+      "fetched_at": "2026-12-29T16:17:03+01:00",
       "vote_count": 31,
       "vote_average": 6.8,
-      "statistics_checked_at": "2026-12-28T17:59:53+01:00"
+      "statistics_checked_at": "2026-12-29T16:17:03+01:00"
     },
     "892411": {
       "id": "tmdb:892411",
@@ -273890,7 +274123,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/892411",
-      "fetched_at": "2026-12-22T15:23:11+01:00"
+      "fetched_at": "2026-12-29T16:17:03+01:00"
     },
     "501657": {
       "id": "tmdb:501657",
@@ -273917,10 +274150,10 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/501657",
-      "fetched_at": "2026-12-22T15:23:11+01:00",
+      "fetched_at": "2026-12-29T16:17:03+01:00",
       "vote_count": 3,
       "vote_average": 7.3,
-      "statistics_checked_at": "2026-12-28T17:59:54+01:00"
+      "statistics_checked_at": "2026-12-29T16:17:03+01:00"
     },
     "261560": {
       "id": "tmdb:261560",
@@ -273949,10 +274182,10 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/261560",
-      "fetched_at": "2026-12-22T15:23:12+01:00",
+      "fetched_at": "2026-12-29T16:17:04+01:00",
       "vote_count": 47,
       "vote_average": 7.9,
-      "statistics_checked_at": "2026-12-28T17:59:54+01:00"
+      "statistics_checked_at": "2026-12-29T16:17:05+01:00"
     },
     "15370": {
       "id": "tmdb:15370",
@@ -274116,7 +274349,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/15370",
-      "fetched_at": "2026-12-22T15:23:12+01:00"
+      "fetched_at": "2026-12-29T16:17:04+01:00"
     },
     "1084423": {
       "id": "tmdb:1084423",
@@ -274139,7 +274372,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/1084423",
-      "fetched_at": "2026-12-22T15:23:12+01:00"
+      "fetched_at": "2026-12-29T16:17:04+01:00"
     },
     "283727": {
       "id": "tmdb:283727",
@@ -274171,7 +274404,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/283727",
-      "fetched_at": "2026-12-22T15:23:12+01:00"
+      "fetched_at": "2026-12-29T16:17:04+01:00"
     },
     "1796339": {
       "id": "tmdb:1796339",
@@ -274194,7 +274427,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/1796339",
-      "fetched_at": "2026-12-22T15:23:12+01:00"
+      "fetched_at": "2026-12-29T16:17:04+01:00"
     },
     "330151": {
       "id": "tmdb:330151",
@@ -274217,7 +274450,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/330151",
-      "fetched_at": "2026-12-22T15:23:13+01:00"
+      "fetched_at": "2026-12-29T16:17:04+01:00"
     },
     "487680": {
       "id": "tmdb:487680",
@@ -274383,7 +274616,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/487680",
-      "fetched_at": "2026-12-22T15:23:13+01:00"
+      "fetched_at": "2026-12-29T16:17:05+01:00"
     },
     "956262": {
       "id": "tmdb:956262",
@@ -274465,7 +274698,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/956262",
-      "fetched_at": "2026-12-22T15:23:13+01:00"
+      "fetched_at": "2026-12-29T16:17:05+01:00"
     },
     "137683": {
       "id": "tmdb:137683",
@@ -274488,7 +274721,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/137683",
-      "fetched_at": "2026-12-22T15:23:13+01:00"
+      "fetched_at": "2026-12-29T16:17:05+01:00"
     },
     "31175": {
       "id": "tmdb:31175",
@@ -274589,7 +274822,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/31175",
-      "fetched_at": "2026-12-22T15:23:13+01:00"
+      "fetched_at": "2026-12-29T16:17:05+01:00"
     },
     "996711": {
       "id": "tmdb:996711",
@@ -274612,7 +274845,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/996711",
-      "fetched_at": "2026-12-22T15:23:14+01:00"
+      "fetched_at": "2026-12-29T16:17:05+01:00"
     },
     "491474": {
       "id": "tmdb:491474",
@@ -274683,7 +274916,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/491474",
-      "fetched_at": "2026-12-22T15:23:14+01:00"
+      "fetched_at": "2026-12-29T16:17:06+01:00"
     },
     "255343": {
       "id": "tmdb:255343",
@@ -274817,7 +275050,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/255343",
-      "fetched_at": "2026-12-22T15:23:15+01:00"
+      "fetched_at": "2026-12-29T16:17:06+01:00"
     },
     "83660": {
       "id": "tmdb:83660",
@@ -274901,7 +275134,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/83660",
-      "fetched_at": "2026-12-22T15:23:15+01:00"
+      "fetched_at": "2026-12-29T16:17:06+01:00"
     },
     "17208": {
       "id": "tmdb:17208",
@@ -274942,7 +275175,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/17208",
-      "fetched_at": "2026-12-22T15:23:15+01:00"
+      "fetched_at": "2026-12-29T16:17:06+01:00"
     },
     "1592021": {
       "id": "tmdb:1592021",
@@ -274965,7 +275198,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/1592021",
-      "fetched_at": "2026-12-22T15:23:15+01:00"
+      "fetched_at": "2026-12-29T16:17:06+01:00"
     },
     "44734": {
       "id": "tmdb:44734",
@@ -275017,7 +275250,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/44734",
-      "fetched_at": "2026-12-22T15:23:15+01:00"
+      "fetched_at": "2026-12-29T16:17:06+01:00"
     },
     "17204": {
       "id": "tmdb:17204",
@@ -275025,10 +275258,10 @@
       "title": "Paradise Lost: Asesinato en Robin Hood Hills",
       "original_title": "Paradise Lost: The Child Murders at Robin Hood Hills",
       "year": 1996,
-      "director": "Bruce Sinofsky, Joe Berlinger",
+      "director": "Joe Berlinger, Bruce Sinofsky",
       "directors": [
-        "Bruce Sinofsky",
-        "Joe Berlinger"
+        "Joe Berlinger",
+        "Bruce Sinofsky"
       ],
       "runtime": 150,
       "poster_path": "/h65fwEQTv9zRNyEuExE1wAk5CQ2.jpg",
@@ -275045,7 +275278,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/17204",
-      "fetched_at": "2026-12-22T15:23:15+01:00"
+      "fetched_at": "2026-12-29T16:17:07+01:00"
     },
     "433777": {
       "id": "tmdb:433777",
@@ -275074,7 +275307,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/433777",
-      "fetched_at": "2026-12-22T15:23:16+01:00",
+      "fetched_at": "2026-12-29T16:17:07+01:00",
       "translations_checked": true
     },
     "328083": {
@@ -275108,11 +275341,11 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/328083",
-      "fetched_at": "2026-12-22T15:23:16+01:00",
+      "fetched_at": "2026-12-29T16:17:07+01:00",
       "translations_checked": true,
       "vote_count": 21,
       "vote_average": 6.4,
-      "statistics_checked_at": "2026-12-28T17:59:58+01:00"
+      "statistics_checked_at": "2026-12-29T16:17:07+01:00"
     },
     "5876": {
       "id": "tmdb:5876",
@@ -275511,7 +275744,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/5876",
-      "fetched_at": "2026-12-22T15:23:17+01:00"
+      "fetched_at": "2026-12-29T16:17:08+01:00"
     },
     "15011": {
       "id": "tmdb:15011",
@@ -275543,7 +275776,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/15011",
-      "fetched_at": "2026-12-22T15:23:17+01:00"
+      "fetched_at": "2026-12-29T16:17:08+01:00"
     },
     "10130": {
       "id": "tmdb:10130",
@@ -275702,7 +275935,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/10130",
-      "fetched_at": "2026-12-22T15:23:17+01:00"
+      "fetched_at": "2026-12-29T16:17:08+01:00"
     },
     "13975": {
       "id": "tmdb:13975",
@@ -275852,7 +276085,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/13975",
-      "fetched_at": "2026-12-22T15:23:17+01:00"
+      "fetched_at": "2026-12-29T16:17:08+01:00"
     },
     "1661931": {
       "id": "tmdb:1661931",
@@ -275869,7 +276102,7 @@
       "aliases": [],
       "releases": [],
       "source_url": "https://www.themoviedb.org/movie/1661931",
-      "fetched_at": "2026-12-22T15:23:17+01:00"
+      "fetched_at": "2026-12-29T16:17:08+01:00"
     },
     "924021": {
       "id": "tmdb:924021",
@@ -275894,10 +276127,10 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/924021",
-      "fetched_at": "2026-12-22T15:23:17+01:00",
+      "fetched_at": "2026-12-29T16:17:09+01:00",
       "vote_count": 6,
       "vote_average": 6.5,
-      "statistics_checked_at": "2026-12-28T17:59:58+01:00"
+      "statistics_checked_at": "2026-12-29T16:17:09+01:00"
     },
     "1462735": {
       "id": "tmdb:1462735",
@@ -276075,6 +276308,11 @@
           "date": "2025-10-05"
         },
         {
+          "country": "TH",
+          "type": 4,
+          "date": "2026-12-01"
+        },
+        {
           "country": "TW",
           "type": 3,
           "date": "2025-12-12"
@@ -276101,7 +276339,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/1462735",
-      "fetched_at": "2026-12-22T15:23:19+01:00"
+      "fetched_at": "2026-12-29T16:17:09+01:00"
     },
     "242828": {
       "id": "tmdb:242828",
@@ -276280,10 +276518,10 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/242828",
-      "fetched_at": "2026-12-22T15:23:20+01:00",
-      "vote_count": 2079,
-      "vote_average": 7.9,
-      "statistics_checked_at": "2026-12-28T18:00:12+01:00"
+      "fetched_at": "2026-12-29T16:17:09+01:00",
+      "vote_count": 2080,
+      "vote_average": 7.899,
+      "statistics_checked_at": "2026-12-29T16:17:09+01:00"
     },
     "395834": {
       "id": "tmdb:395834",
@@ -276527,7 +276765,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/395834",
-      "fetched_at": "2026-12-22T15:23:22+01:00"
+      "fetched_at": "2026-12-29T16:16:52+01:00"
     },
     "322": {
       "id": "tmdb:322",
@@ -276886,6 +277124,11 @@
           "date": "2010-07-06"
         },
         {
+          "country": "TH",
+          "type": 2,
+          "date": "2027-02-04"
+        },
+        {
           "country": "TR",
           "type": 3,
           "date": "2003-10-24"
@@ -276927,7 +277170,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/322",
-      "fetched_at": "2026-12-22T15:23:22+01:00"
+      "fetched_at": "2026-12-29T16:16:53+01:00"
     },
     "1520592": {
       "id": "tmdb:1520592",
@@ -276942,8 +277185,12 @@
       "runtime": 93,
       "poster_path": "/xe9V5utoUjyb92g5eBWbro1MSKd.jpg",
       "aliases": [
+        "A folýo",
         "Bóng Người Bên Sông",
-        "Río: Nadie Escuchará Tus Gritos"
+        "La Rivière",
+        "River: Morte Sem Rosto",
+        "Río: Nadie Escuchará Tus Gritos",
+        "รีเวอร์"
       ],
       "releases": [
         {
@@ -276955,6 +277202,11 @@
           "country": "AU",
           "type": 3,
           "date": "2027-01-14"
+        },
+        {
+          "country": "BG",
+          "type": 3,
+          "date": "2027-01-22"
         },
         {
           "country": "BR",
@@ -277037,6 +277289,11 @@
           "date": "2027-01-22"
         },
         {
+          "country": "IT",
+          "type": 3,
+          "date": "2027-01-15"
+        },
+        {
           "country": "LT",
           "type": 3,
           "date": "2027-01-15"
@@ -277052,6 +277309,11 @@
           "date": "2027-01-21"
         },
         {
+          "country": "NL",
+          "type": 3,
+          "date": "2027-01-21"
+        },
+        {
           "country": "PH",
           "type": 3,
           "date": "2027-01-20"
@@ -277060,6 +277322,11 @@
           "country": "RS",
           "type": 3,
           "date": "2027-01-21"
+        },
+        {
+          "country": "RU",
+          "type": 3,
+          "date": "2027-02-25"
         },
         {
           "country": "SG",
@@ -277113,10 +277380,10 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/1520592",
-      "fetched_at": "2026-12-22T15:23:23+01:00",
+      "fetched_at": "2026-12-29T16:16:52+01:00",
       "vote_count": 0,
       "vote_average": 0.0,
-      "statistics_checked_at": "2026-12-28T17:59:21+01:00"
+      "statistics_checked_at": "2026-12-29T16:16:53+01:00"
     },
     "3089": {
       "id": "tmdb:3089",
@@ -277254,7 +277521,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/3089",
-      "fetched_at": "2026-12-22T15:23:23+01:00"
+      "fetched_at": "2026-12-29T16:16:53+01:00"
     },
     "167810": {
       "id": "tmdb:167810",
@@ -277360,7 +277627,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/167810",
-      "fetched_at": "2026-12-22T15:23:23+01:00"
+      "fetched_at": "2026-12-29T16:16:53+01:00"
     },
     "11599": {
       "id": "tmdb:11599",
@@ -277638,7 +277905,7 @@
         }
       ],
       "source_url": "https://www.themoviedb.org/movie/11599",
-      "fetched_at": "2026-12-22T15:23:23+01:00"
+      "fetched_at": "2026-12-29T16:16:53+01:00"
     },
     "1688828": {
       "id": "tmdb:1688828",
@@ -292949,6 +293216,2929 @@
       ],
       "source_url": "https://www.themoviedb.org/movie/823464",
       "fetched_at": "2026-12-28T18:00:29+01:00"
+    },
+    "1548560": {
+      "id": "tmdb:1548560",
+      "tmdb_id": 1548560,
+      "title": "Perfectos conocidos",
+      "original_title": "Perfectos conocidos",
+      "year": 2027,
+      "director": "Javier Fesser",
+      "directors": [
+        "Javier Fesser"
+      ],
+      "runtime": 112,
+      "poster_path": "/hSjidwka95sEJrNGU3MzaSAOMAc.jpg",
+      "aliases": [],
+      "releases": [
+        {
+          "country": "ES",
+          "type": 3,
+          "date": "2027-01-01"
+        }
+      ],
+      "source_url": "https://www.themoviedb.org/movie/1548560",
+      "fetched_at": "2026-12-29T16:16:49+01:00",
+      "vote_count": 0,
+      "vote_average": 0.0,
+      "statistics_checked_at": "2026-12-29T16:16:49+01:00"
+    },
+    "1783068": {
+      "id": "tmdb:1783068",
+      "tmdb_id": 1783068,
+      "title": "Vaya tropa",
+      "original_title": "Vaya tropa",
+      "year": 2027,
+      "director": "Curro Velázquez",
+      "directors": [
+        "Curro Velázquez"
+      ],
+      "runtime": 0,
+      "poster_path": "/8BY3QKeM9sgx7CzHosDQSw6164v.jpg",
+      "aliases": [],
+      "releases": [
+        {
+          "country": "ES",
+          "type": 3,
+          "date": "2027-01-01"
+        }
+      ],
+      "source_url": "https://www.themoviedb.org/movie/1783068",
+      "fetched_at": "2026-12-29T16:16:52+01:00",
+      "vote_count": 0,
+      "vote_average": 0.0,
+      "statistics_checked_at": "2026-12-29T16:16:52+01:00"
+    },
+    "1342463": {
+      "id": "tmdb:1342463",
+      "tmdb_id": 1342463,
+      "title": "Apuntes para una ficción consentida",
+      "original_title": "Apuntes para una ficción consentida",
+      "year": 2026,
+      "director": "Ana Serret Ituarte",
+      "directors": [
+        "Ana Serret Ituarte"
+      ],
+      "runtime": 75,
+      "poster_path": "/pJmDdZdbg2XPthHQY5LRBTD9O8U.jpg",
+      "aliases": [],
+      "releases": [
+        {
+          "country": "ES",
+          "type": 1,
+          "date": "2026-03-20"
+        },
+        {
+          "country": "ES",
+          "type": 3,
+          "date": "2026-07-17"
+        },
+        {
+          "country": "ES",
+          "type": 1,
+          "date": "2025-10-28"
+        }
+      ],
+      "source_url": "https://www.themoviedb.org/movie/1342463",
+      "fetched_at": "2026-12-29T16:16:54+01:00",
+      "vote_count": 1,
+      "vote_average": 4.0,
+      "statistics_checked_at": "2026-12-29T16:16:54+01:00"
+    },
+    "426063": {
+      "id": "tmdb:426063",
+      "tmdb_id": 426063,
+      "title": "Nosferatu",
+      "original_title": "Nosferatu",
+      "year": 2024,
+      "director": "Robert Eggers",
+      "directors": [
+        "Robert Eggers"
+      ],
+      "runtime": 133,
+      "poster_path": "/jivUhECegXI3OYtPVflWoIDtENt.jpg",
+      "aliases": [
+        "Nosferatu (Extended Cut)",
+        "Nosferatu der Untote",
+        "Nosferatu: Extended Cut",
+        "Νοσφεράτου",
+        "Նոսֆեռատու",
+        "נוספרטו",
+        "吸血鬼：諾斯費拉圖"
+      ],
+      "releases": [
+        {
+          "country": "AE",
+          "type": 3,
+          "date": "2025-01-02"
+        },
+        {
+          "country": "AR",
+          "type": 3,
+          "date": "2025-01-02"
+        },
+        {
+          "country": "AS",
+          "type": 4,
+          "date": "2025-01-20"
+        },
+        {
+          "country": "AS",
+          "type": 4,
+          "date": "2025-02-21"
+        },
+        {
+          "country": "AT",
+          "type": 3,
+          "date": "2024-12-26"
+        },
+        {
+          "country": "AU",
+          "type": 3,
+          "date": "2025-01-01"
+        },
+        {
+          "country": "AU",
+          "type": 5,
+          "date": "2025-03-26"
+        },
+        {
+          "country": "AU",
+          "type": 4,
+          "date": "2025-02-03"
+        },
+        {
+          "country": "BE",
+          "type": 3,
+          "date": "2025-01-01"
+        },
+        {
+          "country": "BG",
+          "type": 3,
+          "date": "2025-01-03"
+        },
+        {
+          "country": "BR",
+          "type": 3,
+          "date": "2025-01-02"
+        },
+        {
+          "country": "CA",
+          "type": 3,
+          "date": "2024-12-25"
+        },
+        {
+          "country": "CO",
+          "type": 3,
+          "date": "2025-01-02"
+        },
+        {
+          "country": "CZ",
+          "type": 3,
+          "date": "2025-01-02"
+        },
+        {
+          "country": "DE",
+          "type": 3,
+          "date": "2025-01-02"
+        },
+        {
+          "country": "DE",
+          "type": 1,
+          "date": "2024-12-02"
+        },
+        {
+          "country": "DK",
+          "type": 3,
+          "date": "2025-01-02"
+        },
+        {
+          "country": "DO",
+          "type": 3,
+          "date": "2025-01-02"
+        },
+        {
+          "country": "EE",
+          "type": 3,
+          "date": "2025-01-03"
+        },
+        {
+          "country": "ES",
+          "type": 3,
+          "date": "2024-12-25"
+        },
+        {
+          "country": "ES",
+          "type": 1,
+          "date": "2024-12-19"
+        },
+        {
+          "country": "FI",
+          "type": 3,
+          "date": "2025-01-03"
+        },
+        {
+          "country": "FR",
+          "type": 3,
+          "date": "2024-12-25"
+        },
+        {
+          "country": "FR",
+          "type": 6,
+          "date": "2025-07-19"
+        },
+        {
+          "country": "FR",
+          "type": 6,
+          "date": "2026-10-26"
+        },
+        {
+          "country": "FR",
+          "type": 4,
+          "date": "2026-10-26"
+        },
+        {
+          "country": "GB",
+          "type": 3,
+          "date": "2025-01-01"
+        },
+        {
+          "country": "GB",
+          "type": 4,
+          "date": "2025-02-03"
+        },
+        {
+          "country": "GB",
+          "type": 5,
+          "date": "2025-04-07"
+        },
+        {
+          "country": "GR",
+          "type": 3,
+          "date": "2025-01-02"
+        },
+        {
+          "country": "GU",
+          "type": 4,
+          "date": "2025-01-21"
+        },
+        {
+          "country": "GU",
+          "type": 4,
+          "date": "2025-02-21"
+        },
+        {
+          "country": "HK",
+          "type": 3,
+          "date": "2025-02-27"
+        },
+        {
+          "country": "HR",
+          "type": 2,
+          "date": "2024-12-27"
+        },
+        {
+          "country": "HR",
+          "type": 3,
+          "date": "2025-01-02"
+        },
+        {
+          "country": "HU",
+          "type": 3,
+          "date": "2025-01-02"
+        },
+        {
+          "country": "ID",
+          "type": 3,
+          "date": "2025-02-05"
+        },
+        {
+          "country": "ID",
+          "type": 4,
+          "date": "2025-06-28"
+        },
+        {
+          "country": "IE",
+          "type": 3,
+          "date": "2025-01-01"
+        },
+        {
+          "country": "IL",
+          "type": 3,
+          "date": "2024-12-31"
+        },
+        {
+          "country": "IN",
+          "type": 3,
+          "date": "2025-01-10"
+        },
+        {
+          "country": "IN",
+          "type": 4,
+          "date": "2025-05-10"
+        },
+        {
+          "country": "IN",
+          "type": 4,
+          "date": "2026-05-10"
+        },
+        {
+          "country": "IS",
+          "type": 3,
+          "date": "2025-01-01"
+        },
+        {
+          "country": "IT",
+          "type": 3,
+          "date": "2025-01-01"
+        },
+        {
+          "country": "IT",
+          "type": 2,
+          "date": "2024-12-31"
+        },
+        {
+          "country": "JP",
+          "type": 3,
+          "date": "2025-05-16"
+        },
+        {
+          "country": "KR",
+          "type": 3,
+          "date": "2025-01-15"
+        },
+        {
+          "country": "ME",
+          "type": 3,
+          "date": "2025-01-02"
+        },
+        {
+          "country": "MO",
+          "type": 3,
+          "date": "2025-02-27"
+        },
+        {
+          "country": "MP",
+          "type": 4,
+          "date": "2025-01-21"
+        },
+        {
+          "country": "MP",
+          "type": 4,
+          "date": "2025-02-21"
+        },
+        {
+          "country": "MX",
+          "type": 3,
+          "date": "2025-01-01"
+        },
+        {
+          "country": "MY",
+          "type": 3,
+          "date": "2025-02-27"
+        },
+        {
+          "country": "NL",
+          "type": 3,
+          "date": "2025-01-02"
+        },
+        {
+          "country": "NO",
+          "type": 3,
+          "date": "2025-01-03"
+        },
+        {
+          "country": "NZ",
+          "type": 3,
+          "date": "2025-01-01"
+        },
+        {
+          "country": "PA",
+          "type": 3,
+          "date": "2025-01-02"
+        },
+        {
+          "country": "PH",
+          "type": 3,
+          "date": "2025-02-26"
+        },
+        {
+          "country": "PH",
+          "type": 4,
+          "date": "2025-06-28"
+        },
+        {
+          "country": "PL",
+          "type": 3,
+          "date": "2025-02-21"
+        },
+        {
+          "country": "PR",
+          "type": 3,
+          "date": "2024-12-25"
+        },
+        {
+          "country": "PR",
+          "type": 4,
+          "date": "2025-01-21"
+        },
+        {
+          "country": "PR",
+          "type": 5,
+          "date": "2025-02-18"
+        },
+        {
+          "country": "PR",
+          "type": 4,
+          "date": "2025-02-21"
+        },
+        {
+          "country": "PT",
+          "type": 3,
+          "date": "2025-01-02"
+        },
+        {
+          "country": "RO",
+          "type": 3,
+          "date": "2025-01-03"
+        },
+        {
+          "country": "SA",
+          "type": 3,
+          "date": "2025-01-02"
+        },
+        {
+          "country": "SE",
+          "type": 3,
+          "date": "2025-01-03"
+        },
+        {
+          "country": "SG",
+          "type": 3,
+          "date": "2025-02-27"
+        },
+        {
+          "country": "SK",
+          "type": 3,
+          "date": "2025-01-02"
+        },
+        {
+          "country": "TH",
+          "type": 3,
+          "date": "2025-02-20"
+        },
+        {
+          "country": "TR",
+          "type": 3,
+          "date": "2025-01-03"
+        },
+        {
+          "country": "TW",
+          "type": 3,
+          "date": "2025-02-21"
+        },
+        {
+          "country": "UA",
+          "type": 3,
+          "date": "2025-01-02"
+        },
+        {
+          "country": "US",
+          "type": 3,
+          "date": "2024-12-25"
+        },
+        {
+          "country": "US",
+          "type": 4,
+          "date": "2025-01-21"
+        },
+        {
+          "country": "US",
+          "type": 5,
+          "date": "2025-02-18"
+        },
+        {
+          "country": "US",
+          "type": 4,
+          "date": "2025-02-21"
+        },
+        {
+          "country": "US",
+          "type": 1,
+          "date": "2024-11-07"
+        },
+        {
+          "country": "US",
+          "type": 4,
+          "date": "2026-08-21"
+        },
+        {
+          "country": "US",
+          "type": 4,
+          "date": "2025-06-27"
+        },
+        {
+          "country": "VI",
+          "type": 4,
+          "date": "2025-01-21"
+        },
+        {
+          "country": "VI",
+          "type": 5,
+          "date": "2025-02-18"
+        },
+        {
+          "country": "VI",
+          "type": 4,
+          "date": "2025-02-21"
+        },
+        {
+          "country": "VN",
+          "type": 3,
+          "date": "2025-02-28"
+        },
+        {
+          "country": "ZA",
+          "type": 3,
+          "date": "2025-01-17"
+        }
+      ],
+      "source_url": "https://www.themoviedb.org/movie/426063",
+      "fetched_at": "2026-12-29T16:16:55+01:00"
+    },
+    "653": {
+      "id": "tmdb:653",
+      "tmdb_id": 653,
+      "title": "Nosferatu",
+      "original_title": "Nosferatu, eine Symphonie des Grauens",
+      "year": 1922,
+      "director": "F. W. Murnau",
+      "directors": [
+        "F. W. Murnau"
+      ],
+      "runtime": 91,
+      "poster_path": "/qh9LPme9thkJCY2DwcxBXNcVOJs.jpg",
+      "aliases": [
+        "Das kostbare Blut",
+        "Die zwölfte Stunde - Eine Nacht des Grauens",
+        "Dracula",
+        "F. W. Murnau's Nosferatu",
+        "Léleklátó",
+        "Nosferatu",
+        "Nosferatu - Drakula",
+        "Nosferatu - kauhun sinfonia",
+        "Nosferatu el vampiro",
+        "Nosferatu the Vampire",
+        "Nosferatu – Eine Symphonie des Grauens",
+        "Nosferatu – symfonia grozy",
+        "Nosferatu, Bir Dehşet Senfonisi",
+        "Nosferatu, El Vampiro",
+        "Nosferatu, Samphony e Vahshat",
+        "Nosferatu, o Vampiro",
+        "Nosferatu, una simfonia del terror",
+        "Nosferatu, una sinfonía de terror",
+        "Nosferatu, šausmu simfonija",
+        "Nosferatu: A Symphony of Horror",
+        "Nosferatu: A Symphony of Horrors",
+        "Nosferatu: A Symphony of Terror",
+        "Nosferatu: Kino Ultimate Edition",
+        "Nosferatu: Mia Symfonia Tromou",
+        "Nosferatu: Uma Sinfonia de Terror",
+        "Schatten der Nacht",
+        "Terror of Dracula",
+        "Upír Nosferatu",
+        "Νοσφεράτου",
+        "Νοσφεράτου: Μια Συμφωνία Τρόμου",
+        "Носферату - симфония на ужаса",
+        "Носферату, Симфонія жаху",
+        "Носферату, симфония ужаса",
+        "Носферату: Симфонија ужаса",
+        "吸血鬼",
+        "노스페라투"
+      ],
+      "releases": [
+        {
+          "country": "AE",
+          "type": 5,
+          "date": "2013-11-26"
+        },
+        {
+          "country": "AU",
+          "type": 1,
+          "date": "2023-08-11"
+        },
+        {
+          "country": "BR",
+          "type": 3,
+          "date": "1922-03-15"
+        },
+        {
+          "country": "BR",
+          "type": 5,
+          "date": "2020-01-31"
+        },
+        {
+          "country": "CA",
+          "type": 5,
+          "date": "2013-11-19"
+        },
+        {
+          "country": "CN",
+          "type": 4,
+          "date": "2019-06-21"
+        },
+        {
+          "country": "CZ",
+          "type": 3,
+          "date": "2009-01-15"
+        },
+        {
+          "country": "DE",
+          "type": 3,
+          "date": "1922-03-04"
+        },
+        {
+          "country": "DE",
+          "type": 6,
+          "date": "1969-06-23"
+        },
+        {
+          "country": "DE",
+          "type": 5,
+          "date": "2014-06-27"
+        },
+        {
+          "country": "DE",
+          "type": 1,
+          "date": "1922-03-04"
+        },
+        {
+          "country": "DK",
+          "type": 3,
+          "date": "1922-02-16"
+        },
+        {
+          "country": "EE",
+          "type": 3,
+          "date": "1922-05-18"
+        },
+        {
+          "country": "ES",
+          "type": 3,
+          "date": "1931-02-08"
+        },
+        {
+          "country": "ES",
+          "type": 3,
+          "date": "1931-11-23"
+        },
+        {
+          "country": "ES",
+          "type": 1,
+          "date": "2026-03-07"
+        },
+        {
+          "country": "FI",
+          "type": 1,
+          "date": "1987-09-11"
+        },
+        {
+          "country": "FR",
+          "type": 1,
+          "date": "2009-09-10"
+        },
+        {
+          "country": "FR",
+          "type": 3,
+          "date": "2013-12-11"
+        },
+        {
+          "country": "GB",
+          "type": 1,
+          "date": "1928-12-16"
+        },
+        {
+          "country": "GB",
+          "type": 3,
+          "date": "1973-10-10"
+        },
+        {
+          "country": "GB",
+          "type": 3,
+          "date": "2013-10-25"
+        },
+        {
+          "country": "GB",
+          "type": 5,
+          "date": "2013-11-18"
+        },
+        {
+          "country": "GB",
+          "type": 5,
+          "date": "2015-11-23"
+        },
+        {
+          "country": "GR",
+          "type": 3,
+          "date": "2012-11-22"
+        },
+        {
+          "country": "HU",
+          "type": 3,
+          "date": "1923-05-10"
+        },
+        {
+          "country": "IE",
+          "type": 3,
+          "date": "2022-05-05"
+        },
+        {
+          "country": "IL",
+          "type": 5,
+          "date": "2022-12-06"
+        },
+        {
+          "country": "IT",
+          "type": 6,
+          "date": "1962-09-24"
+        },
+        {
+          "country": "IT",
+          "type": 2,
+          "date": "2016-02-08"
+        },
+        {
+          "country": "IT",
+          "type": 3,
+          "date": "2016-02-08"
+        },
+        {
+          "country": "JP",
+          "type": 2,
+          "date": "2005-09-10"
+        },
+        {
+          "country": "MX",
+          "type": 3,
+          "date": "1980-01-20"
+        },
+        {
+          "country": "MX",
+          "type": 1,
+          "date": "2006-02-27"
+        },
+        {
+          "country": "MX",
+          "type": 5,
+          "date": "2015-12-08"
+        },
+        {
+          "country": "NL",
+          "type": 5,
+          "date": "2013-11-18"
+        },
+        {
+          "country": "NL",
+          "type": 5,
+          "date": "2015-02-01"
+        },
+        {
+          "country": "NL",
+          "type": 3,
+          "date": "1922-02-16"
+        },
+        {
+          "country": "NO",
+          "type": 6,
+          "date": "2008-01-17"
+        },
+        {
+          "country": "NO",
+          "type": 6,
+          "date": "2008-02-17"
+        },
+        {
+          "country": "PL",
+          "type": 6,
+          "date": "2022-08-06"
+        },
+        {
+          "country": "PT",
+          "type": 1,
+          "date": "1975-05-16"
+        },
+        {
+          "country": "PT",
+          "type": 1,
+          "date": "1981-02-18"
+        },
+        {
+          "country": "SE",
+          "type": 6,
+          "date": "1970-07-30"
+        },
+        {
+          "country": "TW",
+          "type": 4,
+          "date": "2020-11-01"
+        },
+        {
+          "country": "US",
+          "type": 3,
+          "date": "1929-06-01"
+        },
+        {
+          "country": "US",
+          "type": 5,
+          "date": "1995-08-12"
+        },
+        {
+          "country": "US",
+          "type": 5,
+          "date": "1997-10-22"
+        },
+        {
+          "country": "US",
+          "type": 5,
+          "date": "2002-09-24"
+        },
+        {
+          "country": "US",
+          "type": 5,
+          "date": "2001-01-02"
+        },
+        {
+          "country": "US",
+          "type": 4,
+          "date": "2007-04-25"
+        },
+        {
+          "country": "US",
+          "type": 5,
+          "date": "2007-11-20"
+        },
+        {
+          "country": "US",
+          "type": 4,
+          "date": "2008-07-29"
+        },
+        {
+          "country": "US",
+          "type": 5,
+          "date": "2022-10-11"
+        },
+        {
+          "country": "US",
+          "type": 2,
+          "date": "2009-11-21"
+        },
+        {
+          "country": "US",
+          "type": 5,
+          "date": "2013-11-12"
+        },
+        {
+          "country": "US",
+          "type": 4,
+          "date": "2014-10-23"
+        },
+        {
+          "country": "US",
+          "type": 4,
+          "date": "2014-10-24"
+        },
+        {
+          "country": "US",
+          "type": 1,
+          "date": "2014-10-31"
+        },
+        {
+          "country": "US",
+          "type": 4,
+          "date": "2022-02-22"
+        }
+      ],
+      "source_url": "https://www.themoviedb.org/movie/653",
+      "fetched_at": "2026-12-29T16:16:56+01:00"
+    },
+    "6404": {
+      "id": "tmdb:6404",
+      "tmdb_id": 6404,
+      "title": "Nosferatu. Vampiro de la noche",
+      "original_title": "Nosferatu – Phantom der Nacht",
+      "year": 1979,
+      "director": "Werner Herzog",
+      "directors": [
+        "Werner Herzog"
+      ],
+      "runtime": 84,
+      "poster_path": "/ej8BnlGwoiWmugLLsNrRUdjCm4t.jpg",
+      "aliases": [
+        "Nosferatu",
+        "Nosferatu, az éjszaka fantomja",
+        "Nosferatu, fantasma de la nit",
+        "Upír Nosferatu",
+        "Werner Herzog's Nosferatu the Vampyre",
+        "Νοσφεράτου: Το Φάντασμα της Νύχτας",
+        "Το Σπέρμα του Βρυκόλακα",
+        "Вампирот Носферату",
+        "诺斯费拉图：夜晚的幽灵"
+      ],
+      "releases": [
+        {
+          "country": "BR",
+          "type": 3,
+          "date": "1979-10-12"
+        },
+        {
+          "country": "CA",
+          "type": 3,
+          "date": "1979-01-17"
+        },
+        {
+          "country": "CN",
+          "type": 1,
+          "date": "2026-04-18"
+        },
+        {
+          "country": "CZ",
+          "type": 5,
+          "date": "1994-06-01"
+        },
+        {
+          "country": "DE",
+          "type": 1,
+          "date": "1979-02-25"
+        },
+        {
+          "country": "DE",
+          "type": 3,
+          "date": "1979-04-12"
+        },
+        {
+          "country": "DK",
+          "type": 3,
+          "date": "1979-03-26"
+        },
+        {
+          "country": "ES",
+          "type": 3,
+          "date": "1979-04-14"
+        },
+        {
+          "country": "FI",
+          "type": 2,
+          "date": "1979-01-17"
+        },
+        {
+          "country": "FR",
+          "type": 3,
+          "date": "1979-01-17"
+        },
+        {
+          "country": "IT",
+          "type": 3,
+          "date": "1979-02-15"
+        },
+        {
+          "country": "NL",
+          "type": 3,
+          "date": "1979-03-15"
+        },
+        {
+          "country": "NL",
+          "type": 5,
+          "date": "2015-01-19"
+        },
+        {
+          "country": "NL",
+          "type": 6,
+          "date": "2010-08-01"
+        },
+        {
+          "country": "NO",
+          "type": 2,
+          "date": "1979-01-17"
+        },
+        {
+          "country": "SE",
+          "type": 2,
+          "date": "1979-01-17"
+        },
+        {
+          "country": "US",
+          "type": 1,
+          "date": "1979-10-01"
+        },
+        {
+          "country": "US",
+          "type": 3,
+          "date": "1979-10-05"
+        }
+      ],
+      "source_url": "https://www.themoviedb.org/movie/6404",
+      "fetched_at": "2026-12-29T16:16:56+01:00"
+    },
+    "28198": {
+      "id": "tmdb:28198",
+      "tmdb_id": 28198,
+      "title": "Nosferatu en Venecia",
+      "original_title": "Nosferatu a Venezia",
+      "year": 1988,
+      "director": "Augusto Caminito",
+      "directors": [
+        "Augusto Caminito"
+      ],
+      "runtime": 97,
+      "poster_path": "/p7nsY8E2urDKvH5RzRUkIOqExUO.jpg",
+      "aliases": [
+        "Drácula em Veneza",
+        "Nosferatu in Venedig",
+        "Nosferatu in Venice",
+        "Nosferatu w Wenecji",
+        "Nosferatu à Venise",
+        "Nosferatu, príncipe de las tinieblas",
+        "Prince of the Night",
+        "Vampire in Venice",
+        "Vampires in Venice",
+        "Vampiros en Venecia",
+        "Вампир в Венеции",
+        "バンパイヤ・イン・ベニス",
+        "베네치아의 뱀파이어"
+      ],
+      "releases": [
+        {
+          "country": "DE",
+          "type": 3,
+          "date": "1988-09-10"
+        },
+        {
+          "country": "HU",
+          "type": 3,
+          "date": "1989-11-30"
+        },
+        {
+          "country": "IT",
+          "type": 1,
+          "date": "1988-09-09"
+        },
+        {
+          "country": "IT",
+          "type": 3,
+          "date": "1988-09-10"
+        },
+        {
+          "country": "MX",
+          "type": 6,
+          "date": "1988-09-10"
+        }
+      ],
+      "source_url": "https://www.themoviedb.org/movie/28198",
+      "fetched_at": "2026-12-29T16:16:56+01:00"
+    },
+    "1528448": {
+      "id": "tmdb:1528448",
+      "tmdb_id": 1528448,
+      "title": "Nosferatu",
+      "original_title": "Nosferatu",
+      "year": 2025,
+      "director": "Cristiano Burlan",
+      "directors": [
+        "Cristiano Burlan"
+      ],
+      "runtime": 88,
+      "poster_path": "/qd4Gq2gOKxtjcjx8pUJAXo3ybgX.jpg",
+      "aliases": [],
+      "releases": [
+        {
+          "country": "BR",
+          "type": 1,
+          "date": "2025-09-15"
+        },
+        {
+          "country": "BR",
+          "type": 1,
+          "date": "2025-10-09"
+        }
+      ],
+      "source_url": "https://www.themoviedb.org/movie/1528448",
+      "fetched_at": "2026-12-29T16:16:56+01:00"
+    },
+    "548163": {
+      "id": "tmdb:548163",
+      "tmdb_id": 548163,
+      "title": "Mimesis: Nosferatu",
+      "original_title": "Mimesis: Nosferatu",
+      "year": 2018,
+      "director": "Douglas Schulze",
+      "directors": [
+        "Douglas Schulze"
+      ],
+      "runtime": 100,
+      "poster_path": "/9sO5WmfB8Wgt9afQ7wGAyovdPXu.jpg",
+      "aliases": [
+        "Mimesis: Evolution"
+      ],
+      "releases": [
+        {
+          "country": "US",
+          "type": 1,
+          "date": "2018-09-26"
+        }
+      ],
+      "source_url": "https://www.themoviedb.org/movie/548163",
+      "fetched_at": "2026-12-29T16:16:56+01:00"
+    },
+    "70846": {
+      "id": "tmdb:70846",
+      "tmdb_id": 70846,
+      "title": "Love and Pop",
+      "original_title": "ラブ&ポップ",
+      "year": 1998,
+      "director": "Hideaki Anno",
+      "directors": [
+        "Hideaki Anno"
+      ],
+      "runtime": 112,
+      "poster_path": "/8rkCctd3Rv8fv9V2tNaymYehvD1.jpg",
+      "aliases": [
+        "Love & Pop",
+        "Love and Pop",
+        "Любов та Поп",
+        "Любовь и попса",
+        "ラブ・アンド・ポップ",
+        "愛很時尚",
+        "爱与时尚",
+        "狂恋高校生",
+        "狂戀高校生",
+        "러브 & 팝",
+        "러브 앤 팝"
+      ],
+      "releases": [
+        {
+          "country": "AS",
+          "type": 4,
+          "date": "2025-08-31"
+        },
+        {
+          "country": "GU",
+          "type": 4,
+          "date": "2025-09-01"
+        },
+        {
+          "country": "HK",
+          "type": 2,
+          "date": "2024-09-15"
+        },
+        {
+          "country": "JP",
+          "type": 3,
+          "date": "1998-01-10"
+        },
+        {
+          "country": "KR",
+          "type": 4,
+          "date": "2026-10-08"
+        },
+        {
+          "country": "MP",
+          "type": 4,
+          "date": "2025-09-01"
+        },
+        {
+          "country": "PR",
+          "type": 4,
+          "date": "2025-09-01"
+        },
+        {
+          "country": "US",
+          "type": 2,
+          "date": "2025-02-21"
+        },
+        {
+          "country": "US",
+          "type": 2,
+          "date": "2025-02-23"
+        },
+        {
+          "country": "US",
+          "type": 5,
+          "date": "2004-07-06"
+        },
+        {
+          "country": "US",
+          "type": 4,
+          "date": "2025-09-01"
+        },
+        {
+          "country": "US",
+          "type": 5,
+          "date": "2026-10-06"
+        },
+        {
+          "country": "VI",
+          "type": 4,
+          "date": "2025-09-01"
+        }
+      ],
+      "source_url": "https://www.themoviedb.org/movie/70846",
+      "fetched_at": "2026-12-29T16:17:10+01:00",
+      "translations_checked": true,
+      "vote_count": 103,
+      "vote_average": 7.7,
+      "statistics_checked_at": "2026-12-29T16:17:11+01:00"
+    },
+    "1891681": {
+      "id": "tmdb:1891681",
+      "tmdb_id": 1891681,
+      "title": "Poppin Love",
+      "original_title": "Poppin Love",
+      "year": 2026,
+      "director": "BM",
+      "directors": [
+        "BM"
+      ],
+      "runtime": 77,
+      "poster_path": "/cJJoyYBwO6LF9nCjDS06ppB88W.jpg",
+      "aliases": [],
+      "releases": [
+        {
+          "country": "US",
+          "type": 4,
+          "date": "2026-12-25"
+        }
+      ],
+      "source_url": "https://www.themoviedb.org/movie/1891681",
+      "fetched_at": "2026-12-29T16:17:10+01:00"
+    },
+    "485696": {
+      "id": "tmdb:485696",
+      "tmdb_id": 485696,
+      "title": "Love's A-Poppin'",
+      "original_title": "Love's A-Poppin'",
+      "year": 1953,
+      "director": "Jules White",
+      "directors": [
+        "Jules White"
+      ],
+      "runtime": 16,
+      "poster_path": null,
+      "aliases": [],
+      "releases": [
+        {
+          "country": "US",
+          "type": 3,
+          "date": "1953-06-11"
+        }
+      ],
+      "source_url": "https://www.themoviedb.org/movie/485696",
+      "fetched_at": "2026-12-29T16:17:10+01:00"
+    },
+    "1136867": {
+      "id": "tmdb:1136867",
+      "tmdb_id": 1136867,
+      "title": "Materialistas",
+      "original_title": "Materialists",
+      "year": 2025,
+      "director": "Celine Song",
+      "directors": [
+        "Celine Song"
+      ],
+      "runtime": 116,
+      "poster_path": "/u15ytqp6QmHymVVw1xxdodZ5N02.jpg",
+      "aliases": [
+        "Material Love",
+        "Materialistlər",
+        "Was ist Liebe wert",
+        "Çifti i përkryer",
+        "Материалисты",
+        "مادی‌گرایان",
+        "รักแบบไหนที่ใจตามหา"
+      ],
+      "releases": [
+        {
+          "country": "AR",
+          "type": 3,
+          "date": "2025-07-31"
+        },
+        {
+          "country": "AS",
+          "type": 4,
+          "date": "2025-07-21"
+        },
+        {
+          "country": "AS",
+          "type": 4,
+          "date": "2025-11-06"
+        },
+        {
+          "country": "AT",
+          "type": 3,
+          "date": "2025-08-22"
+        },
+        {
+          "country": "AU",
+          "type": 3,
+          "date": "2025-06-12"
+        },
+        {
+          "country": "AU",
+          "type": 4,
+          "date": "2025-08-06"
+        },
+        {
+          "country": "BG",
+          "type": 3,
+          "date": "2025-08-15"
+        },
+        {
+          "country": "BR",
+          "type": 3,
+          "date": "2025-07-31"
+        },
+        {
+          "country": "BR",
+          "type": 4,
+          "date": "2025-09-16"
+        },
+        {
+          "country": "CA",
+          "type": 3,
+          "date": "2025-06-13"
+        },
+        {
+          "country": "CH",
+          "type": 3,
+          "date": "2025-08-21"
+        },
+        {
+          "country": "CL",
+          "type": 3,
+          "date": "2025-07-31"
+        },
+        {
+          "country": "CN",
+          "type": 1,
+          "date": "2025-09-05"
+        },
+        {
+          "country": "CO",
+          "type": 3,
+          "date": "2025-07-31"
+        },
+        {
+          "country": "CZ",
+          "type": 3,
+          "date": "2025-08-14"
+        },
+        {
+          "country": "CZ",
+          "type": 1,
+          "date": "2025-07-06"
+        },
+        {
+          "country": "DE",
+          "type": 3,
+          "date": "2025-08-21"
+        },
+        {
+          "country": "DO",
+          "type": 3,
+          "date": "2025-07-31"
+        },
+        {
+          "country": "EE",
+          "type": 3,
+          "date": "2025-08-22"
+        },
+        {
+          "country": "ES",
+          "type": 3,
+          "date": "2025-08-14"
+        },
+        {
+          "country": "FI",
+          "type": 3,
+          "date": "2025-08-01"
+        },
+        {
+          "country": "FR",
+          "type": 3,
+          "date": "2025-07-02"
+        },
+        {
+          "country": "FR",
+          "type": 6,
+          "date": "2026-03-17"
+        },
+        {
+          "country": "GB",
+          "type": 3,
+          "date": "2025-08-13"
+        },
+        {
+          "country": "GR",
+          "type": 3,
+          "date": "2025-08-07"
+        },
+        {
+          "country": "GT",
+          "type": 3,
+          "date": "2025-07-31"
+        },
+        {
+          "country": "GU",
+          "type": 4,
+          "date": "2025-07-22"
+        },
+        {
+          "country": "GU",
+          "type": 4,
+          "date": "2025-11-07"
+        },
+        {
+          "country": "HK",
+          "type": 3,
+          "date": "2025-08-21"
+        },
+        {
+          "country": "HK",
+          "type": 2,
+          "date": "2025-08-16"
+        },
+        {
+          "country": "HR",
+          "type": 3,
+          "date": "2025-08-14"
+        },
+        {
+          "country": "HU",
+          "type": 3,
+          "date": "2025-08-14"
+        },
+        {
+          "country": "ID",
+          "type": 3,
+          "date": "2025-08-20"
+        },
+        {
+          "country": "ID",
+          "type": 4,
+          "date": "2025-12-29"
+        },
+        {
+          "country": "IE",
+          "type": 3,
+          "date": "2025-08-15"
+        },
+        {
+          "country": "IL",
+          "type": 3,
+          "date": "2025-08-14"
+        },
+        {
+          "country": "IL",
+          "type": 2,
+          "date": "2025-08-08"
+        },
+        {
+          "country": "IN",
+          "type": 3,
+          "date": "2025-06-13"
+        },
+        {
+          "country": "IT",
+          "type": 3,
+          "date": "2025-09-04"
+        },
+        {
+          "country": "IT",
+          "type": 5,
+          "date": "2025-12-04"
+        },
+        {
+          "country": "JP",
+          "type": 3,
+          "date": "2026-05-29"
+        },
+        {
+          "country": "KR",
+          "type": 3,
+          "date": "2025-08-08"
+        },
+        {
+          "country": "LT",
+          "type": 3,
+          "date": "2025-08-22"
+        },
+        {
+          "country": "MP",
+          "type": 4,
+          "date": "2025-07-22"
+        },
+        {
+          "country": "MP",
+          "type": 4,
+          "date": "2025-11-07"
+        },
+        {
+          "country": "MX",
+          "type": 3,
+          "date": "2025-07-31"
+        },
+        {
+          "country": "MY",
+          "type": 3,
+          "date": "2025-08-28"
+        },
+        {
+          "country": "NL",
+          "type": 3,
+          "date": "2025-06-12"
+        },
+        {
+          "country": "NZ",
+          "type": 3,
+          "date": "2025-06-12"
+        },
+        {
+          "country": "PE",
+          "type": 3,
+          "date": "2025-07-31"
+        },
+        {
+          "country": "PH",
+          "type": 3,
+          "date": "2025-08-06"
+        },
+        {
+          "country": "PH",
+          "type": 4,
+          "date": "2025-12-29"
+        },
+        {
+          "country": "PK",
+          "type": 3,
+          "date": "2025-08-13"
+        },
+        {
+          "country": "PL",
+          "type": 3,
+          "date": "2025-06-13"
+        },
+        {
+          "country": "PR",
+          "type": 3,
+          "date": "2025-06-12"
+        },
+        {
+          "country": "PR",
+          "type": 4,
+          "date": "2025-07-22"
+        },
+        {
+          "country": "PR",
+          "type": 4,
+          "date": "2025-11-07"
+        },
+        {
+          "country": "PR",
+          "type": 6,
+          "date": "2025-11-08"
+        },
+        {
+          "country": "PT",
+          "type": 3,
+          "date": "2025-06-12"
+        },
+        {
+          "country": "QA",
+          "type": 3,
+          "date": "2025-08-14"
+        },
+        {
+          "country": "RO",
+          "type": 3,
+          "date": "2025-08-15"
+        },
+        {
+          "country": "RU",
+          "type": 3,
+          "date": "2025-06-19"
+        },
+        {
+          "country": "RU",
+          "type": 4,
+          "date": "2025-08-07"
+        },
+        {
+          "country": "SE",
+          "type": 3,
+          "date": "2025-08-15"
+        },
+        {
+          "country": "SG",
+          "type": 3,
+          "date": "2025-08-28"
+        },
+        {
+          "country": "SK",
+          "type": 3,
+          "date": "2025-08-14"
+        },
+        {
+          "country": "TH",
+          "type": 3,
+          "date": "2025-08-28"
+        },
+        {
+          "country": "TH",
+          "type": 1,
+          "date": "2025-08-24"
+        },
+        {
+          "country": "TR",
+          "type": 3,
+          "date": "2025-06-13"
+        },
+        {
+          "country": "TW",
+          "type": 3,
+          "date": "2025-08-29"
+        },
+        {
+          "country": "UA",
+          "type": 3,
+          "date": "2025-06-12"
+        },
+        {
+          "country": "US",
+          "type": 3,
+          "date": "2025-06-13"
+        },
+        {
+          "country": "US",
+          "type": 1,
+          "date": "2025-06-07"
+        },
+        {
+          "country": "US",
+          "type": 4,
+          "date": "2025-07-22"
+        },
+        {
+          "country": "US",
+          "type": 5,
+          "date": "2025-08-26"
+        },
+        {
+          "country": "US",
+          "type": 4,
+          "date": "2025-11-07"
+        },
+        {
+          "country": "US",
+          "type": 6,
+          "date": "2025-11-08"
+        },
+        {
+          "country": "VI",
+          "type": 4,
+          "date": "2025-07-22"
+        },
+        {
+          "country": "VI",
+          "type": 4,
+          "date": "2025-11-07"
+        },
+        {
+          "country": "VI",
+          "type": 6,
+          "date": "2025-11-08"
+        },
+        {
+          "country": "VN",
+          "type": 3,
+          "date": "2025-07-04"
+        },
+        {
+          "country": "ZA",
+          "type": 3,
+          "date": "2025-06-13"
+        }
+      ],
+      "source_url": "https://www.themoviedb.org/movie/1136867",
+      "fetched_at": "2026-12-29T16:17:11+01:00"
+    },
+    "198130": {
+      "id": "tmdb:198130",
+      "tmdb_id": 198130,
+      "title": "Pop Redemption",
+      "original_title": "Pop Redemption",
+      "year": 2013,
+      "director": "Martin Le Gall",
+      "directors": [
+        "Martin Le Gall"
+      ],
+      "runtime": 94,
+      "poster_path": "/2S0Su5mieHGXXLQ4EQYWr28uXBF.jpg",
+      "aliases": [
+        "Happy Metal"
+      ],
+      "releases": [
+        {
+          "country": "DE",
+          "type": 5,
+          "date": "2014-02-06"
+        },
+        {
+          "country": "FR",
+          "type": 3,
+          "date": "2013-06-05"
+        },
+        {
+          "country": "FR",
+          "type": 6,
+          "date": "2026-07-23"
+        },
+        {
+          "country": "RU",
+          "type": 3,
+          "date": "2014-08-14"
+        }
+      ],
+      "source_url": "https://www.themoviedb.org/movie/198130",
+      "fetched_at": "2026-12-29T16:17:11+01:00"
+    },
+    "320863": {
+      "id": "tmdb:320863",
+      "tmdb_id": 320863,
+      "title": "Pope Benedict XVI: A Love Affair with the Truth",
+      "original_title": "Pope Benedict XVI: A Love Affair with the Truth",
+      "year": 2008,
+      "director": "",
+      "directors": [],
+      "runtime": 56,
+      "poster_path": "/iKewsUoNtlqFcAvoGyHodtht4ak.jpg",
+      "aliases": [],
+      "releases": [
+        {
+          "country": "US",
+          "type": 3,
+          "date": "2008-01-01"
+        }
+      ],
+      "source_url": "https://www.themoviedb.org/movie/320863",
+      "fetched_at": "2026-12-29T16:17:11+01:00"
+    },
+    "1933": {
+      "id": "tmdb:1933",
+      "tmdb_id": 1933,
+      "title": "Los otros",
+      "original_title": "The Others",
+      "year": 2001,
+      "director": "Alejandro Amenábar",
+      "directors": [
+        "Alejandro Amenábar"
+      ],
+      "runtime": 101,
+      "poster_path": "/u03kblxsv3zar3Uqt6sRfICU9L6.jpg",
+      "aliases": [
+        "Başqaları",
+        "Drugite",
+        "Ha-Aherim",
+        "Inni",
+        "Kiti",
+        "Los otros",
+        "Nevidljivi",
+        "Oi álloi",
+        "Інші",
+        "Другие",
+        "Духови у нама",
+        "アザーズ",
+        "小岛惊魂"
+      ],
+      "releases": [
+        {
+          "country": "AR",
+          "type": 3,
+          "date": "2001-10-04"
+        },
+        {
+          "country": "AR",
+          "type": 3,
+          "date": "2026-10-22"
+        },
+        {
+          "country": "AR",
+          "type": 1,
+          "date": "2026-10-19"
+        },
+        {
+          "country": "AR",
+          "type": 2,
+          "date": "2026-10-29"
+        },
+        {
+          "country": "AT",
+          "type": 3,
+          "date": "2002-01-11"
+        },
+        {
+          "country": "AU",
+          "type": 3,
+          "date": "2001-11-08"
+        },
+        {
+          "country": "BE",
+          "type": 3,
+          "date": "2002-01-16"
+        },
+        {
+          "country": "BR",
+          "type": 3,
+          "date": "2001-11-01"
+        },
+        {
+          "country": "BR",
+          "type": 1,
+          "date": "2001-09-28"
+        },
+        {
+          "country": "BR",
+          "type": 1,
+          "date": "2001-10-27"
+        },
+        {
+          "country": "CH",
+          "type": 3,
+          "date": "2001-09-14"
+        },
+        {
+          "country": "CH",
+          "type": 3,
+          "date": "2001-12-26"
+        },
+        {
+          "country": "CH",
+          "type": 3,
+          "date": "2002-01-10"
+        },
+        {
+          "country": "CN",
+          "type": 1,
+          "date": "2026-04-16"
+        },
+        {
+          "country": "CO",
+          "type": 3,
+          "date": "2001-11-09"
+        },
+        {
+          "country": "CY",
+          "type": 3,
+          "date": "2002-03-01"
+        },
+        {
+          "country": "CZ",
+          "type": 1,
+          "date": "2002-01-24"
+        },
+        {
+          "country": "CZ",
+          "type": 3,
+          "date": "2002-03-07"
+        },
+        {
+          "country": "DE",
+          "type": 3,
+          "date": "2002-01-10"
+        },
+        {
+          "country": "DE",
+          "type": 5,
+          "date": "2002-08-22"
+        },
+        {
+          "country": "DK",
+          "type": 3,
+          "date": "2002-05-31"
+        },
+        {
+          "country": "EE",
+          "type": 3,
+          "date": "2002-01-18"
+        },
+        {
+          "country": "EG",
+          "type": 3,
+          "date": "2002-01-16"
+        },
+        {
+          "country": "ES",
+          "type": 3,
+          "date": "2001-09-06"
+        },
+        {
+          "country": "FI",
+          "type": 3,
+          "date": "2002-03-15"
+        },
+        {
+          "country": "FR",
+          "type": 3,
+          "date": "2001-12-26"
+        },
+        {
+          "country": "GB",
+          "type": 3,
+          "date": "2001-10-31"
+        },
+        {
+          "country": "GR",
+          "type": 3,
+          "date": "2001-12-14"
+        },
+        {
+          "country": "HK",
+          "type": 3,
+          "date": "2001-10-25"
+        },
+        {
+          "country": "HU",
+          "type": 3,
+          "date": "2002-03-14"
+        },
+        {
+          "country": "IE",
+          "type": 3,
+          "date": "2001-11-02"
+        },
+        {
+          "country": "IL",
+          "type": 3,
+          "date": "2001-12-27"
+        },
+        {
+          "country": "IS",
+          "type": 3,
+          "date": "2001-11-02"
+        },
+        {
+          "country": "IT",
+          "type": 1,
+          "date": "2001-09-01"
+        },
+        {
+          "country": "IT",
+          "type": 3,
+          "date": "2001-09-14"
+        },
+        {
+          "country": "JP",
+          "type": 1,
+          "date": "2001-11-04"
+        },
+        {
+          "country": "JP",
+          "type": 3,
+          "date": "2002-04-27"
+        },
+        {
+          "country": "KR",
+          "type": 3,
+          "date": "2002-01-10"
+        },
+        {
+          "country": "KW",
+          "type": 3,
+          "date": "2002-04-16"
+        },
+        {
+          "country": "KZ",
+          "type": 1,
+          "date": "2003-04-27"
+        },
+        {
+          "country": "LT",
+          "type": 3,
+          "date": "2002-02-08"
+        },
+        {
+          "country": "MX",
+          "type": 3,
+          "date": "2001-11-02"
+        },
+        {
+          "country": "MY",
+          "type": 3,
+          "date": "2002-01-03"
+        },
+        {
+          "country": "NL",
+          "type": 1,
+          "date": "2001-09-15"
+        },
+        {
+          "country": "NL",
+          "type": 3,
+          "date": "2001-11-29"
+        },
+        {
+          "country": "NL",
+          "type": 5,
+          "date": "2011-05-27"
+        },
+        {
+          "country": "NL",
+          "type": 6,
+          "date": "2004-10-29"
+        },
+        {
+          "country": "NL",
+          "type": 3,
+          "date": "2023-10-26"
+        },
+        {
+          "country": "NO",
+          "type": 3,
+          "date": "2002-02-22"
+        },
+        {
+          "country": "PE",
+          "type": 3,
+          "date": "2001-11-29"
+        },
+        {
+          "country": "PH",
+          "type": 2,
+          "date": "2002-01-23"
+        },
+        {
+          "country": "PH",
+          "type": 3,
+          "date": "2002-01-24"
+        },
+        {
+          "country": "PH",
+          "type": 3,
+          "date": "2002-02-20"
+        },
+        {
+          "country": "PL",
+          "type": 3,
+          "date": "2002-01-04"
+        },
+        {
+          "country": "PT",
+          "type": 3,
+          "date": "2001-08-02"
+        },
+        {
+          "country": "RS",
+          "type": 1,
+          "date": "2002-02-07"
+        },
+        {
+          "country": "RU",
+          "type": 3,
+          "date": "2001-12-26"
+        },
+        {
+          "country": "RU",
+          "type": 3,
+          "date": "2025-12-11"
+        },
+        {
+          "country": "SE",
+          "type": 3,
+          "date": "2002-02-15"
+        },
+        {
+          "country": "SG",
+          "type": 3,
+          "date": "2001-12-20"
+        },
+        {
+          "country": "TR",
+          "type": 3,
+          "date": "2001-12-28"
+        },
+        {
+          "country": "TW",
+          "type": 3,
+          "date": "2001-10-19"
+        },
+        {
+          "country": "UA",
+          "type": 3,
+          "date": "2022-10-06"
+        },
+        {
+          "country": "US",
+          "type": 3,
+          "date": "2001-08-10"
+        },
+        {
+          "country": "US",
+          "type": 1,
+          "date": "2001-08-02"
+        },
+        {
+          "country": "UY",
+          "type": 3,
+          "date": "2001-10-19"
+        },
+        {
+          "country": "VE",
+          "type": 3,
+          "date": "2001-10-31"
+        },
+        {
+          "country": "ZA",
+          "type": 3,
+          "date": "2002-01-11"
+        }
+      ],
+      "source_url": "https://www.themoviedb.org/movie/1933",
+      "fetched_at": "2026-12-29T16:17:11+01:00",
+      "vote_count": 7671,
+      "vote_average": 7.621,
+      "statistics_checked_at": "2026-12-29T16:17:13+01:00"
+    },
+    "27581": {
+      "id": "tmdb:27581",
+      "tmdb_id": 27581,
+      "title": "Los otros dos",
+      "original_title": "The Other Guys",
+      "year": 2010,
+      "director": "Adam McKay",
+      "directors": [
+        "Adam McKay"
+      ],
+      "runtime": 107,
+      "poster_path": "/bICF08SgTCMqqyDcTXBlupnEKQL.jpg",
+      "aliases": [
+        "The B Team",
+        "The Back Ups",
+        "Расширенная",
+        "디 아더 가이스",
+        "디 아더 가이즈",
+        "스탠바이캅"
+      ],
+      "releases": [
+        {
+          "country": "AT",
+          "type": 4,
+          "date": "2010-11-12"
+        },
+        {
+          "country": "AU",
+          "type": 3,
+          "date": "2010-09-30"
+        },
+        {
+          "country": "BG",
+          "type": 3,
+          "date": "2010-09-17"
+        },
+        {
+          "country": "BR",
+          "type": 3,
+          "date": "2010-08-06"
+        },
+        {
+          "country": "CA",
+          "type": 3,
+          "date": "2010-08-06"
+        },
+        {
+          "country": "CZ",
+          "type": 3,
+          "date": "2010-11-25"
+        },
+        {
+          "country": "DE",
+          "type": 3,
+          "date": "2010-10-14"
+        },
+        {
+          "country": "DK",
+          "type": 3,
+          "date": "2010-11-25"
+        },
+        {
+          "country": "ES",
+          "type": 3,
+          "date": "2010-11-12"
+        },
+        {
+          "country": "FR",
+          "type": 3,
+          "date": "2010-10-27"
+        },
+        {
+          "country": "GB",
+          "type": 3,
+          "date": "2010-09-17"
+        },
+        {
+          "country": "GR",
+          "type": 3,
+          "date": "2010-11-04"
+        },
+        {
+          "country": "HU",
+          "type": 3,
+          "date": "2010-09-30"
+        },
+        {
+          "country": "HU",
+          "type": 5,
+          "date": "2011-01-26"
+        },
+        {
+          "country": "IE",
+          "type": 4,
+          "date": "2010-09-17"
+        },
+        {
+          "country": "IL",
+          "type": 3,
+          "date": "2010-09-23"
+        },
+        {
+          "country": "IL",
+          "type": 6,
+          "date": "2011-09-23"
+        },
+        {
+          "country": "JP",
+          "type": 4,
+          "date": "2011-08-20"
+        },
+        {
+          "country": "KR",
+          "type": 5,
+          "date": "2010-11-09"
+        },
+        {
+          "country": "KZ",
+          "type": 3,
+          "date": "2010-09-29"
+        },
+        {
+          "country": "NL",
+          "type": 3,
+          "date": "2010-11-11"
+        },
+        {
+          "country": "NL",
+          "type": 5,
+          "date": "2011-01-22"
+        },
+        {
+          "country": "NL",
+          "type": 5,
+          "date": "2011-01-21"
+        },
+        {
+          "country": "NL",
+          "type": 6,
+          "date": "2013-03-16"
+        },
+        {
+          "country": "PL",
+          "type": 4,
+          "date": "2010-11-12"
+        },
+        {
+          "country": "PT",
+          "type": 3,
+          "date": "2010-10-21"
+        },
+        {
+          "country": "RO",
+          "type": 3,
+          "date": "2010-10-08"
+        },
+        {
+          "country": "US",
+          "type": 3,
+          "date": "2010-08-06"
+        },
+        {
+          "country": "US",
+          "type": 5,
+          "date": "2010-12-14"
+        },
+        {
+          "country": "US",
+          "type": 1,
+          "date": "2010-08-02"
+        },
+        {
+          "country": "VN",
+          "type": 3,
+          "date": "2010-09-17"
+        }
+      ],
+      "source_url": "https://www.themoviedb.org/movie/27581",
+      "fetched_at": "2026-12-29T16:17:12+01:00"
+    },
+    "582": {
+      "id": "tmdb:582",
+      "tmdb_id": 582,
+      "title": "La vida de los otros",
+      "original_title": "Das Leben der Anderen",
+      "year": 2006,
+      "director": "Florian Henckel von Donnersmarck",
+      "directors": [
+        "Florian Henckel von Donnersmarck"
+      ],
+      "runtime": 137,
+      "poster_path": "/huApj1ufTmVTDcKqi2SY3zmqcyJ.jpg",
+      "aliases": [
+        "Başqalarının Həyatı",
+        "Citu dzīve",
+        "Das Leben der Anderen - Die Sonate vom guten Menschen",
+        "De andras liv",
+        "La vida de los otros",
+        "La vie des autres",
+        "Teiste elu",
+        "Zivoty tech druhých",
+        "竊聽風暴",
+        "타인의 삶"
+      ],
+      "releases": [
+        {
+          "country": "AU",
+          "type": 3,
+          "date": "2007-01-30"
+        },
+        {
+          "country": "BR",
+          "type": 3,
+          "date": "2007-11-30"
+        },
+        {
+          "country": "CA",
+          "type": 3,
+          "date": "2006-09-06"
+        },
+        {
+          "country": "CH",
+          "type": 4,
+          "date": "2006-08-06"
+        },
+        {
+          "country": "DE",
+          "type": 3,
+          "date": "2006-03-23"
+        },
+        {
+          "country": "DE",
+          "type": 1,
+          "date": "2006-03-14"
+        },
+        {
+          "country": "DE",
+          "type": 6,
+          "date": "2008-09-29"
+        },
+        {
+          "country": "DK",
+          "type": 3,
+          "date": "2006-10-13"
+        },
+        {
+          "country": "ES",
+          "type": 3,
+          "date": "2007-02-15"
+        },
+        {
+          "country": "FR",
+          "type": 3,
+          "date": "2007-01-31"
+        },
+        {
+          "country": "GB",
+          "type": 3,
+          "date": "2007-03-22"
+        },
+        {
+          "country": "GB",
+          "type": 5,
+          "date": "2007-09-17"
+        },
+        {
+          "country": "GR",
+          "type": 3,
+          "date": "2006-12-14"
+        },
+        {
+          "country": "GR",
+          "type": 5,
+          "date": "2007-10-09"
+        },
+        {
+          "country": "GR",
+          "type": 2,
+          "date": "2026-02-12"
+        },
+        {
+          "country": "HK",
+          "type": 3,
+          "date": "2007-02-01"
+        },
+        {
+          "country": "HU",
+          "type": 3,
+          "date": "2007-02-22"
+        },
+        {
+          "country": "IE",
+          "type": 4,
+          "date": "2007-04-13"
+        },
+        {
+          "country": "IT",
+          "type": 3,
+          "date": "2007-04-06"
+        },
+        {
+          "country": "JP",
+          "type": 4,
+          "date": "2007-02-10"
+        },
+        {
+          "country": "KR",
+          "type": 3,
+          "date": "2007-03-22"
+        },
+        {
+          "country": "NL",
+          "type": 3,
+          "date": "2006-04-07"
+        },
+        {
+          "country": "NL",
+          "type": 5,
+          "date": "2008-04-09"
+        },
+        {
+          "country": "NL",
+          "type": 5,
+          "date": "2012-11-15"
+        },
+        {
+          "country": "NL",
+          "type": 6,
+          "date": "2009-11-14"
+        },
+        {
+          "country": "NO",
+          "type": 3,
+          "date": "2007-10-12"
+        },
+        {
+          "country": "PT",
+          "type": 3,
+          "date": "2007-02-08"
+        },
+        {
+          "country": "US",
+          "type": 3,
+          "date": "2006-06-06"
+        }
+      ],
+      "source_url": "https://www.themoviedb.org/movie/582",
+      "fetched_at": "2026-12-29T16:17:12+01:00"
+    },
+    "1178585": {
+      "id": "tmdb:1178585",
+      "tmdb_id": 1178585,
+      "title": "Los Otros",
+      "original_title": "Los Otros",
+      "year": 2022,
+      "director": "Juan Cruz Oruezabala",
+      "directors": [
+        "Juan Cruz Oruezabala"
+      ],
+      "runtime": 0,
+      "poster_path": "/lEAKV0mXkJPXy5GFIoddPvjCffI.jpg",
+      "aliases": [],
+      "releases": [
+        {
+          "country": "BR",
+          "type": 1,
+          "date": "2022-12-22"
+        }
+      ],
+      "source_url": "https://www.themoviedb.org/movie/1178585",
+      "fetched_at": "2026-12-29T16:17:12+01:00"
+    },
+    "269953": {
+      "id": "tmdb:269953",
+      "tmdb_id": 269953,
+      "title": "Los Otros Californios",
+      "original_title": "Los otros californios",
+      "year": 2011,
+      "director": "César Talamantes",
+      "directors": [
+        "César Talamantes"
+      ],
+      "runtime": 81,
+      "poster_path": "/6gH5DhywY0EzYJ5Jg8yTREOviLW.jpg",
+      "aliases": [],
+      "releases": [
+        {
+          "country": "MX",
+          "type": 3,
+          "date": "2011-09-01"
+        }
+      ],
+      "source_url": "https://www.themoviedb.org/movie/269953",
+      "fetched_at": "2026-12-29T16:17:12+01:00"
+    },
+    "714165": {
+      "id": "tmdb:714165",
+      "tmdb_id": 714165,
+      "title": "Los Otros",
+      "original_title": "Los Otros",
+      "year": 2020,
+      "director": "Monia Pendergrass, Eric Baldetti",
+      "directors": [
+        "Monia Pendergrass",
+        "Eric Baldetti"
+      ],
+      "runtime": 13,
+      "poster_path": null,
+      "aliases": [],
+      "releases": [
+        {
+          "country": "US",
+          "type": 1,
+          "date": "2020-06-12"
+        }
+      ],
+      "source_url": "https://www.themoviedb.org/movie/714165",
+      "fetched_at": "2026-12-29T16:17:13+01:00"
+    },
+    "661603": {
+      "id": "tmdb:661603",
+      "tmdb_id": 661603,
+      "title": "Nuestra Tierra",
+      "original_title": "Nuestra Tierra",
+      "year": 2026,
+      "director": "Lucrecia Martel",
+      "directors": [
+        "Lucrecia Martel"
+      ],
+      "runtime": 129,
+      "poster_path": "/thI7o4uWwRp9Z6wBG9DoPDrKLbn.jpg",
+      "aliases": [
+        "Landmarks",
+        "Nossa Terra"
+      ],
+      "releases": [
+        {
+          "country": "AR",
+          "type": 3,
+          "date": "2026-03-05"
+        },
+        {
+          "country": "AR",
+          "type": 4,
+          "date": "2026-05-24"
+        },
+        {
+          "country": "AT",
+          "type": 1,
+          "date": "2025-10-21"
+        },
+        {
+          "country": "AU",
+          "type": 1,
+          "date": "2026-06-09"
+        },
+        {
+          "country": "AU",
+          "type": 1,
+          "date": "2026-08-15"
+        },
+        {
+          "country": "BR",
+          "type": 1,
+          "date": "2026-06-04"
+        },
+        {
+          "country": "CA",
+          "type": 1,
+          "date": "2025-09-04"
+        },
+        {
+          "country": "CN",
+          "type": 1,
+          "date": "2026-04-19"
+        },
+        {
+          "country": "CN",
+          "type": 1,
+          "date": "2025-12-05"
+        },
+        {
+          "country": "CN",
+          "type": 1,
+          "date": "2026-06-13"
+        },
+        {
+          "country": "CZ",
+          "type": 1,
+          "date": "2026-07-03"
+        },
+        {
+          "country": "ES",
+          "type": 1,
+          "date": "2025-09-22"
+        },
+        {
+          "country": "FR",
+          "type": 3,
+          "date": "2026-04-01"
+        },
+        {
+          "country": "FR",
+          "type": 1,
+          "date": "2026-03-21"
+        },
+        {
+          "country": "FR",
+          "type": 6,
+          "date": "2026-10-27"
+        },
+        {
+          "country": "IT",
+          "type": 1,
+          "date": "2025-08-30"
+        },
+        {
+          "country": "JP",
+          "type": 1,
+          "date": "2025-11-29"
+        },
+        {
+          "country": "KR",
+          "type": 1,
+          "date": "2026-05-03"
+        },
+        {
+          "country": "KZ",
+          "type": 1,
+          "date": "2026-08-29"
+        },
+        {
+          "country": "MX",
+          "type": 1,
+          "date": "2025-10-12"
+        },
+        {
+          "country": "MX",
+          "type": 1,
+          "date": "2025-10-11"
+        },
+        {
+          "country": "MX",
+          "type": 1,
+          "date": "2026-08-08"
+        },
+        {
+          "country": "MX",
+          "type": 1,
+          "date": "2025-10-13"
+        },
+        {
+          "country": "NL",
+          "type": 3,
+          "date": "2026-07-16"
+        },
+        {
+          "country": "NO",
+          "type": 1,
+          "date": "2026-03-03"
+        },
+        {
+          "country": "PT",
+          "type": 3,
+          "date": "2026-04-09"
+        },
+        {
+          "country": "SG",
+          "type": 1,
+          "date": "2025-12-02"
+        },
+        {
+          "country": "TH",
+          "type": 1,
+          "date": "2025-10-05"
+        },
+        {
+          "country": "TW",
+          "type": 1,
+          "date": "2026-06-29"
+        },
+        {
+          "country": "US",
+          "type": 2,
+          "date": "2026-05-01"
+        }
+      ],
+      "source_url": "https://www.themoviedb.org/movie/661603",
+      "fetched_at": "2026-12-29T16:17:13+01:00"
+    },
+    "1426643": {
+      "id": "tmdb:1426643",
+      "tmdb_id": 1426643,
+      "title": "Nuestra Tierra",
+      "original_title": "Nuestra Tierra",
+      "year": 2025,
+      "director": "Ronny A. Sosa",
+      "directors": [
+        "Ronny A. Sosa"
+      ],
+      "runtime": 90,
+      "poster_path": "/lU38H0sVKLmMrWuoEEAyaKk0VoX.jpg",
+      "aliases": [
+        "Nuestra isla"
+      ],
+      "releases": [
+        {
+          "country": "DO",
+          "type": 2,
+          "date": "2025-01-31"
+        }
+      ],
+      "source_url": "https://www.themoviedb.org/movie/1426643",
+      "fetched_at": "2026-12-29T16:17:13+01:00"
+    },
+    "798613": {
+      "id": "tmdb:798613",
+      "tmdb_id": 798613,
+      "title": "Nuestra tierra de paz",
+      "original_title": "Nuestra tierra de paz",
+      "year": 1939,
+      "director": "Arturo S. Mom",
+      "directors": [
+        "Arturo S. Mom"
+      ],
+      "runtime": 90,
+      "poster_path": "/vBe35hWxPkP67tcqDA85jFcApu5.jpg",
+      "aliases": [],
+      "releases": [
+        {
+          "country": "AR",
+          "type": 3,
+          "date": "1939-07-04"
+        }
+      ],
+      "source_url": "https://www.themoviedb.org/movie/798613",
+      "fetched_at": "2026-12-29T16:17:13+01:00"
+    },
+    "1760509": {
+      "id": "tmdb:1760509",
+      "tmdb_id": 1760509,
+      "title": "Ons Londt (Nuestra Tierra)",
+      "original_title": "Ons Londt (Nuestra Tierra)",
+      "year": null,
+      "director": "Diego Huizar",
+      "directors": [
+        "Diego Huizar"
+      ],
+      "runtime": 30,
+      "poster_path": "/tkpAKB0DYyKxVcPXejGqg6gFiAv.jpg",
+      "aliases": [],
+      "releases": [],
+      "source_url": "https://www.themoviedb.org/movie/1760509",
+      "fetched_at": "2026-12-29T16:17:14+01:00"
+    },
+    "1330344": {
+      "id": "tmdb:1330344",
+      "tmdb_id": 1330344,
+      "title": "Esta Tierra Nuestra",
+      "original_title": "Esta Tierra Nuestra",
+      "year": 1965,
+      "director": "Javier Rojas",
+      "directors": [
+        "Javier Rojas"
+      ],
+      "runtime": 9,
+      "poster_path": "/8Fd9ZryZkQtbExmH55UKHFlbbp6.jpg",
+      "aliases": [],
+      "releases": [
+        {
+          "country": "CL",
+          "type": 3,
+          "date": "1965-05-07"
+        }
+      ],
+      "source_url": "https://www.themoviedb.org/movie/1330344",
+      "fetched_at": "2026-12-29T16:17:14+01:00"
+    },
+    "1398119": {
+      "id": "tmdb:1398119",
+      "tmdb_id": 1398119,
+      "title": "Nuestra tierra era verde",
+      "original_title": "Nuestra tierra era verde",
+      "year": null,
+      "director": "Guillermo A Cajiao",
+      "directors": [
+        "Guillermo A Cajiao"
+      ],
+      "runtime": 0,
+      "poster_path": null,
+      "aliases": [],
+      "releases": [],
+      "source_url": "https://www.themoviedb.org/movie/1398119",
+      "fetched_at": "2026-12-29T16:17:14+01:00"
+    },
+    "507148": {
+      "id": "tmdb:507148",
+      "tmdb_id": 507148,
+      "title": "Das geschriebene Gesicht",
+      "original_title": "Das geschriebene Gesicht",
+      "year": 1995,
+      "director": "Daniel Schmid",
+      "directors": [
+        "Daniel Schmid"
+      ],
+      "runtime": 89,
+      "poster_path": "/5WUqKp6lzzbh8PW3buh7wWP16rG.jpg",
+      "aliases": [
+        "The Written Face",
+        "Visage écrit",
+        "Написанное лицо",
+        "書かれた顔",
+        "被画的容颜",
+        "被畫的容顏"
+      ],
+      "releases": [
+        {
+          "country": "CA",
+          "type": 1,
+          "date": "1995-09-09"
+        },
+        {
+          "country": "CH",
+          "type": 1,
+          "date": "1995-08-08"
+        },
+        {
+          "country": "CH",
+          "type": 3,
+          "date": "1995-09-01"
+        },
+        {
+          "country": "CH",
+          "type": 3,
+          "date": "1996-03-27"
+        },
+        {
+          "country": "DE",
+          "type": 3,
+          "date": "1996-09-05"
+        },
+        {
+          "country": "FR",
+          "type": 3,
+          "date": "1996-05-01"
+        },
+        {
+          "country": "GB",
+          "type": 1,
+          "date": "1995-11-01"
+        },
+        {
+          "country": "JP",
+          "type": 3,
+          "date": "1996-03-23"
+        },
+        {
+          "country": "NL",
+          "type": 1,
+          "date": "1996-01-01"
+        },
+        {
+          "country": "US",
+          "type": 1,
+          "date": "1996-04-01"
+        }
+      ],
+      "source_url": "https://www.themoviedb.org/movie/507148",
+      "fetched_at": "2026-12-29T16:17:20+01:00",
+      "translations_checked": true,
+      "vote_count": 1,
+      "vote_average": 8.0,
+      "statistics_checked_at": "2026-12-29T16:17:21+01:00"
     }
   }
 }
