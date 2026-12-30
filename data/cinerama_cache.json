@@ -567,7 +567,7 @@
   "https://cinerama.es/peliculas/the-angry-birds-movie-3/": {
     "director": "John Rice",
     "duration": 98,
-    "fetched_day": "2026-12-22"
+    "fetched_day": "2026-12-30"
   },
   "https://cinerama.es/peliculas/sucedera-esta-noche/": {
     "director": "Nanni Moretti",
@@ -603,5 +603,10 @@
     "director": "Curro Velázquez",
     "duration": 93,
     "fetched_day": "2026-12-29"
+  },
+  "https://cinerama.es/peliculas/el-mar-hayam/": {
+    "director": "Shai Carmeli-Pollak",
+    "duration": 93,
+    "fetched_day": "2026-12-30"
   }
 }
