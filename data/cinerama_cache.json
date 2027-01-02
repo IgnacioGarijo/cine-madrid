@@ -507,7 +507,7 @@
   "https://cinerama.es/peliculas/dune-parte-tres/": {
     "director": "Denis Villeneuve",
     "duration": 151,
-    "fetched_day": "2026-12-25"
+    "fetched_day": "2027-01-02"
   },
   "https://cinerama.es/peliculas/avengers-doomsday/": {
     "director": "Anthony Russo, Joe Russo",
@@ -613,5 +613,15 @@
     "director": "Cristian Mungiu",
     "duration": 146,
     "fetched_day": "2027-01-01"
+  },
+  "https://cinerama.es/peliculas/werwulf/": {
+    "director": "Robert Eggers",
+    "duration": 120,
+    "fetched_day": "2027-01-02"
+  },
+  "https://cinerama.es/peliculas/la-ciudad-de-las-estrellas-la-la-land/": {
+    "director": "Damien Chazelle",
+    "duration": 128,
+    "fetched_day": "2027-01-02"
   }
 }
